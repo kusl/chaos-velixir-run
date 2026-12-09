@@ -1,11 +1,11 @@
 ===============================================================================
 PROJECT EXPORT
-Generated (UTC): 2026-11-17 00:07:59
+Generated (UTC): 2026-12-09 00:22:58
 Project Path:    /home/kushal/src/dotnet/chaos-velixir-run
-Git Commit:      e8f346ae4694b2747ab3f560a1d78231f0badc37
+Git Commit:      2053c6b7b5dab5235b080b35bf6b86c98079ac20
 Git Branch:      main
-Git Dirty:       no
-.NET SDK:        10.0.113
+Git Dirty:       yes (uncommitted changes are included below)
+.NET SDK:        10.0.115
 Files Exported:  213
 ===============================================================================
 
@@ -480,8 +480,8 @@ MODIFIED: 2026-10-16 10:24:45 (UTC)
 FILE:     Directory.Packages.props
 SIZE:     0.46 KB (470 bytes)
 LINES:    14
-SHA256:   e653be59a595e3dcf42bdfbf88452c1d86c4a52842bed1a6b9f6eaf476b8a7b6
-MODIFIED: 2026-11-09 13:53:58 (UTC)
+SHA256:   d00e9b432951198baaaf412d2136cb417c561638684dec324b4b676639139b42
+MODIFIED: 2026-12-09 00:22:33 (UTC)
 ================================================================================
 
 <Project>
@@ -492,7 +492,7 @@ MODIFIED: 2026-11-09 13:53:58 (UTC)
 
   <ItemGroup>
     <PackageVersion Include="Microsoft.AspNetCore.Mvc.Testing" Version="10.0.14" />
-    <PackageVersion Include="Microsoft.Playwright" Version="1.64.1" />
+    <PackageVersion Include="Microsoft.Playwright" Version="1.65.2" />
     <PackageVersion Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.12.0" />
     <PackageVersion Include="xunit.v3" Version="4.0.3" />
   </ItemGroup>
@@ -22669,9 +22669,9 @@ export default defineConfig({
 
 
 ===============================================================================
-EXPORT COMPLETED (UTC): 2026-11-17 00:08:02
+EXPORT COMPLETED (UTC): 2026-12-09 00:23:00
 Total Files Exported:   213
 Total Source Size:      0.68 MB (709023 bytes)
 Output File:            /home/kushal/src/dotnet/chaos-velixir-run/docs/llm/dump.txt
 ===============================================================================
-DUMP SHA256 (of all lines above this one): 577a8bb63590488c6879267404259ac61cfb5391f1a49a421d76026070631a6f
+DUMP SHA256 (of all lines above this one): f762b5fd0aeb239530b126ea3ae7a7bb7640e08f43ae0f95b99e50a14de3a720
