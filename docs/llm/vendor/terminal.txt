@@ -1,19 +1,19 @@
-kushal@fedora:~/src/dotnet/HelloXUnit$ cd /home/kushal/src/dotnet/chaos-velixir-run; time bash scripts/run-all.sh
+kushal@fedora:~/src/dotnet/chaos-velixir-run$ cd /home/kushal/src/dotnet/chaos-velixir-run; time bash scripts/run-all.sh
 
 ==> Restore
-Restore complete (1.4s)
+Restore complete (9.7s)
 
-Build succeeded in 1.5s
+Build succeeded in 9.8s
 
 ==> Build (Release, warnings are errors)
-  Chaos.E2E net10.0 succeeded (3.4s) → tests/Chaos.E2E/bin/Release/net10.0/Chaos.E2E.dll
-  Chaos.Web net10.0 succeeded (5.2s) → src/Chaos.Web/bin/Release/net10.0/Chaos.Web.dll
-  Chaos.Web.Tests net10.0 succeeded (0.8s) → tests/Chaos.Web.Tests/bin/Release/net10.0/Chaos.Web.Tests.dll
+  Chaos.E2E net10.0 succeeded (0.7s) → tests/Chaos.E2E/bin/Release/net10.0/Chaos.E2E.dll
+  Chaos.Web net10.0 succeeded (1.4s) → src/Chaos.Web/bin/Release/net10.0/Chaos.Web.dll
+  Chaos.Web.Tests net10.0 succeeded (0.7s) → tests/Chaos.Web.Tests/bin/Release/net10.0/Chaos.Web.Tests.dll
 
-Build succeeded in 6.4s
-Restore complete (0.6s)
+Build succeeded in 2.4s
+Restore complete (0.5s)
 
-Build succeeded in 0.7s
+Build succeeded in 0.6s
 Project 'Chaos.Web' has the following package references
    [net10.0]: 
    Top-level Package                                  Requested     Resolved
@@ -22,15 +22,15 @@ Project 'Chaos.Web' has the following package references
 Project 'Chaos.E2E' has the following package references
    [net10.0]: 
    Top-level Package           Requested   Resolved
-   > Microsoft.Playwright      1.64.1      1.64.1  
-   > xunit.v3                  4.0.3       4.0.3   
+   > Microsoft.Playwright      1.65.2      1.65.2  
+   > xunit.v3                  4.0.4       4.0.4   
 
 Project 'Chaos.Web.Tests' has the following package references
    [net10.0]: 
    Top-level Package                                Requested   Resolved
-   > Microsoft.AspNetCore.Mvc.Testing               10.0.14     10.0.14 
+   > Microsoft.AspNetCore.Mvc.Testing               10.0.16     10.0.16 
    > Microsoft.Testing.Extensions.CodeCoverage      18.12.0     18.12.0 
-   > xunit.v3                                       4.0.3       4.0.3   
+   > xunit.v3                                       4.0.4       4.0.4   
 
 (A) : Auto-referenced package.
 Restore complete (0.5s)
@@ -41,22 +41,16 @@ The following sources were used:
    https://api.nuget.org/v3/index.json
 
 The given project `Chaos.Web` has no updates given the current sources.
-Project `Chaos.E2E` has the following updates to its packages
-   [net10.0]: 
-   Top-level Package           Requested   Resolved   Latest
-   > Microsoft.Playwright      1.64.1      1.64.1     1.65.2
-   > xunit.v3                  4.0.3       4.0.3      4.0.4 
-
+The given project `Chaos.E2E` has no updates given the current sources.
 Project `Chaos.Web.Tests` has the following updates to its packages
    [net10.0]: 
    Top-level Package                       Requested   Resolved   Latest
-   > Microsoft.AspNetCore.Mvc.Testing      10.0.14     10.0.14    11.0.1
-   > xunit.v3                              4.0.3       4.0.3      4.0.4 
+   > Microsoft.AspNetCore.Mvc.Testing      10.0.16     10.0.16    11.0.1
 
 
 ==> Unit and integration tests
 Running tests from tests/Chaos.Web.Tests/bin/Release/net10.0/Chaos.Web.Tests.dll (net10.0|x64)
-tests/Chaos.Web.Tests/bin/Release/net10.0/Chaos.Web.Tests.dll (net10.0|x64) passed (1s 662ms)
+tests/Chaos.Web.Tests/bin/Release/net10.0/Chaos.Web.Tests.dll (net10.0|x64) passed (1s 526ms)
 
   In process file artifacts produced:
     - artifacts/test-results/unit/coverage.cobertura.xml
@@ -66,29 +60,29 @@ Test run summary: Passed!
   failed: 0
   succeeded: 313
   skipped: 0
-  duration: 2s 773ms
+  duration: 2s 461ms
 .NET line coverage: 72.5%
 
 ==> JavaScript unit tests
 
-added 47 packages in 572ms
+added 47 packages in 392ms
 
  RUN  v5.0.5 /home/kushal/src/dotnet/chaos-velixir-run/tests/js
       Coverage enabled with v8
 
- ✓ status.test.js (9 tests) 6ms
- ✓ canvas.test.js (21 tests) 9ms
- ✓ app.test.js (13 tests) 6ms
- ✓ postcard.test.js (15 tests) 8ms
- ✓ latency.test.js (33 tests) 11ms
- ✓ board.test.js (23 tests) 38ms
- ✓ read.test.js (14 tests) 10ms
- ✓ slots.test.js (49 tests) 27ms
+ ✓ status.test.js (9 tests) 7ms
+ ✓ board.test.js (23 tests) 29ms
+ ✓ postcard.test.js (15 tests) 9ms
+ ✓ canvas.test.js (21 tests) 10ms
+ ✓ app.test.js (13 tests) 10ms
+ ✓ latency.test.js (33 tests) 12ms
+ ✓ read.test.js (14 tests) 12ms
+ ✓ slots.test.js (49 tests) 24ms
 
  Test Files  8 passed (8)
       Tests  177 passed (177)
-   Start at  19:21:56
-   Duration  439ms (transform 56%, import 18%, worker 15%, tests 11%)
+   Start at  19:25:17
+   Duration  390ms (transform 58%, import 17%, worker 13%, tests 11%)
 
  % Coverage report from v8
 --------------------------|---------|----------|---------|---------|-------------------------------------------
@@ -109,20 +103,20 @@ All files                 |   21.75 |    29.36 |   28.04 |   21.84 |
   theme-init.js           |       0 |        0 |     100 |       0 | 2-8                                       
 --------------------------|---------|----------|---------|---------|-------------------------------------------
 
-==> End-to-end tests in mcr.microsoft.com/playwright/dotnet:v1.64.1-noble
+==> End-to-end tests in mcr.microsoft.com/playwright/dotnet:v1.65.2-noble
   Determining projects to restore...
-  Restored /work/src/Chaos.Web/Chaos.Web.csproj (in 318 ms).
+  Restored /work/src/Chaos.Web/Chaos.Web.csproj (in 1.07 sec).
   Chaos.Web -> /work/src/Chaos.Web/bin/Release/net10.0/Chaos.Web.dll
   Chaos.Web -> /tmp/app/
 Running tests from /work/tests/Chaos.E2E/bin/Release/net10.0/Chaos.E2E.dll (net10.0|x64)
-/work/tests/Chaos.E2E/bin/Release/net10.0/Chaos.E2E.dll (net10.0|x64) passed (42s 640ms)
+/work/tests/Chaos.E2E/bin/Release/net10.0/Chaos.E2E.dll (net10.0|x64) passed (40s 179ms)
 
 Test run summary: Passed!
   total: 32
   failed: 0
   succeeded: 32
   skipped: 0
-  duration: 42s 788ms
+  duration: 40s 337ms
 Starting project export...
 Project Path: /home/kushal/src/dotnet/chaos-velixir-run
 Output File:  /home/kushal/src/dotnet/chaos-velixir-run/docs/llm/dump.txt
@@ -348,7 +342,7 @@ Total source size: 0.68 MB across 213 files
 
 ==> All steps passed
 
-real	1m21.472s
-user	0m17.425s
-sys	0m5.209s
+real	3m2.022s
+user	0m48.589s
+sys	0m13.475s
 kushal@fedora:~/src/dotnet/chaos-velixir-run$ 
