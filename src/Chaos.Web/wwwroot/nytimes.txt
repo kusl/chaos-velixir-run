@@ -36362,6 +36362,39 @@ In a video statement on Tuesday, Mr. Netanyahu urged voters to support him, sayi
 Adam Rasgon contributed reporting to this article from Tel Aviv.
 
 ================================================================================
+graffiti-mother-son-relationship-sweden.html
+Source: PreloadedData  Paragraphs: 4  Words: 120/203
+================================================================================
+
+SUMMARY
+
+“SON,” the short documentary above, is about graffiti tags and homelessness and a mother’s instinct to hope against hope. It follows a woman resorting to graffiti — vandalism, as some would have it — in a last-ditch effort to make contact with her son. But I hope that anonymity also invites viewers to find something that resonates in the story of this mother and her son, and their longing to connect.
+
+ARTICLE
+
+She Writes ‘Son’ Across the City. How Does He Respond?
+On cement walls and through dusty windows, a mother reaches out to her child.
+By Leona Cauklija
+Published 2026-10-21 09:00 UTC
+https://www.nytimes.com/2026/10/21/opinion/graffiti-mother-son-relationship-sweden.html
+
+How far would you go to stay in contact with your child?
+
+“SON,” the short documentary above, is about graffiti tags and homelessness and a mother’s instinct to hope against hope. It follows a woman resorting to graffiti — vandalism, as some would have it — in a last-ditch effort to make contact with her son.
+
+But this unusual story is built of elements we can all recognize. Parental guilt. Fear for a loved one’s safety. And an almost defiant motherly pride.
+
+In making this film, I kept the participants anonymous to protect their privacy. But I hope that anonymity also invites viewers to find something that resonates in the story of this mother and her son, and their longing to connect.
+
+Leona Cauklija is an artist and filmmaker based in Stockholm.
+
+The Times is committed to publishing a diversity of letters to the editor. We’d like to hear what you think about this or any of our articles. Here are some tips. And here's our email: letters@nytimes.com.
+
+Op-Docs is a forum for short, opinionated documentaries by independent filmmakers. Learn more about Op-Docs and how to submit to the series.
+
+Follow The New York Times Opinion section on Facebook, Instagram, TikTok, Bluesky, WhatsApp and Threads.
+
+================================================================================
 alzheimers-disease-brain-head-shape.html
 Source: PreloadedData  Paragraphs: 26  Words: 1343/1344
 ================================================================================
@@ -58029,7 +58062,7 @@ He once told me, “If you ever see a long line outside of a bank, get in it.”
 
 ARTICLE
 
-The A.I. Emergency Is Here: Break Glass Now
+Break Glass Now. The A.I. Emergency Is Here.
 Our critical infrastructure faces a double threat from A.I.: rogue agents causing harm and forcing the digital locks that protect it.
 By Thomas L. Friedman
 Published 2026-12-08 22:15 UTC
@@ -58063,7 +58096,7 @@ Read that last sentence over very slowly. One of the most sophisticated hedge fu
 
 What to do? A couple of days after the N.S.A. warning, Blaise Metreweli, the head of Britain’s MI6 spy agency, warned at a public forum in Doha, Qatar, of the “potentially catastrophic risks” from abuses of A.I. She urged the West and China to work together to make sure humans remain in control of this new superintelligence. Reuters reported that these were only her second public remarks since she became MI6’s chief.
 
-I totally agree that this problem can only be fixed through collaboration between the two A.I. superpowers — the United States and China. Unfortunately, that seems an even more remote possibility than ever in the wake of the utterly reckless affair by Nvidia’s C.E.O., Jensen Huang, with a woman suspected of being a Chinese intelligence asset and his equally reckless disregard for how his company’s chips were illicitly being funneled to China. Huang should be fired. He was committing sexual adultery and geopolitical adultery — cheating on his wife and his country — at the same time.
+I totally agree that this problem can be fixed only through collaboration between the two A.I. superpowers — the United States and China. Unfortunately, that seems an even more remote possibility than ever in the wake of the utterly reckless affair by Nvidia’s C.E.O., Jensen Huang, with a woman suspected of being a Chinese intelligence asset and his equally reckless disregard for how his company’s chips were illicitly being funneled to China. Huang should be fired. He was committing sexual adultery and geopolitical adultery — cheating on his wife and his country — at the same time.
 
 That said, the leaders of China and America need to start realizing that we have a common enemy — global disorder — that can destabilize the whole world. That is the disorder that will come from trying to quickly fix all our software ahead of the hackers and breaking it in the process, the disorder that will come from hackers leveraging A.I. tools they have already commandeered to infiltrate our software before we can fix it and the mother of all disorders: a breakdown in encryption produced by today’s latest A.I.s before we can all transition to higher levels.
 
@@ -59130,6 +59163,1324 @@ The police separated demonstrators from a smaller contingent of AfD supporters. 
 “This might be the first domino to fall,” said Michael Just, 70, an AfD supporter, standing outside the statehouse. “At least I hope it is.”
 
 Tatiana Firsova, Roger Cohen and Theresa Rauffmann contributed reporting.
+
+================================================================================
+congress-china-car-ban.html
+Source: PreloadedData  Paragraphs: 31  Words: 1203/1199
+================================================================================
+
+SUMMARY
+
+The House of Representatives voted Wednesday to ban the sale of Chinese cars in the United States in an attempt to insulate American automakers from competition that has put immense pressure on their businesses elsewhere in the world. Mercedes has two Chinese shareholders that together own almost 20 percent of its shares. Mercedes said that its Chinese shareholders did not control the company.
+
+ARTICLE
+
+House Votes to Ban Sales of Chinese Cars in the U.S.
+Critics warn that the protectionist legislation, which now moves to the Senate, could hinder American automakers’ ability to compete internationally.
+By Jack Ewing
+Published 2026-12-09 21:22 UTC
+https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html
+
+The House of Representatives voted Wednesday to ban the sale of Chinese cars in the United States in an attempt to insulate American automakers from competition that has put immense pressure on their businesses elsewhere in the world.
+
+The legislation which also applies to vehicles from North Korea, Russia and Iran, means that Americans will not have access to cutting-edge technology and an array of affordable vehicles. Chinese electric vehicles brimming with features have sold briskly in Europe, Asia and Latin America, sometimes at very low prices.
+
+On one level, the bill is symbolic because the United States imports very few cars from China and puts tariffs of more than 100 percent on electric vehicles from the country.
+
+But lawmakers backing the bill say it will provide the United States durable protection from what they call unfair Chinese competition. President Trump has, at times, talked about allowing Chinese carmakers into the United States if they agree to set up factories here.
+
+The legislation, the Connected Vehicle Security Act of 2026, passed by a unanimous voice vote, but it must still be approved by the Senate and then signed by Mr. Trump before it becomes law. It has strong support from lawmakers from both parties who say want to protect jobs in states like Michigan and Ohio. The legislation also had strong backing from the U.S. auto industry and labor unions.
+
+Representative John Moolenaar, a Michigan Republican and one of the main backers of the bill, has referred to Chinese cars as “automotive fentanyl” that also pose a security threat because they are “rolling data-collection devices.”
+
+“With massive subsidies, control over supply chains, and predatory trade practices, the C.C.P. has turned its auto industry into a weapon to make other countries dependent on China,” Mr. Moolenaar said Wednesday during the floor debate, referring to the Chinese Communist Party.
+
+Chinese competition has driven down prices and the profits of automakers in Europe and Asia, forcing job cuts and factory closures. Volkswagen may shut down up to four plants in Europe and Ford Motor this month said it would stop assembling vehicles in Cologne, Germany.
+
+“Who would ever think Volkswagen would close auto plants in Germany?” Representative Debbie Dingell, Democrat of Michigan and a sponsor of the bill, said during the debate. She took aim at China, adding, “We cannot let them do that in the United States of America.”
+
+But the ban could backfire, some experts said. Ford and G.M. will have less opportunity to learn from Chinese manufacturing methods and technology than more international rivals like Volkswagen, said John Paul MacDuffie, a professor at the Wharton School of the University of Pennsylvania. “There’s just no escaping China’s dominance in the industry,” he said.
+
+Lawmakers acknowledged that a ban alone would not ensure the survival of American automakers.
+
+“We cannot just build a permanent moat around our industry that causes it to be outpaced and out-innovated,” Representative Greg Landsman, Democrat of Ohio, said during the debate. “The best way to ultimately protect Americans and their jobs is for our domestic industry to become world leaders in clean, safe, affordable cars.”
+
+The legislation would keep all cars made in China out of the United States at least until 2042. It would apply to any carmaker that is more than 20 percent owned by Chinese interests.
+
+The ownership ceiling will fall to 15 percent in 2030, which could be a problem for Mercedes-Benz. Mercedes has two Chinese shareholders that together own almost 20 percent of its shares. BAIC, a Chinese carmaker controlled by the Chinese Communist Party, owns almost 10 percent of Mercedes shares.
+
+Another 9.7 percent of Mercedes shares is held by Tenaciou3 Prospect Investment Limited, which is controlled by Li Shufu, the chairman of Chinese automaker Geely.
+
+Earlier versions of the legislation would have banned cars made by companies with more than 15 percent ownership almost immediately. Those versions ran into opposition from Southern politicians concerned that it would force Mercedes to shut down its factories in Alabama.
+
+The measure approved Wednesday would give the Chinese shareholders until 2030 to reduce their stakes. Mercedes and other carmakers can also apply for exemptions, which would be granted if officials determine that they are not controlled by Chinese entities.
+
+Volvo Cars, which manufactures cars in South Carolina and is owned by Chinese automaker Geely, already has an exemption from existing rules on Chinese ownership. Volvo supported the bill, Ms. Dingell said. Volvo did not respond to a request for comment.
+
+Mercedes said that its Chinese shareholders did not control the company. They “have no management board seats and no management authority,” the company said in a statement.
+
+But Mercedes appears anxious to remain in the good graces of the Chinese government. At a meeting of BAIC Motor shareholders last month, Mercedes, which owns shares in the company, voted in favor of amending the company’s bylaws to give the Communist Party tighter control. In the third quarter, China accounted for about 20 percent of Mercedes’ car sales.
+
+Mercedes said the change in the bylaws was required by a revision in Chinese corporate law that applies to all companies. “The BAIC articles of association were adapted to reflect this change in the law,” Mercedes said.
+
+The company also pointed out that it exports cars from Alabama to China, but does not import cars from China to the United States.
+
+Carmakers in the United States, Europe and Japan complain that Chinese rivals have an unfair advantage because they receive capital, land, low-cost loans and other aid from the government. But they have also won grudging respect for innovative manufacturing methods and appealing design.
+
+In 2024, Ford imported a Xiaomi SU7, a Chinese-made electric sedan often compared to a Porsche Taycan. Jim Farley, Ford’s chief executive, drove it extensively and said he did not want to give up the car, which sells for as little as $32,000 in China, a fraction of the cost of the Porsche.
+
+Withstanding Chinese competition is “the biggest battle of my career,” Mr. Farley said in an interview last year.
+
+Chinese cars made by BYD, Geely and others are already a common sight in Australia, Britain, Italy, Mexico and Thailand. Canada has begun to allow limited imports of Chinese vehicles.
+
+Auto executives acknowledge that it may be increasingly difficult to explain to Americans why they cannot have affordable Chinese cars, especially when the average sale price of a new vehicle in the United States is more than $50,000.
+
+“We can’t expect to keep them out forever,” Bill Ford, the chairman of Ford, said in Washington at an Axios event in July.
+
+U.S. executives insist that they will not become complacent because they do not have to directly compete with Chinese companies.
+
+“Yes, we need to protect the U.S. market from a flood of Chinese imports that carry surveillance risk and disadvantage current manufacturers that have made generational investments in American communities,” John Bozzella, president of the Alliance for Automotive Innovation, the main trade group for U.S. automakers, said in a recent blog post.
+
+But he added that the U.S. auto industry needs government support to develop new technologies. “You also need to promote the industry, so it remains globally competitive in the long run,” he said.
+
+================================================================================
+heres-the-latest.html
+Source: PreloadedData  Paragraphs: 23  Words: 1179/1180
+================================================================================
+
+SUMMARY
+
+The Federal Reserve raised interest rates for the second time in three months on Wednesday, and officials signaled at least two more increases to come in 2027, as the central bank stepped up its efforts to quell worsening inflation. Fed officials overwhelmingly signaled that Wednesday’s move was far from the last increase in borrowing costs. On Thursday, the president said that Mr. Warsh had called him to laud the strength of the economy, which Mr. Trump suggested was a precursor to a rate rise from the Fed on Wednesday.
+
+ARTICLE
+
+Fed Raises Rates as Officials Signal More Increases Ahead
+The Federal Reserve on Wednesday made clear that it had more work to do to tame elevated inflation, despite President Trump’s calls for rate cuts.
+By Colby Smith
+Published 2026-12-09 16:58 UTC
+https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html
+
+The Federal Reserve raised interest rates for the second time in three months on Wednesday, and officials signaled at least two more increases to come in 2027, as the central bank stepped up its efforts to quell worsening inflation.
+
+The decision, which lifted borrowing costs by a quarter of a percentage point to a range of 4 percent to 4.25 percent, was supported by all 12 members of the policy-setting committee.
+
+Fed officials overwhelmingly signaled that Wednesday’s move was far from the last increase in borrowing costs. According to new projections released alongside the rate decision, policymakers were almost evenly split between the need for two more quarter-point rate rises in 2027 and three such moves. That suggested a much more aggressive increase in borrowing costs than what officials estimated in September, the last time forecasts were released.
+
+The shift reflected the more downbeat assessment that many officials now harbor about the outlook for inflation. The central bank’s 2 percent target has been missed for nearly six years. Even with a more aggressive series of rate increases next year, policymakers do not believe inflation will return to that level until 2029.
+
+At a news conference on Wednesday, Kevin M Warsh, the Fed chairman, affirmed that the Fed was chiefly focused on stamping out price pressures that had spread to a wider range of goods and services.
+
+He described the Fed’s decision to raise rates as removing a “second dose of accommodation” that he said would help to achieve a “timely return” of inflation to the 2 percent target. The chairman did not get drawn into sharing his outlook about rates going forward, aside from emphasizing that his “standard for policy action” was one in which the Fed had to feel confident that underlying inflation was moving in the right direction “clearly and at sufficient speed.”
+
+Of the 18 officials who submitted interest rate projections, nine penciled in two increases for the year, while eight wrote down three. In either scenario, rates would top 4.5 percent. Only one official expected the Fed would cut rates in 2027.
+
+Mr. Warsh on Wednesday did not seem deterred by recent gyrations in financial markets, which have reduced access to credit for some households and businesses. He maintained that he did not believe that financial conditions were “tight" and said that he would not describe himself as “terribly focused on the equity markets per se.”
+
+Stocks and bonds initially fell when the Fed announced its rate decision but returned to where they were earlier in the morning by the time Mr. Warsh had finished answering reporters’ questions. By the end of the day, the S&P 500 index had recovered earlier, albeit modest, losses and closed slightly higher. The two-year Treasury yield, which is sensitive to changes in interest rate expectations, ended the day slightly lower at 4.79 percent.
+
+Rates have now risen half a percentage point under Mr. Warsh’s watch, an increase in borrowing costs that President Trump has long opposed. In the wake of Wednesday’s decision, Mr. Trump claimed in a social media post that the Fed was “doing everything possible to kill the potentially Greatest Economy in the History of America.” He also repeated his argument that a rate cut would help the government pay down its debt, which has soared under his administration.
+
+Mr. Trump, who handpicked Mr. Warsh for the job, aired similar grievances to members of the Board of Governors in an email sent Saturday evening, The New York Times reported on Tuesday.
+
+Mr. Warsh said on Wednesday that he did not get this email, but discussed the issue with his colleagues. “None of them took it as that consequential,” he said.
+
+Mr. Trump has been bracing for a rate increase for at least a week. On Thursday, the president said that Mr. Warsh had called him to laud the strength of the economy, which Mr. Trump suggested was a precursor to a rate rise from the Fed on Wednesday.
+
+Mr. Warsh, who on Wednesday described his relationship with the president as a “very good one,” was asked about his contact with the president. The chairman defended his discussions with Mr. Trump by saying that an independent Fed is not one that is “isolated.”
+
+The rationale for higher borrowing costs centers on a widely held view inside the Fed that inflation will not decelerate without the central bank taking steps to rein in economic activity to some extent.
+
+The catalyst has been a recent broadening out of price pressures, which Mr. Warsh acknowledged on Wednesday even as he made clear that he did not think inflation had worsened under his watch. When asked about what was keeping underlying inflation elevated, Mr. Warsh ascribed it to “a mix of shocks and past policy decisions — decisions that preceded my time in this post.”
+
+Over the past year, new sources of inflation have emerged just as old ones have begun to fade. Last year, Mr. Trump’s global trade war was the foremost concern. By early 2026, it was supplanted by the energy shock caused by the war in Iran. More recently, policymakers are grappling with soaring costs tied to an investment boom driven by technology companies seeking to expand their artificial intelligence capabilities.
+
+Rising costs have not held back economic growth, however. Instead, consumers have continued to spend and the labor market remains on steady footing. While hiring stalled in November, the unemployment rate dipped to 4 percent.
+
+As of the latest projections, most officials expect inflation to decelerate substantially over the course of next year, but ultimately stay stuck above the 2 percent target until 2029. Over that time, policymakers appear relatively upbeat about the outlook. They expect the unemployment rate to remain stable at around 4.2 percent while the economy grows more than 2 percent a year.
+
+Against this backdrop, most officials did not expect rate cuts until 2028, at which point they expect borrowing costs to fall back to the current range. Further cuts were penciled in for 2029.
+
+Notably, officials raised their estimate of where they expect rates to settle in the longer run, to 3.6 percent from 3.4 percent. That forecast serves as a proxy for where policymakers see the “neutral rate,” the level of borrowing costs that neither speeds up growth nor slows it down. Estimates of the longer-run rate have been edging up steadily higher in recent years and in 2023 stood at 2.5 percent.
+
+Mr. Warsh hinted that the quarterly projections were likely to change as a broader overhaul to how the Fed communicates. He said he would “dutifully report” on officials’ rate forecasts “until we’ve determined a different practice, something I anticipate in the new year.” Later asked about whether he would continue holding news conferences, he reiterated that he expected there to be changes in communications in 2027, but that it would not be done without advance notice.
+
+Mr. Warsh has assigned one of his five task forces to specifically look into the Fed’s communications. One of those task forces will attend the January policy meeting, he said, without specifying which one.
+
+================================================================================
+home-sales-interest-rates.html
+Source: PreloadedData  Paragraphs: 14  Words: 561/561
+================================================================================
+
+SUMMARY
+
+Existing-home sales tumbled to a 16-year low in November, as buyers pulled back in the face of high mortgage rates and persistent inflation. Sales of existing homes, a vital indicator of the economy because they make up roughly 90 percent of the housing market, slumped 16 percent last month from a year earlier, to a seasonally adjusted annual rate of 3.49 million homes sold, the National Association of Realtors said on Wednesday. “High home prices and high mortgage rates are a toxic combination that’s preventing many people from the American dream.”
+
+ARTICLE
+
+Home Sales Plunge to Lowest Point Since 2010
+Buyers sat on the sidelines as elevated inflation and high mortgage rates ate away at their purchasing power.
+By Gregory Schmidt
+Published 2026-12-09 18:01 UTC
+https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html
+
+Existing-home sales tumbled to a 16-year low in November, as buyers pulled back in the face of high mortgage rates and persistent inflation.
+
+Housing experts don’t expect the market to rebound any time soon.
+
+Sales of existing homes, a vital indicator of the economy because they make up roughly 90 percent of the housing market, slumped 16 percent last month from a year earlier, to a seasonally adjusted annual rate of 3.49 million homes sold, the National Association of Realtors said on Wednesday. The rate was the second lowest on record, trailing the 3.45 million homes sold in July 2010, when the housing crisis derailed the market.
+
+“The U.S. housing market is in a recession,” said Heather Long, the chief economist at Navy Federal Credit Union. “High home prices and high mortgage rates are a toxic combination that’s preventing many people from the American dream.”
+
+President Trump blamed weak housing demand on the Federal Reserve, saying that interest rates were too high. “The housing market is ‘dead’ because of the Fed, with other industries to follow,” he said Sunday on social media. “We don’t need a little rate cut, we need a giant one, so that the money made can be used to pay down debt, not more and more interest accumulation,” he wrote in his social media post.
+
+Elevated interest rates, along with higher costs for materials and labor, have made it more expensive for developers to build more homes. “The nation is on track to add barely 1.3 million new homes this year, well below the millions that are needed,” Ms. Long said.
+
+The central bank has been fighting to curb inflation, which has remained above its 2 percent target for more than five years. The Fed increased interest rates a quarter percentage point to a target range of 4 percent to 4.25 percent at its meeting on Wednesday, after raising borrowing costs in September for the first time since 2023.
+
+The president has ramped up his campaign to push for lower interest rates, writing to members of the Fed’s Board of Governors on Saturday to make his case that the United States should pay the lowest interest rate in the world.
+
+The Fed does not set mortgage rates, which respond to longer-term expectations and track the yield on the 10-year Treasury bond. The rate on the 30-year fixed-rate mortgage, the most popular home loan in the United States, has hovered above 7 percent for 11 straight weeks.
+
+“The outlook is for the 30-year mortgage rate to stay around 7 percent for the foreseeable future,” Ms. Long said. “That will keep home sales anemic and refinancing off the table entirely.”
+
+The lack of buyer demand is prompting sellers to rethink their strategy. The median home sales price edged 0.1 percent lower to $409,400 in November from the year before, the second consecutive decline after October’s numbers were revised, NAR reported on Wednesday.
+
+Some housing experts think that could mean home sales have reached a trough.
+
+“We don’t see much upside for home sales in the near term but do think they have likely found a bottom,” said Nancy Vanden Houten, the lead U.S. economist at Oxford Economics.
+
+But lower prices could lure more buyers off the sidelines. “If you’re a frustrated buyer, there might be an opportunity in this slowdown,” said Jeff Ostrowski, a housing market analyst at Bankrate.
+
+================================================================================
+trump-interest-rates.html
+Source: PreloadedData  Paragraphs: 2  Words: 665/665
+================================================================================
+
+SUMMARY
+
+In a letter to Federal Reserve governors on Saturday, later posted to social media, President Trump argued that high interest rates were stifling growth and threatening a fiscal “disaster.” To understand why, it helps to know a bit about the forces that influence interest rates, and the economic trends that underlie them.
+
+ARTICLE
+
+Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.
+Few economists agreed with President Trump’s argument that high interest rates were stifling growth and threatening a fiscal “disaster.”
+By Ben Casselman
+Published 2026-12-09 18:56 UTC
+https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html
+
+In a letter to Federal Reserve governors on Saturday, later posted to social media, President Trump argued that high interest rates were stifling growth and threatening a fiscal “disaster.”
+
+Few economists agree. To understand why, it helps to know a bit about the forces that influence interest rates, and the economic trends that underlie them.
+
+- How are interest rates set? The Fed on Wednesday raised its benchmark interest rate by a quarter percentage point, to just over 4 percent. But the Fed only directly controls short-term interest rates, specifically the rate that banks charge one another when lending overnight. That rate affects the cost of short-term borrowing, like running a balance on your credit card. But what matters most for the economy as a whole are longer-term rates, particularly the yield on the 10-year Treasury note, which underpins mortgage rates, business loans and other categories of credit. The Fed’s decisions influence bond yields, but they are ultimately set by market forces, as investors bid for government debt at auction and trade existing bonds on the secondary market.
+- Why are rates rising? It’s complicated. Long-term rates are rising largely because investors expect short-term rates to be higher in the future — you wouldn’t lend someone money for 10 years at 2 percent per year if you knew you could make a series of one-year loans that would pay you 3 percent each year. In that sense, Mr. Trump isn’t wrong to blame the Fed, which sets short-term rates, for higher long-term borrowing costs. But policymakers aren’t raising interest rates in isolation. They are raising them because inflation has been stubbornly high for years, and investors increasingly think the Fed will have to hold rates higher in order to keep inflation under control. Higher rates aren’t just about inflation. They are also about expectations for faster growth, increased borrowing by A.I. companies and concerns about the long-run fiscal sustainability of the federal government. (More about that in a moment.)
+- Why does faster growth lead to higher interest rates? In his letter to Fed governors, Mr. Trump repeated his longstanding complaint that policymakers tend to raise rates when economic growth picks up. There are two main reasons that often happens. The first is that faster growth can lead to faster inflation, particularly at times when there isn’t much excess capacity — idle factories, empty warehouse space, jobless workers — to meet increases in demand. If demand seems to be outstripping supply, policymakers typically raise interest rates to try to cool things down. Second, when the economy is growing quickly, investors have lots of places they can put their money and expect a good return. That means they can demand a higher return for parking their money in a safe but relatively sleepy asset like U.S. government debt.
+- Are higher rates making the debt worse? In his letter, Mr. Trump said that, “Every point of Interest costs 660 Billion Dollars” on the national debt. It isn’t clear where the president got that precise figure, but the basic idea is correct: Higher interest rates make servicing the debt more expensive. The federal government paid more than $1 trillion in interest in the 2026 fiscal year, roughly double what it spent in 2022. The main driver of increased interest costs, though, isn’t higher rates. It is the growth in the debt itself. The federal government has consistently run a large “primary budget deficit” in recent years, meaning it spends more than it brings in in tax revenue even without factoring in interest payments. Economists and investors have become increasingly concerned about the persistent deficits, and the apparent lack of appetite among elected officials to rein them in. Ironically, Mr. Trump’s efforts to pressure the Fed into cutting interest rates may also be pushing borrowing costs higher. If political pressure leads the Fed to keep rates artificially low, that could result in faster inflation, eroding the value of investment returns. Investors worried about that possibility will demand higher returns to compensate them for that risk.
+
+================================================================================
+ezra-klein-podcast-barack-obama-takeaways.html
+Source: PreloadedData  Paragraphs: 12  Words: 754/812
+================================================================================
+
+SUMMARY
+
+This week on “The Ezra Klein Show,” former President Barack Obama had his first sit-down interview since the Democrats’ sweep in the midterms and offered his advice to this new generation of Democrats. He said Democrats should get rid of it. Asked about the risk of Republicans, when they control the chamber, taking advantage of the rule change to pass damaging laws that Democrats would otherwise have been able to block, Obama replied, “My attitude is: My ideas are better, and I’ll take that risk.”
+
+ARTICLE
+
+5 Takeaways From Ezra Klein’s Interview With Barack Obama
+The former president shares his advice to incoming Democrats.
+By Jack McCordick
+Published 2026-12-09 10:03 UTC
+https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama-takeaways.html
+
+This week on “The Ezra Klein Show,” former President Barack Obama had his first sit-down interview since the Democrats’ sweep in the midterms and offered his advice to this new generation of Democrats. Below are five takeaways from the conversation, which you can watch, listen to or read here.
+
+1. Obama thinks Democrats should get rid of the filibuster.
+
+The Senate filibuster, a rule requiring at least 60 votes to pass most legislation, significantly curtailed Obama’s agenda during his time in office. He said Democrats should get rid of it.
+
+“My attitude is that it is hard enough to govern in these modern times,” he said. “To add this extra element so that essentially you have to have a supermajority for what is the routine task of government — passing laws and responding to needs — it has hamstrung America from being able to solve big problems.”
+
+Asked about the risk of Republicans, when they control the chamber, taking advantage of the rule change to pass damaging laws that Democrats would otherwise have been able to block, Obama replied, “My attitude is: My ideas are better, and I’ll take that risk.” The alternative, he said, is continued gridlock, which has “fed a degree of cynicism on the part of the American people that is corrosive.”
+
+2. He supports Medicare for more.
+
+Obama encouraged Democrats to do more than just reverse the Trump administration’s cuts to Obamacare subsidies and Medicaid. Obamacare was a “starter home,” he said, and it was time for Democrats to think bigger. “I do think that expanding Medicare is a smart way to go, in a step-by-step process, finding sympathetic constituencies and saying, ‘This is just more efficient. It works for seniors. Why wouldn’t it work for this cohort? And let’s just get that done,’” he said.
+
+But he also acknowledged this would cost the government more and advised Democrats to come up with a credible funding plan, starting with rolling back some of the Trump administration’s tax cuts.
+
+3. He thinks A.I. needs serious regulation.
+
+Obama said that while the economics of artificial intelligence may be overhyped, “the technology itself is not.” He was hopeful that A.I. would lead to breakthroughs in medicine and clean energy but was worried that the commercial concerns of A.I. companies and the pressure to deliver returns for investors would direct the development of the technology in ways that don’t serve the public good.
+
+He said the new Democratic-controlled Congress should come up with a tough regulatory plan for how A.I. should be “constrained and controlled and democratized,” including proposals like installing federal inspectors in A.I. labs, creating a system to verify new A.I. models are safe and placing curbs on recursive self-improvement. “We can arrive at a consensus of: How do we apply some brakes to this thing?” he said.
+
+4. He believes the U.S. and China can find shared ground on A.I.
+
+The former president argued that we “underestimate the degree to which we actually have potentially shared interests with the Chinese” on A.I. regulation. “President Xi and the Chinese — the thing they value more than anything is control,” Obama argued. “And one of the great, profound dangers of A.I. is that not just the labs lose control of this thing but states and governments lose control.”
+
+He acknowledged that U.S.-China competition on A.I. can’t be eliminated but argued that there’s a huge amount that cooperation can achieve. “In the same way that any international treaty isn’t perfect — nonproliferation treaties aren’t perfect, prohibitions against chemical weapons or biological weapons, there are breaches — but you get enough of an agreement that you’re eliminating a big enough portion of the risk that it’s manageable,” he said.
+
+5. Obama thinks liberals need to re-embrace patriotism.
+
+He argued that liberalism in recent decades became very “antiseptic” and fixated on material concerns and neglected the important role of politics in building a national identity. He added that in some corners, a kind of cosmopolitanism took hold in which national identity was even seen as “gauche” or “lowbrow.”
+
+“Over time, the sense that it was corny or an imposition to — or sometimes an offense — to want to pledge allegiance or celebrate America,” he said. “It’s always hard in a large multiracial, multiethnic, multireligious democracy to say, ‘You know what? There’s this common creed. It’s not just a phrase. We’re going to find consistent expression in it.’ We lost that recognition that if you’re not providing that in some fashion, people will gravitate and look for it someplace else, particularly young people.”
+
+The Times is committed to publishing a diversity of letters to the editor. We’d like to hear what you think about this or any of our articles. Here are some tips. And here’s our email: letters@nytimes.com.
+
+Follow the New York Times Opinion section on Facebook, Instagram, TikTok, Bluesky, WhatsApp and Threads.
+
+================================================================================
+ocasio-cortez-president-senate.html
+Source: PreloadedData  Paragraphs: 18  Words: 1134/1189
+================================================================================
+
+SUMMARY
+
+The American left has had an astonishing year. On Tuesday morning the most obvious standard-bearer of the left, Alexandria Ocasio-Cortez, punctured those dreams, announcing that rather than seek the presidency, she would run to replace Chuck Schumer, who is not seeking re-election in 2028 as one of New York’s senators. With Ocasio-Cortez bowing out, the left has no clear standard-bearer.
+
+ARTICLE
+
+Ocasio-Cortez Isn’t Running for President. Good.
+The future of progressivism in America was never about one person.
+By Lydia Polgreen
+Published 2026-12-09 10:05 UTC
+https://www.nytimes.com/2026/12/09/opinion/ocasio-cortez-president-senate.html
+
+The American left has had an astonishing year. The earthshaking midterm elections catapulted left-wing candidates to offices nationwide, swelling its ranks in Congress and the Senate, in statehouses and state courts, in mayors’ offices and on school boards.
+
+Some version of the affordability agenda pioneered by New York City’s democratic-socialist mayor, Zohran Mamdani, was the leitmotif of just about every Democratic campaign. Voters thronged to candidates who vowed to end the Iran war. They rejected many of the preferred candidates of the lobby seeking to preserve military aid to Israel. They thrilled to promises to tax the rich, punish corrupt politicians and their patrons and rein in tech oligarchs. Medicare for all, once a pipe dream, commanded majority support in many polls. The next step, it seemed, was for an unabashedly leftist candidate to carry that ambitious agenda into the 2028 Democratic presidential primaries.
+
+On Tuesday morning the most obvious standard-bearer of the left, Alexandria Ocasio-Cortez, punctured those dreams, announcing that rather than seek the presidency, she would run to replace Chuck Schumer, who is not seeking re-election in 2028 as one of New York’s senators. Progressives in my group chats and social media feeds were pretty glum that morning.
+
+“I’ve been bummed since last night,” one senior adviser to a number of leading left candidates texted me on Tuesday.
+
+The political analyst Joshua Cohen complained on X that Ocasio-Cortez had left “the greatest opportunity for a leftist president in American history on the table to take a low risk personal promotion.”
+
+I am not so sure Ocasio-Cortez’s decision is bad, much less a disaster, for the left. Indeed, it might even be good for the surging movement.
+
+With Ocasio-Cortez bowing out, the left has no clear standard-bearer. Energetic as he seems, Bernie Sanders is 85 years old. Chris Van Hollen, the Maryland senator who challenged Schumer from the left for majority leader, plans to remain in the Senate. Some have pinned their hopes on Abdul El-Sayed, Michigan’s charismatic incoming senator and a ferocious advocate for Medicare for all, but he has said he would not run.
+
+That leaves an uncertain crop of centrist and center-left potential candidates. Some, like Pennsylvania’s governor, Josh Shapiro, and Rahm Emanuel, Barack Obama’s former chief of staff, seem poised to run as traditional centrist Democrats, even as they embrace the language, if not the policy substance, of the left-driven affordability politics that triumphed in the midterms. Others, like Georgia’s two senators, Jon Ossoff and Raphael Warnock, and Kamala Harris and Gov. Gavin Newsom of California, seem more open to elements of an Ocasio-Cortez-style agenda, albeit with the hard edges well sanded: curbing military aid to Israel, if not eliminating it; taking steps toward Medicare for all, if not enacting it in its entirety; reforming and sharply reining in Immigration and Customs Enforcement, if not abolishing it.
+
+Most important is the electorate the candidates will face. In the most wide-open Democratic primary contest in years, they will need to capture the fervent energy of the left if they hope to win state primaries. If the midterm results are any indication, the winner will then face an electorate that looks much different from the ones that confronted the past few Democratic presidential nominees. The madness of the second presidency of Donald Trump has yielded a transformed electoral map in which a whole new crop of states suddenly seems to be in play.
+
+The left has largely sidestepped culture war battles to focus on kitchen table worries, scrambling the familiar feints centrists make to appeal to moderation. Voters’ anger about rising prices and yawning inequality has neutered the old centrist pablum of private-public partnerships and the veneration of American capitalism. Candidates who fail to capture this energy will lose not just in the primaries but also in the general election — not because a leftist candidate pushed them to consider radical new ideas but because voters refuse to accept the old verities.
+
+At least one well-known candidate from the left is considering a run. Ro Khanna, the California congressman who was a chair of Sanders’s 2020 campaign, told me that he feels even more urgency with Ocasio-Cortez bowing out of the race, even though he has seen many centrists adopt milder versions of the left’s agenda. One reason he would run, he said, would be to hold their feet to the fire.
+
+“I think that the political narrative of our party has changed, but the policy commitments have not,” he told me.
+
+To be clear, I would have liked to see Ocasio-Cortez run. Ever since her shock primary victory over the veteran Queens congressman Joe Crowley in 2018, she has shown herself to be a formidable political talent. Alongside Sanders, her mentor, she played a central role in creating a young, highly energized, insurgent left in a seemingly moribund Democratic Party. Her trajectory from bartender to democratic-socialist White House contender by the age of 37 is one of the greatest political stories of our time. The fact that her deciding not to run for president was Tuesday’s biggest political story tells you all you need to know about her meteoric rise.
+
+But the focus on a charismatic central figure is a distraction. The party’s victories in the midterms were wide and deep, winning 22 state trifectas, along with governorships in previously deep red Texas, Iowa and Ohio. Ocasio-Cortez may well have concluded that taking up a relatively sure thing of a Senate seat, to work alongside a growing crop of like-minded lawmakers, was a better use of her talents. Together they could lay the groundwork for a much more ambitious Democratic agenda for a Democratic president in 2028 and beyond.
+
+The country swooned for Barack Obama in 2008, wowed by his singular talent. Also, over his two terms, the grass roots withered. A lasting majority will come from building a much stronger foundation from coast to coast, by a party confident in the power and popularity of its ideas, not obsessing over the perfect vessel to achieve them. And Ocasio-Cortez can always run later if she wants to. She’s young, and a term or two in the Senate would only increase her appeal.
+
+Unlike many prominent politicians, Ocasio-Cortez has not shown an obsession with the presidency, frequently brushing aside speculation about her running. Speaking in Chicago last year, she said that her ambitions went beyond holding any one office.
+
+“Presidents come and go,” she told David Axelrod. “Senate, House seats come and go. But single-payer health care is forever. A living wage is forever.”
+
+If Democrats are serious about building power for a generation or more, no one person — and no one election — will achieve it. Ocasio-Cortez seems locked in for the long haul. No matter what faction of the party she comes from, the next Democratic nominee should heed her example.
+
+The Times is committed to publishing a diversity of letters to the editor. We’d like to hear what you think about this or any of our articles. Here are some tips. And here’s our email: letters@nytimes.com.
+
+Follow the New York Times Opinion section on Facebook, Instagram, TikTok, Bluesky, WhatsApp and Threads.
+
+================================================================================
+supreme-court-packing-trump.html
+Source: PreloadedData  Paragraphs: 27  Words: 1644/1700
+================================================================================
+
+SUMMARY
+
+To its proponents, the case for expanding the Supreme Court is straightforward. In the face of all this, it is not just rational but necessary to fundamentally reshape the Supreme Court. But the actual history of the Supreme Court paints a less flattering picture.
+
+ARTICLE
+
+Trump Already Packed the Court. It Can’t End There.
+It is not just rational but necessary to fundamentally reshape the Supreme Court.
+By Jamelle Bouie
+Published 2026-12-09 10:03 UTC
+https://www.nytimes.com/2026/12/09/opinion/supreme-court-packing-trump.html
+
+To its proponents, the case for expanding the Supreme Court is straightforward.
+
+As they see it, the court — with its outsize impact on American life — has been captured by a right-wing ideological movement backed by like-minded business interests. This movement has used the court to roll back as many of the rights expansions of the 20th century as possible in pursuit of a constitutional order that limits the ability of the broad public to govern itself on key questions of political and economic life.
+
+It is this court, over more than two decades, that has opened the door to vast amounts of corruption — rivaling that of the Gilded Age — an epidemic of high-casualty mass shootings and a renewed effort to limit the voting rights of Black Americans. It has also wielded First Amendment protections of speech and religion like a sword against sexual minorities, transgender Americans and other groups disliked and disfavored by conservative politicians.
+
+In one of its most destructive moves, the court has also used its authority to undermine accountability for the president — any president — shielding the chief executive with criminal immunity for “official acts.” The result? A presidency, in Donald Trump’s second term, defined by its absolute contempt for the rule of law, and a president who has fought to subordinate the Constitution to the whims of his fragile ego.
+
+To add insult to injury, the composition of this court owes itself to the counter-majoritarian rules of the American system. If not for the Electoral College, the conservative majority would not exist. Specifically, Neil Gorsuch, Brett Kavanaugh and Amy Coney Barrett were appointed by Trump in his first term, which he won despite losing a majority of voters in the 2016 election. Worse, the structure of the Senate and the nature of the Republican coalition meant that the majority that confirmed Trump’s nominees hailed from states representing less than half of all Americans.
+
+Gorsuch and Barrett in particular were pushed through in a game of constitutional hardball. Republicans blocked President Barack Obama’s appointment of Merrick Garland to the Supreme Court for nearly a year to keep Antonin Scalia’s former seat open for a Republican president to fill. And yet when Ruth Bader Ginsburg died in the final months of Trump’s first term, those same Republicans ignored their own precedent — in 2016 Mitch McConnell, then the majority leader, said that the Senate should wait until after the election to confirm a new justice — to install Barrett and seize control of the court for the foreseeable future.
+
+The United States does not operate on strict majoritarianism, and so the rules are the rules. And yet awareness of the delta between what the public expects and what the rules allow should counsel moderation. Instead, Republicans and conservatives used those rules to pursue an agenda they could not otherwise achieve through electoral politics.
+
+In the face of all this, it is not just rational but necessary to fundamentally reshape the Supreme Court. That requires additional justices to wrest control of the court from a powerful ideological faction and begin to confront the constitutional rupture of the Trump years.
+
+One response is to say that it risks further damage to the constitutional order; that by expanding the court, you subordinate both it and constitutional law to ordinary politics; and that in doing so, you jeopardize the Supreme Court’s role as the forum of last resort for vulnerable minorities — a bulwark against the caprice of a tyrannical majority.
+
+This is the “Schoolhouse Rock” vision of the court, a just-so story that helps to legitimize its broad authority to shape and settle constitutional law. But the actual history of the Supreme Court paints a less flattering picture.
+
+Two recent books describe both the political nature of the Supreme Court and the great extent to which it has facilitated the domination of vulnerable minorities by capricious majorities, rather than shield them from the tyranny of the majority.
+
+In “The Political Supreme Court: A Forgotten History,” the Penn State historian Rachel Shelden shows the ways that the justices were deeply woven into the fabric of national political life. When justices in the 19th century rode circuit — that is, participated in trials and heard appeals — they were also in the business of cultivating personal political networks among the lawyers and politicians who set up shop in courtrooms across the young nation.
+
+Justices wrote speeches for presidents and legislation for congressmen and even stepped into the ring as candidates. “By design and in practice, the justices” of the 19th century, Shelden writes, “were never isolated from the world of partisan political debate and conflict. Instead, they played active — sometimes critical — roles in the political arena, facilitated by the very structure of the federal judiciary.”
+
+Even the modern justices still work within larger patronage networks. Clarence Thomas’s close relationship to powerful Republican donors, to use one example, would have looked very familiar to his 19th-century predecessors.
+
+As for the Supreme Court’s actual record, in “Supremacy: How Rule by the Court Replaced Government by the People,” the legal scholars Nikolas Bowie and Daphna Renan show the great extent to which the court has been an obstacle to justice for the nation’s most vulnerable minorities.
+
+Here we need to make a distinction between local and national majorities. As James Madison observed, the kinds of malformed and oppressive majorities we think of when we warn of “the tyranny of the majority” are more likely to form at the lowest levels of government. The smaller the political community, the greater the chance that a faction — “a number of citizens, whether amounting to a majority or a minority of the whole, who are united and actuated by some common impulse of passion, or of interest, adverted to the rights of other citizens, or to the permanent and aggregate interests of the community” — might seize power for itself.
+
+Madison was writing about the states, which were where factions ran wild and formed the kinds of majorities that abused their power and harmed the interests of the whole.
+
+The paradigmatic example of this in American history was the slave South, where a small and powerful minority held the reins of power. After the Civil War and a brief experiment in biracial government, the leaders of the Jim Crow South occupied the same role: a faction that, through demagoguery and violence, won power as a political majority even as it served the interests of a small part of the public.
+
+Part of the theory of the American Republic was that those factional majorities could not cohere into a true national majority. Here’s Madison: “Extend the sphere, and you take in a greater variety of parties and interests; you make it less probable that a majority of the whole will have a common motive to invade the rights of other citizens; or if such a common motive exists, it will be more difficult for all who feel it to discover their own strength, and to act in unison with each other.”
+
+Although this story is complicated by the emergence of political parties, it does hold true. For as much as the leaders of tyrannical local majorities could hobble the ability of Congress to enforce the Constitution, they could not direct the federal government to support their aims. A faction could dominate an entire region of the country but still be a distinct national minority.
+
+If anything, national majorities in Congress took steps throughout the late 19th and early 20th centuries — the 14th and 15th Amendments to the Constitution, the Enforcement Acts of 1870 and 1871, the Civil Rights Act of 1875, the Elections Bill of 1890, the Dyer Anti-Lynching Bill of 1922 and the Geyer Anti-Poll Tax bill of 1942 — to try to curb those local majorities.
+
+Compare this with the Supreme Court of that era, which was often in sync with those local tyrannies. Beginning in the 1870s, the court yanked the teeth out of the Reconstruction amendments, narrowing their scope beyond recognition. It blocked Congress’s ability under those amendments to either outlaw racial discrimination in public accommodations or prosecute racial terrorism committed against Black voters and officeholders. In 1896, it turned the equal protection clause of the 14th Amendment on its head to allow segregation and issued rulings that all but nullified provisions meant to guarantee a broad set of rights.
+
+Even if, for some reason, you think you can bracket the 19th-century court’s war on Reconstruction, you still have to contend with an institution that stood with industry to block the ability of lawmakers to regulate working conditions; that facilitated the nation’s imperial domination of its neighbors in the Caribbean and the Pacific, and which stood with an overweening executive to back the mass internment of Americans on the basis of racial suspicion. If anything, the court has been conspicuously majoritarian on those occasions where the prejudices of the people become national priorities.
+
+To look at the larger history of the Supreme Court is to see an institution that often acts as an ally to reaction. The court’s time as a defender of individual rights was, at most, a brief detour toward justice that it has largely abandoned.
+
+It is, of course, unreasonable to expect the architects and allies of the current Supreme Court to sit hands folded while their opponents try to remake the court for themselves.
+
+But we should at least be clear about what is actually on the table should the status quo remain in place: less a Supreme Court that trims the sails of majoritarian excess than a court that continues to write the rotten agenda of the Trump era into our constitutional settlement as a poison pill for future generations.
+
+For 40 years, conservatives have used the Supreme Court to advance their partisan and ideological goals. They should not be dismayed, then, when their opponents decide to play their version of the same game.
+
+The Times is committed to publishing a diversity of letters to the editor. We’d like to hear what you think about this or any of our articles. Here are some tips. And here’s our email: letters@nytimes.com.
+
+Follow the New York Times Opinion section on Facebook, Instagram, TikTok, Bluesky, WhatsApp and Threads.
+
+================================================================================
+trump-ai-memes-social-media.html
+Source: PreloadedData  Paragraphs: 17  Words: 1510/1549
+================================================================================
+
+SUMMARY
+
+On social media, the Trump presidency can feel like a virtual masquerade ball, or some vast video game: a steady stream of A.I.-generated images, created or reposted by the president and his aides. Mr. Trump reminds us that he is behind Mr. Huang, responsible for his victory. But there’s one central alteration: Instead of the fist Mr. Trump raised in the original photo, here, Mr. Huang brandishes a red bra.
+
+ARTICLE
+
+The Six Recent Memes That Help Explain Trump’s Psyche
+Trump and his aides post a steady stream of images that depict Trump as superheroes, royalty, movie characters, even Jesus Christ. It’s worth looking closely.
+By Rhonda Garelick
+Published 2026-12-09 10:03 UTC
+https://www.nytimes.com/2026/12/09/opinion/trump-ai-memes-social-media.html
+
+On social media, the Trump presidency can feel like a virtual masquerade ball, or some vast video game: a steady stream of A.I.-generated images, created or reposted by the president and his aides. They depict him as fantastical or historical figures such as superheroes, royalty, movie characters, even Jesus Christ. These pictures offer a window into President Trump’s psyche. They are visualizations of the many other types of fabrications issued constantly by this president, such as his claims of heroic policy feats (ending wars or fixing the economy). How would he have us perceive him? It behooves us to look carefully.
+
+Mr. Trump performs this internet theater of the self under the handle “@realDonaldTrump,” which might seem ironic, given the degree of cosplaying unreality often involved. But these cyberselfies are real, in much the way that dreams are real: as symbolic, wish-fulfilling messages. They are fantasies of splendor, vigor and omnipotence. And the message conveyed is nearly always about Mr. Trump’s desire for an über-masculine, physically dominating power, mixed with retro-style patriotism, in keeping with the nostalgia of the MAGA movement, with all its attendant sexism and militarism, and the simmering threat of violence against anyone who disagrees.
+
+Exaggeration is always the point. In an NFT trading card designed by an artist whose work echoes the A.I. imagery Mr. Trump favors, the president is depicted as a wrestling champion clad in a red body stocking (stretched over rippling muscles), an American flag cape and blue boots. He stands with hands on hips, legs spread — a stance recalling 1950s Superman comics. (Instead of an “S,” there’s even a “T” emblazoned on his chest.) Lest you miss the point, a big gold belt reads “Trump Champion.” To be a champion in the ring, of course, implies having pummeled someone else into submission.
+
+In another post made by the White House, Mr. Trump is a king, wearing the crowniest of crowns: jewel-encrusted and trimmed with ermine, with a matching ermine robe. This over-the-top outfit channels the old Imperial margarine commercials more than it does any actual monarchal garb. (For those too young to remember, Imperial’s tag line was “flavor fit for a king,” and ads featured oversized crowns popping onto people’s heads.) But such campy excess only confirms the purpose of this image: Mr. Trump is not saying he’s a real king of royal blood, exactly. He’s saying he can become whatever he wants.
+
+For his A.I. costume as the pope, Mr. Trump chooses not the humble papal skullcap but a golden miter. Ascending higher still in Christendom, Mr. Trump transforms into Jesus Christ. Wearing biblical robes and radiating divine light, he seems to be healing a sick man. The far-from-heavenly background suggests an explosion at a Washington, D.C., souvenir shop: floating miniature paratroopers, fighter jets, the Statue of Liberty, the Lincoln Memorial and two bald eagles. Symbols of American might and history are reduced to toylike ephemera in the celestial glory that is Mr. Trump. Can we imagine any other president presuming to compare himself to these sacred figures, even jokingly? The level of self-regard feels staggering.
+
+More recently, Mr. Trump expressed his anger about the midterms by morphing into cinema’s most famous, and most lethal, Mafia don: “The Godfather,” Vito Corleone, as played by Marlon Brando. The punning caption reads “Veto Corleone,” a reference to the president’s stated intention of blocking all future Democrat-sponsored legislation. A tuxedoed Mr. Trump stamps “veto” on a sheet of paper in big red letters. That the stamped word could not have come from the stamper as he holds it — the letters are all inverted — is a classic A.I. mistake, but also typical of the sloppiness of Mr. Trump’s communiqués. He even includes the cat, like the one Don Corleone tenderly strokes while planning a murder (though this kitty keeps its distance, and looks on worriedly, not unlike the first lady).
+
+Mr. Trump’s self-aggrandizing memes are not always A.I.-generated fantasies. One of his most widely seen emerged from a real event — the 2024 assassination attempt in Butler, Pa. That viral photo captures the moment just after the bullet grazed the president’s ear when, supported by a scrum of Secret Service agents, he arose, face bloodied, fist in the air. In the upper right corner, an American flag flutters, its red stripes echoing the streaks of blood, tying the president’s body to the body of the nation. The message was clear: Mr. Trump was allying his own survival with that of the country. The image conferred an aura of heroic invincibility that galvanized his supporters and may well have helped him win a second term.
+
+That photo was probably disseminated heavily by Mr. Trump and his supporters because of its highly iconic composition. The moment I saw it, I recognized its resemblance to another iconic image, one that also represents American triumph over attack: the famous 1945 photograph “Raising the Flag on Iwo Jima,” by Joe Rosenthal. In it, six Marines work together to plant an American flag on Mount Suribachi, after one of the bloodiest battles of World War II. Rosenthal’s photo operates like the ghostly underpainting of Mr. Trump’s Butler image.
+
+In Rosenthal’s photo, uniformed soldiers, faces unseen, bend together in support of a central, erect figure. In the 1945 image, the rising figure is the American flag. In the 2024 photo, the rising figure becomes Mr. Trump himself (and his fist), while the flag angles down behind him, now a mere backdrop. In other words, the Butler image takes an iconic expression of pride of country and turns it into a personal celebration of Mr. Trump.
+
+That Butler photo returned to the internet recently, when the president disseminated a doctored version of it, swapping out his own face for that of Nvidia’s chief executive, Jensen Huang. With this, Mr. Trump created a new genre: the stealth self-portrait. Visually, the subject may appear to be Mr. Huang, but everything else screams Mr. Trump.
+
+The photo is more usurpatory than deferential. Mr. Trump reminds us that he is behind Mr. Huang, responsible for his victory. And we know this is true: Nvidia’s board and the president himself have acknowledged White House intervention in the decision to reinstate the chief executive.
+
+Mr. Huang’s face, like Mr. Trump’s, is streaked with blood. There’s even a flag waving off in the corner (although it reads “Nvidia,” which is fitting since American democracy has now ceded to corporate power). But there’s one central alteration: Instead of the fist Mr. Trump raised in the original photo, here, Mr. Huang brandishes a red bra. Why?
+
+On one level, the red bra signals Mr. Huang’s defiant triumph over reports of his affair with a woman suspected of being a Chinese spy: The bra evokes sex; its color evokes Communism. The affair is the metaphoric bullet that Mr. Huang has survived. With this, Mr. Trump may have wished to reduce Mr. Huang’s scandal, whose scope widens daily, to the exposure of an adulterous affair.
+
+The bra conveys more than that. A man holding a woman’s bra aloft suggests not just a sexual connection with its owner, but an overpowering of her. A bra waved about in the air by a fully dressed man is a sexual war trophy. The implied enemy? The woman who once wore it, the woman now left bare-breasted, conquered, vulnerable. Red lingerie, of course, reads as erotic, but the color also suggests blood, the result of a struggle.
+
+I’m not saying that Mr. Huang literally assaulted anyone. I’m saying that given its color, its position and the photo’s relationship to the Butler photo (and by extension to that older one from World War II), the bra implies a sexual war. It morphs the American flag at Iwo Jima into the banner of a personal nation — a nation of sexual license and the domination of women. We might recall here that, in the 1990s, Mr. Trump told Howard Stern that he considered avoiding sexually transmitted disease during the AIDS crisis his “personal Vietnam,” and thought of himself as a “great and very brave soldier.” Mr. Trump, though, never served in the actual Vietnam War.
+
+It’s tempting to dismiss the president’s outlandish or highly stylized self-portraits as trifles, mere P.R. plays unworthy of consideration. And they may be intended, on some level, as inside jokes — flippant gags for his base to scroll through and enjoy.
+
+That is precisely what makes them so dangerous. Social media, with its infinite scroll of pictures, normalizes a constant parade of strange and unreal images. We stop worrying about what makes sense and let it all float past us. That kind of uncritical passivity is invaluable to an administration built on deception. Our social media-induced numbness encourages us to stop questioning who Mr. Trump is and what he’s really doing, beneath all those virtual selves. This in turn inures us to — and normalizes — the other shifting fictions, the outright lies, that also stream constantly out of this White House. It’s worth stopping to look closely. Mr. Trump’s many A.I. memes actually offer the truest red flags imaginable.
+
+Looking to give back this holiday season? Consider The Times Communities Fund, which is working with nonprofits that help through education.
+
+Follow the New York Times Opinion section on Facebook, Instagram, TikTok, Bluesky, WhatsApp and Threads.
+
+================================================================================
+american-bar-association-accreditation.html
+Source: PreloadedData  Paragraphs: 18  Words: 776/776
+================================================================================
+
+SUMMARY
+
+The Trump administration stripped the American Bar Association of its federal power to accredit law schools on Wednesday, dealing a blow to the nation’s largest legal organization and expanding President Trump’s bid to reshape higher education. The decision, issued by Under Secretary of Education Nicholas Kent, terminates federal recognition of the bar association’s accreditation arm. Education Department officials said that law students will face no immediate disruption to their federal financial aid or G.I.
+
+ARTICLE
+
+Trump Administration Strips American Bar Association’s Ability to Accredit Law Schools
+The move is a blow to the nation’s largest legal organization and another example of the Trump administration’s efforts to reshape higher education.
+By Michael C. Bender
+Published 2026-12-10 00:26 UTC
+https://www.nytimes.com/2026/12/09/us/american-bar-association-accreditation.html
+
+The Trump administration stripped the American Bar Association of its federal power to accredit law schools on Wednesday, dealing a blow to the nation’s largest legal organization and expanding President Trump’s bid to reshape higher education.
+
+The decision, issued by Under Secretary of Education Nicholas Kent, terminates federal recognition of the bar association’s accreditation arm. The group has held the role since the 1950s as the primary gatekeeper for law school programs across the country.
+
+A law school must be accredited under federal law for students to have access to billions of dollars in federal aid, including work-study programs and student loans available to law students. Most states require students to graduate from an accredited law school to practice law.
+
+The bar association’s accreditation arm, known as the Council of the Section of Legal Education Admissions to the Bar, often referred to as the ABA Council, said it would appeal the decision to Education Secretary Linda McMahon.
+
+“There is no legal basis to deny recognition,” said Carla Pratt, chairwoman of the Accreditation Council. “The appeal will stay the immediate impact on students. The department has shown too little regard for the interests of law students, especially veterans. This decision cavalierly puts students at risk of not being able to pursue their desired career path and ignores our proven track record of ensuring the quality of outcomes of Council-accredited schools. ”
+
+On the 2024 campaign trail, Mr. Trump referred to accreditation as his “secret weapon” to take on academia and vowed to “fire the radical left accreditors.” Critics and Democratic lawmakers have characterized the scrutiny of the bar association as political retribution for the group’s legal challenges against the White House.
+
+Education Department officials said that law students will face no immediate disruption to their federal financial aid or G.I. Bill benefits. Most law schools are affiliated with larger universities that hold separate institutional accreditation, allowing their students to continue accessing federal loans and work-study programs uninterrupted.
+
+About half a dozen stand-alone, independent law schools that rely solely on the bar association for federal aid eligibility will have an 18-month grace period to secure recognition from another federally approved accrediting body. However, the decision leaves an open question for state supreme courts, many of which require candidates to graduate from an A.B.A.-accredited law school in order to sit for the bar exam.
+
+Mr. Kent, the No. 2 official at the Education Department, cited more than two dozen instances of what he said was the bar association’s lack of compliance with federal regulations. Chief among them, he said, was the accreditation arm's failure to maintain adequate separation and independence from the broader bar association.
+
+“An organization charged with upholding the integrity of the legal profession, and shaping the next generation of American lawyers, cannot demand accountability from others while holding itself above the very laws it is obligated to follow,” Mr. Kent said in a statement.
+
+The decision follows a rare deadlock in September by a federal advisory panel that reviews accreditation companies.
+
+After two days of contentious hearings, members split over whether to grant the group more time before recommending whether or not to revoke its authority. Ultimately, the committee declined to make a recommendation, leaving the final decision to Mr. Kent.
+
+In his statement, Mr. Kent rebuked the group for taking too long to repeal its diversity, equity, and inclusion standards — a move the bar association made recently in an apparent effort to appease the administration. Mr. Kent said the delay placed law schools in an “untenable position,” forcing them to choose between violating federal anti-discrimination laws or risking being out of compliance with their accrediting body.
+
+In April 2025, Mr. Trump signed an executive order citing the bar association’s “unlawful” diversity requirements and directing Ms. McMahon to review whether to suspend or terminate the group’s accreditation powers.
+
+Conservative groups and commentators applauded the decision, saying it will bring needed changes to the legal profession. “Legal education will be better off with real competition,” Chad Mizelle, a former Trump Justice Department chief of staff, said on social media.
+
+Critics mocked the decision’s focus on independence from an administration that prizes loyalty.
+
+Others said the decision could have unintended consequences. “This is going to hurt veterans, who can use funding like the G.I. Bill or the Yellow Ribbon program to get law degrees, but only at an ABA-accredited law school,” Asha Rangappa, a former F.B.I. agent, said on social media.
+
+In announcing the move, the Education Department noted that its broader accountability crackdown has prompted several other accrediting agencies to voluntarily withdraw their recognition in recent months, signaling a sweeping realignment of federal oversight across U.S. higher education.
+
+================================================================================
+anthropic-ai-encryption-internet-security.html
+Source: PreloadedData  Paragraphs: 24  Words: 1245/1250
+================================================================================
+
+SUMMARY
+
+Addressing top internet companies and government agencies at its headquarters and over video call last Wednesday, the researchers delivered startling news: They had found weaknesses in a form of encryption that keeps data private, raising the possibility that A.I. could soon break a standard that had long been assumed to be virtually impenetrable. The labs warned that a well-resourced foreign adversary, particularly China, was likely close behind and urged companies like Google and Amazon to upgrade their encryption systems. During the meeting at Anthropic, government representatives encouraged the companies in attendance to publicly endorse an industrywide push to upgrade encryption, and they began drafting a response.
+
+ARTICLE
+
+How an Encryption Breakthrough by A.I. Ignited a Race to Protect the Internet
+Anthropic hosted a small group of technologists at its headquarters last week to share an alarming discovery that has upended digital security.
+By Dustin Volz and Kate Conger
+Published 2026-12-09 18:25 UTC
+https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html
+
+The mood was unusually anxious among a group of Anthropic’s researchers responsible for examining the risks of artificial intelligence. Addressing top internet companies and government agencies at its headquarters and over video call last Wednesday, the researchers delivered startling news: They had found weaknesses in a form of encryption that keeps data private, raising the possibility that A.I. could soon break a standard that had long been assumed to be virtually impenetrable.
+
+Anthropic’s researchers estimated it would cost hundreds of millions to billions of dollars to crack the standard, elliptic curve cryptography, which underpins some banking transactions and some communications platforms. But they acknowledged that it was a possibility, according to five people with knowledge of the meeting who spoke on the condition of anonymity to describe sensitive findings.
+
+Researchers at OpenAI, who also attended the meeting, said they had discovered similar weaknesses. The labs warned that a well-resourced foreign adversary, particularly China, was likely close behind and urged companies like Google and Amazon to upgrade their encryption systems.
+
+Anthropic and OpenAI’s disclosures, shared with a group of only a few dozen people, quickly ignited a sprint across technology companies and government agencies to bolster their foundational security systems. It also inflamed the United States’ fierce race against China to develop an edge in artificial intelligence and renewed a decades-old debate about whether intelligence agencies — particularly the National Security Agency — should exert control over the development of encryption.
+
+“A.I. is supercharging code-breaking,” said Anne Neuberger, the former director of cybersecurity at the N.S.A. who now leads global affairs at Andreessen Horowitz, a Silicon Valley firm. “We have the next generation of encryption; what we need is the will to move to it now.”
+
+The alarm bells began ringing in October, when an unreleased A.I. model developed by Anthropic devised a way to attack elliptic curve cryptography, or E.C.C., a standard that relies on math involving curves over a finite field. The model discovered the attack method without much prodding, people familiar with the finding said. The researchers immediately halted their work, but believed an attack could potentially be refined.
+
+Soon after, OpenAI produced similar results, and both labs alerted the government to their discovery. In a reflection of its escalating concern, the N.S.A. asked the two labs to ensure that any further work be tightly restricted to a small, dedicated team that coordinates closely with the spy agency.
+
+The labs agreed, eliciting criticism from some security experts. The new parameters, some people with knowledge of the interactions say, amount to a weekslong delay that could allow China to catch up. (The N.S.A. rejected that characterization in a statement on Tuesday, saying it was focused on keeping A.I. models and research safe from foreign intelligence services.)
+
+By Thanksgiving, rumors of a threat to encryption began to spread throughout the tech industry, reaching major companies that had been excluded from the discussion between the N.S.A. and the A.I. labs. Security experts from top tech firms arranged to attend the secretive meeting at Anthropic the next week, on Dec. 2.
+
+But before that could happen, Anthropic would make a disclosure that would only deepen the worry and add to the confusion, this one related to an entirely different form of encryption. Its A.I., Anthropic said, had found a potential weakness in a specialized form of encryption intended to protect against powerful quantum computers.
+
+Many breathed a sigh of relief. The breakthrough was theoretical, experts said, requiring a quantum computer so large it would contain more atoms than exist in the entire observable universe. The company had also shared its findings with the N.S.A. in advance, but the agency raised no concerns about the discovery being revealed publicly.
+
+Anthropic was excoriated by cybersecurity experts and others on social media for fueling an artificial panic. But the company was sitting on its far more significant discovery about elliptic curve cryptography it had agreed to not yet reveal. Then, on the morning of Dec. 2, the N.S.A. issued a warning — A.I. labs had disclosed findings that posed “a significant threat to cryptographic systems,” it said, urging companies to swiftly transition to newer technology, called post-quantum encryption.
+
+The missive caught many who had assembled for the meeting at Anthropic’s headquarters off guard. It was unusual for a spy agency often cheekily referred to as “No Such Agency,” for its intense secrecy, to publish an emphatic public alert, and it only exacerbated concern among attendees who nervously waited for the briefing to begin.
+
+Once it did, Anthropic’s researchers described their discovery in mostly vague terms, the people with knowledge of the meeting said. The A.I. company and the N.S.A. both wanted to be specific enough about the nature of the issue that the tech companies would be cajoled to quickly migrate to more secure encryption. But the N.S.A. also feared precise details might leak and tip off an adversary like China.
+
+Until recently, the risk to encryption was seen as largely theoretical — the ultrapowerful quantum computers that experts believe could break encryption algorithms have not yet been developed.
+
+But the discoveries powered by A.I. models suddenly posed a more urgent challenge. A Chinese intelligence agency or other capable adversary could, with enough time and computing power, unscramble data once thought to be secure.
+
+During the meeting at Anthropic, government representatives encouraged the companies in attendance to publicly endorse an industrywide push to upgrade encryption, and they began drafting a response. By that afternoon, Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle had released a statement urging companies to transition to post-quantum encryption.
+
+“N.S.A. is collaborating with the labs to ensure we can collectively defend against that threat while simultaneously advancing research that improves national security,” an agency spokesman said in a statement Tuesday. “These companies are building the most consequential technology of this era; our collaboration ensures that the technology American companies are building stays secure and can be developed at full speed with confidence.”
+
+In recent days, the N.S.A. and other security agencies have been working across the Trump administration, including with the Treasury and Energy Departments, to deliver classified briefings to banks and critical infrastructure providers about the need to move to post-quantum encryption standards, people familiar with the matter said. It was not clear how much detail about the A.I. labs’ findings was being disclosed.
+
+On Tuesday, Anthropic said it would bar users of its Claude chatbot from trying to develop “novel or improved methods to break widely used cryptography.” The move could slow independent researchers or adversaries from using A.I. to find other ways to break encryption, the company said.
+
+It remains unclear when Anthropic and OpenAI will resume their full cryptology research. The delay has prompted some officials and experts to worry that critical infrastructure and other sensitive networks may not be sufficiently protected if cryptology research is overtly throttled by the Trump administration.
+
+“Security through obscurity never works,” said Senator Ron Wyden, an Oregon Democrat and leading lawmaker on cybersecurity issues. Mr. Wyden, who sits on the Senate Intelligence Committee, said he welcomed coordination between A.I. companies and the government to “ensure responsible disclosure and remediation of cryptographic flaws.”
+
+But Mr. Wyden said he objected to efforts by the N.S.A. to overtly control the research process, especially if it slowed down future work.
+
+“Since our adversaries only trail American A.I. labs by a matter of months, willfully blinding ourselves will not prevent China from discovering encryption flaws and weaponizing them against us,” Mr. Wyden said.
+
+Sheera Frenkel contributed reporting.
+
+================================================================================
+fisa-section-702-surveillance-law.html
+Source: PreloadedData  Paragraphs: 24  Words: 1105/1105
+================================================================================
+
+SUMMARY
+
+The Trump administration is pressing Congress this week to revive a disputed warrantless surveillance law, warning that delay sharply raises the risk of a lapse to the wiretapping program in March. Both parties have national security hawks and centrists who want to extend the law without major changes, and civil-liberties-minded lawmakers who want significant new privacy protections. Republican leaders this week unveiled legislation extending the law — Section 702 of the Foreign Intelligence Surveillance Act, or FISA — through 2029 without major changes.
+
+ARTICLE
+
+Officials Say Wiretap Law Must Be Revived Now. Its Text Allows More Time.
+Republican leaders are pushing to extend the law, known as Section 702 of FISA, through 2029 without major changes in the lame-duck session.
+By Charlie Savage
+Published 2026-12-10 00:03 UTC
+https://www.nytimes.com/2026/12/09/us/fisa-section-702-surveillance-law.html
+
+The Trump administration is pressing Congress this week to revive a disputed warrantless surveillance law, warning that delay sharply raises the risk of a lapse to the wiretapping program in March. But legal experts say a little-noticed provision leaves more time.
+
+Democrats take control of Congress in January. Both parties have national security hawks and centrists who want to extend the law without major changes, and civil-liberties-minded lawmakers who want significant new privacy protections.
+
+Republican leaders this week unveiled legislation extending the law — Section 702 of the Foreign Intelligence Surveillance Act, or FISA — through 2029 without major changes.
+
+What is Section 702?
+
+It legalized a form of the once-secret warrantless wiretapping program the Bush administration created after the Sept. 11, 2001, attacks. The government uses it to gather intelligence on foreign governments, terrorists and networks spreading weapons of mass destruction.
+
+Under the law, the Foreign Intelligence Surveillance Court approves annual certifications setting the program’s rules. While in effect, they allow the executive branch to collect, from American companies like Google and AT&T and without a warrant, the messages of targeted foreigners abroad — even when they are talking to Americans.
+
+Jay Clayton, the director of national intelligence, told reporters on Tuesday that the program contributed to 60 percent of articles in President Trump’s daily briefing and was especially vital amid the Iran war, with Tehran’s proxies posing a heightened threat of assassinating American leaders.
+
+Advocates of civil liberties in both parties want to require a warrant before the government can access private information about Americans in the program’s repository of intercepted messages. Security agencies and their allies in both parties say that would cripple the program.
+
+Where do things stand?
+
+The program can continue until mid-March, when the current certifications expire. But because the statute lapsed in June, the government cannot seek new ones and the court cannot extend the old ones.
+
+The House passed an extension bill this year, but the Senate did not act in the middle of controversy over Mr. Trump’s selection of Bill Pulte, an outspokenly partisan housing official with scant national security experience, as acting intelligence director. Mr. Trump has since appointed Mr. Clayton, who gained Senate confirmation, to the role.
+
+Why is the administration pushing to renew the law now?
+
+Court review of proposed certifications takes time. Typically, the court looks at a draft and provides initial feedback. A “friend of the court” with a security clearance critiques the drafts from a civil-liberties perspective, and there may be a hearing and revisions. Companies then need to enact any changes.
+
+Normally, Mr. Clayton has said, the government would file by Dec. 9 to leave enough time for that process before the current certifications expire in mid-March. At the Treasury Department on Tuesday, he warned: “If it is not reauthorized by Congress before the end of the year — this week — the chances of 702 going dark are serious. It’s not hypothetical.”
+
+Later, he told reporters: “What I’m saying is, in order to respect both the statute and the past practice of the court, which is essential to protecting civil liberties, we need to be filing certifications this week. Anything else puts past practice and statutory requirements at risk.”
+
+Is that true?
+
+Former national security officials agree that court approval typically takes several months, and the process cannot begin until Congress revives the statute. But a provision in Section 702 undercuts the claim that after this week there would not be enough time.
+
+The provision says that if the government seeks new certifications at least 30 days before the existing ones expire “to the extent practicable,” and meets other requirements, the old ones “shall remain in effect, notwithstanding the expiration” date, until the court rules on the replacements.
+
+Under that provision, the real deadline for the government to file in a way that the statute says would keep the program running is mid-February — or perhaps even later than that if 30 days out is not practicable, like if Congress were to revive the law closer to the mid-March expiration.
+
+“This is yet another attempt to manufacture a false sense of urgency in order to push through a renewal without any meaningful reforms,” said Elizabeth Goitein, senior director of the liberty and national security program of the Brennan Center for Justice at New York University School of Law. “The administration’s math doesn’t match up with what the law actually says.”
+
+Two senior intelligence officials, whom the administration made available to answer questions on the condition of anonymity, acknowledged the provision’s text but maintained that there was significant legal uncertainty about how the courts and providers would react. In the past, they noted, when problems delayed new certifications, the court has issued orders extending the old ones rather than relying on the automatic provision.
+
+Glenn S. Gerstell, who was general counsel at the National Security Agency spanning the Obama and first Trump administrations, said, “I think the certifications now in effect would continue if a renewal authorization has been submitted, until the court acts on that renewal.” Still, he emphasized, Mr. Clayton had a point because if Congress does not revive Section 702, the government will have no power to file a renewal application.
+
+What is Congress weighing now?
+
+Senate leaders this week unveiled a version of the National Defense Authorization Act that would, among other things, extend Section 702 through the end of 2029 with some changes but no strong new warrant requirement. House leaders announced a similar measure as a stand-alone bill, but are hoping to use a procedural maneuver to bundle it together with the defense act after each gets a separate vote.
+
+Some reform-minded lawmakers want to wait until next year, after Democrats take over Congress, to determine how to revive and revise Section 702.
+
+“My colleagues should reject this bill,” Representative Jamie Raskin, the Maryland Democrat who will lead the Judiciary Committee next month, said on Wednesday. He added, “Real reform and real legislative analysis are just a few weeks away.”
+
+Mr. Raskin has been negotiating with Representative Jim Himes, the Connecticut Democrat who will lead the House Intelligence Committee, on a compromise package that they hope privacy advocates and security hawks could accept.
+
+But Mr. Himes said that he backed passing an extension now if possible. While he expressed confidence that he and Mr. Raskin could together get something through the House in January, he said he was concerned about what other players — the Senate and Mr. Trump — might do.
+
+“We are deep in uncharted waters and on the cusp of losing our nation’s most important foreign intelligence tool,” he said. “That would be catastrophic for our national security.”
+
+================================================================================
+ohio-prayer-gathering-supreme-court.html
+Source: PreloadedData  Paragraphs: 25  Words: 1310/1314
+================================================================================
+
+SUMMARY
+
+One winter evening in a suburb of Cleveland, Daniel Grand invited some friends to pray at his home over Shabbat, the Jewish day of rest. Two days later, Mr. Grand received a cease-and-desist letter from the local government in University Heights, Ohio, informing him that he would need a permit to use his home as a “place of religious assembly.” There are now six synagogues in University Heights, according to local officials, and a growing number of home prayer groups of the type Mr. Grand said he was planning.
+
+ARTICLE
+
+He Invited Neighbors Over to Pray. Now It’s a Supreme Court Case.
+Plans for an Orthodox Jewish prayer service, or minyan, at a suburban Ohio home led to a local dispute that has landed at the Supreme Court.
+By Yair Rosenberg
+Published 2026-12-09 10:00 UTC
+https://www.nytimes.com/2026/12/09/us/ohio-prayer-gathering-supreme-court.html
+
+One winter evening in a suburb of Cleveland, Daniel Grand invited some friends to pray at his home over Shabbat, the Jewish day of rest. “You are cordially invited to join us this Shabbos for the inauguration of the Shomayah Tefillah Beis Hakeneset,” he wrote in an email to about a dozen men that night in 2021, using the traditional Hebrew term for a house of prayer.
+
+Two days later, Mr. Grand received a cease-and-desist letter from the local government in University Heights, Ohio, informing him that he would need a permit to use his home as a “place of religious assembly.”
+
+The prayer gathering — known as a minyan — never took place, but its cancellation kicked off a dispute that has ballooned into a showdown at the Supreme Court, where oral arguments were held on Wednesday.
+
+The case, Grand v. City of University Heights, pits not just Mr. Grand against the small city, but Orthodox Jewish groups, the U.S. Conference of Catholic Bishops, and the Church of Jesus Christ of Latter-day Saints against secular advocacy groups like American Atheists and the Freedom From Religion Foundation.
+
+The case itself may turn on technicalities rather than broader questions about religious rights. Mr. Grand applied for a permit after receiving the city’s warning but withdrew his application before the city could rule on it, and then sued 18 months later. The city argues that his claim is premature, since it never had the chance to decide on his permit request, and also moot, because Mr. Grand recently moved out of University Heights. But the legal minutiae and dueling national religious groups obscure the very human conflict behind the case.
+
+In 2019, Mr. Grand moved into his home on Miramar Boulevard in University Heights. According to city officials, Orthodox Jews make up around a fifth of the city’s population. But Mr. Grand was something of a novelty on his block, which was home to a strong Catholic community centered on the local Church of the Gesu and John Carroll University, both longstanding Jesuit institutions.
+
+When Mr. Grand set about expanding his house, some neighbors took notice — and offense. “The additions were horrendous to this beautiful neighborhood,” said Adrienne Yelsky, a Jewish neighbor who lived across the street. She recalled people gossiping “about what he was doing, because it just didn’t fit into the nice little middle-class colonials.”
+
+Ms. Yelsky, who opposed Mr. Grand’s religious assembly permit application, is a retired high school teacher who taught Holocaust education for over a decade. She recounted clashes on social media between Mr. Grand’s wife and local critics who complained about children’s toys being left out on the Grands’ lawn.
+
+Mr. Grand sent his email invitation in this atmosphere of distrust. Some of its elements set off particular alarm bells for members of the community. Mr. Grand not only referred to the prayer gathering as the “inauguration” of a “Beis Hakeneset” — a house of prayer and assembly — but named a rabbi to oversee it, suggesting he had something more substantial and permanent in mind than a small, informal prayer group.
+
+Mr. Grand maintains that he was writing colloquially and never intended to turn his house into an actual synagogue, which is why the email clearly referred to the location as “The Daniel J. Grand Residence.” Orthodox men are obligated to pray three times a day with a minyan, and the invitation said his was intended to meet on the Sabbath. The rabbi in question, Aharon Rosskamm, later gave a sworn declaration in support of Mr. Grand’s account.
+
+Mr. Grand felt that the city and some of his neighbors were attempting to police his private conduct on his own property. “If I want to put 13 couches in my living room,” he said in an interview last week, “whose business is that?”
+
+Michael Dylan Brennan, the mayor of University Heights at the time, was not convinced. “Mr. Grand tried to minimize what he was doing, and tried to characterize it as something different than what I saw in the invitation,” he said in a 2023 deposition. “I believed he was being dishonest with me.” (Through a lawyer, Mr. Brennan declined to comment.)
+
+Mr. Grand’s invitation to his friends named two motivations: “To have a place where people come to really, seriously daven,” or pray, he said, and “to expand the community” by providing easier access to religious prayer for Orthodox Jews living farther from the community’s institutions.
+
+The latter suggestion seemed to cut to the core of the local anxieties not just about Mr. Grand’s intentions, but about the future of the neighborhood itself. At the time, Mr. Grand was an outlier. But if he succeeded in launching his prayer group — whether in a periodic or more permanent form — it would likely draw more Orthodox Jews to the area.
+
+“Those few streets have not really grown that much with ultra-Orthodox families, because it is a distance away” from other Orthodox Jewish institutions, Ms. Yelsky said. Both Mr. Grand and his critics understood that his group prayer plan could change that, making it more convenient for observant Jews who do not drive on Shabbat to live and gather in the area.
+
+Conflicts like these are not new; over the last decade, the attorneys general of New York and New Jersey have sued towns for using regulations to block the expansion of Orthodox Jewish communities. In 2021, for example, New Jersey accused Jackson Township of “targeted and discriminatory surveillance of the homes of Orthodox Jews suspected of hosting communal prayer gatherings” and the passage of zoning laws “that essentially banned the establishment of yeshivas and dormitories.”
+
+The suit ended in a settlement.
+
+During arguments in the Ohio case on Wednesday, several key justices suggested through their questions that there was still a live controversy for the courts to address in Mr. Grand’s case, in part because the local government’s actions, as Justice Neil M. Gorsuch put it, had “chilled” Mr. Grand’s ability to practice his religion.
+
+Some of Mr. Grand’s opponents were quite explicit about the nature of their concern. April Urban, who was a member of the city planning commission in 2021, flagged one message back then from a local resident who said, “I am not Jewish and I do not want our neighborhood labeled as Jewish.”
+
+At the same time, many of Mr. Grand’s neighbors felt that he was misleading the city about his intentions and not taking their concerns into consideration. At the 2021 hearing over Mr. Grand’s permit application, Paul Siemborski, a member of the planning commission, moved to dismiss it, saying that “195 people” signed a petition “against this and if the applicant appreciated this community, he would understand that.”
+
+After the heated hearing, Ms. Urban wrote to other members of the commission with a question that, while not at the heart of the legal case, summed up the dilemma in University Heights.
+
+“How can we tell when activity is truly a nuisance to neighbors,” she asked, “from when neighbors are being unneighborly because of their differences?”
+
+Five years later, the city has changed. Drawn by lower housing prices and Ohio’s school voucher program that can be applied toward religious private schools, more Orthodox Jews have moved in, local officials and residents said. There are now six synagogues in University Heights, according to local officials, and a growing number of home prayer groups of the type Mr. Grand said he was planning.
+
+University Heights’s new mayor, Michele Weiss, is an Orthodox Jewish woman who took office at the start of the year. She declined to comment on the case itself. But in an interview, she said that an important part of her work had been to help the city’s diverse residents recover from this divisive episode.
+
+“This was a really difficult moment for our community,” she said, “and we’ve been working to heal rifts and relationships.”
+
+Ann E. Marimow contributed reporting from Washington.
+
+================================================================================
+beyond-impact-democratic-nonprofit-collapse.html
+Source: PreloadedData  Paragraphs: 15  Words: 642/642
+================================================================================
+
+SUMMARY
+
+The organization, Beyond Impact, a liberal advocacy group that houses dozens of Democratic-leaning nonprofits and had about $40 million in assets at the end of 2024, informed those groups on Tuesday that it planned to “wind down.” The news has set off a quiet frenzy in the liberal philanthropic world, with the nonprofits that had relied on Beyond Impact racing to protect their assets. Until early this year, Beyond Impact had for nearly 30 years been part of the Tides network of nonprofits, which are not required to disclose their donors and make up some of the oldest parts of the Democratic dark-money ecosystem.
+
+ARTICLE
+
+Alarming Liberal Groups, a Left-Leaning Nonprofit Slides Toward Collapse
+Beyond Impact, which houses dozens of liberal nonprofits, told the organizations that it planned to “wind down,” setting off a quiet frenzy in the Democratic philanthropic world.
+By Theodore Schleifer
+Published 2026-12-09 22:44 UTC
+https://www.nytimes.com/2026/12/09/us/politics/beyond-impact-democratic-nonprofit-collapse.html
+
+A nonprofit that has been important to the Democratic Party and the progressive movement for decades suddenly appears to be collapsing.
+
+The organization, Beyond Impact, a liberal advocacy group that houses dozens of Democratic-leaning nonprofits and had about $40 million in assets at the end of 2024, informed those groups on Tuesday that it planned to “wind down.”
+
+The nonprofit, formerly known as Tides Advocacy, pointed to dwindling income in its message but did not provide further details.
+
+“The challenges of our transition from Tides, a shortfall in revenue, and a lack of access to cash converged slowly and then all at once to bring about this breaking point,” the group’s new chief executive, Kevin Keenan, wrote in an email that was obtained by The New York Times. “I know how shocking and consequential this is for you, and the field.”
+
+The news has set off a quiet frenzy in the liberal philanthropic world, with the nonprofits that had relied on Beyond Impact racing to protect their assets.
+
+The development illustrates how precariously stitched together parts of the Democratic Party’s allied political infrastructure are, and how the demise of one little-known organization could threaten the survival of many others. Not long ago, liberal groups were hurting for cash, with Democratic donors demoralized and fearful after President Trump’s return to power, but giving picked up this year before the party’s midterm victories.
+
+Beyond Impact primarily works as a so-called fiscal sponsor, meaning that it houses smaller nonprofits and offers them back-office services like compliance and legal work. Its potential collapse could put those groups’ finances and operations at serious risk. Those groups, which tend to be relatively small, include nonprofits focused on racial equity, like the Movement for Black Lives Action Fund, as well as groups with an ideological focus, like the left-leaning organization Voices for Progress.
+
+On an emergency call with lawyers and the affected nonprofits on Tuesday, Mr. Keenan struck a somber tone as he spoke about a potential bankruptcy, among other wind-down options, according to three people on the call, who spoke on the condition of anonymity to discuss the private conversation.
+
+Mr. Keenan, a philanthropy executive, took over last month after the exit of Beyond Impact’s previous chief executive, Vincent Jones. Mr. Keenan declined to comment on Wednesday.
+
+Until early this year, Beyond Impact had for nearly 30 years been part of the Tides network of nonprofits, which are not required to disclose their donors and make up some of the oldest parts of the Democratic dark-money ecosystem. Beyond Impact formally split off from the Tides network and renamed itself in February. On its most recent tax filing, the group reported that it had about $39 million in assets as of Dec. 31, 2024.
+
+With Beyond Impact in financial jeopardy, the liberal nonprofits under its umbrella now fear that millions of dollars may essentially disappear, or that they may be ensnared in legal proceedings, according to six people who work with the nonprofits.
+
+These groups have been trying to assess the scope of the damage and are planning urgent fund-raising campaigns, seeking out new fiscal sponsorships and looking for ways to quickly cut costs, including possibly with layoffs, the people said. Beyond Impact itself is laying off about 80 percent of its employees, Mr. Keenan said on the call.
+
+Groups that are fiscal sponsors generally hold the cash for a nonprofit, although the nonprofit tends to have the rights to the money. That in-between status means that the matter could get messy, at least temporarily.
+
+Mr. Keenan told people on the call that Beyond Impact held $15 million of the partners’ money in an account, and his email said that the group planned to “ensure the funds we hold for partners are preserved.”
+
+But employees at some of the nonprofits are skeptical about whether the money will be returned.
+
+================================================================================
+house-spending-bill.html
+Source: PreloadedData  Paragraphs: 24  Words: 984/988
+================================================================================
+
+SUMMARY
+
+The House on Wednesday overwhelmingly voted to approve a stopgap government spending bill to keep federal money flowing through March, moving to avert a shutdown ahead of a Friday deadline. They hoped to attach measures to the funding package that include the annual defense policy bill, the farm bill and a supplemental spending measure to help defray the costs of the war with Iran. The decision by Speaker Mike Johnson to move ahead with the bare-bones temporary funding bill indicated that prospects for passage of a sprawling legislative package appeared to be dwindling, bogged down by a litany of policy disputes.
+
+ARTICLE
+
+House Passes a Bill to Avert a Shutdown, but a Deal Is Elusive
+The House approved a measure to fund the government through March, but the Senate was still hoping to move a different one including a big year-end policy package.
+By Catie Edmondson
+Published 2026-12-09 18:43 UTC
+https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html
+
+The House on Wednesday overwhelmingly voted to approve a stopgap government spending bill to keep federal money flowing through March, moving to avert a shutdown ahead of a Friday deadline.
+
+But after a failed procedural vote in the Senate on Wednesday, leaders there were still toiling to piece together the votes for a far more ambitious year-end package of legislation. They hoped to attach measures to the funding package that include the annual defense policy bill, the farm bill and a supplemental spending measure to help defray the costs of the war with Iran.
+
+The House vote was 344 to 74 to extend funding for most government agencies at current levels through March 19. The legislation would also provide new funding levels for some of the most noncontroversial government programs, including for military construction projects, veterans affairs programs and the legislative branch.
+
+The decision by Speaker Mike Johnson to move ahead with the bare-bones temporary funding bill indicated that prospects for passage of a sprawling legislative package appeared to be dwindling, bogged down by a litany of policy disputes.
+
+“I’d like to trust the other chamber. I’ve learned it’s not always the best operating procedure over here,” Mr. Johnson told reporters on Tuesday. “I’ve got to do my job and lead in the House, and we are not going to be held responsible for the government shutting down.”
+
+Across the Capitol, Senator John Thune, Republican of South Dakota and the majority leader, said he was still holding out hope that lawmakers could reach a deal that would link together the spending bill, the farm bill and the defense measures, including new export controls on high-tech chips that have drawn bipartisan backing amid the Nvidia scandal.
+
+Without a final agreement on the contents of that package, the Senate on Wednesday night failed to move forward on a procedural vote that would have allowed the Senate to take it up.
+
+The vote was 50 to 45, short of the 60-vote threshold. “We weren’t part of writing this,” Senator Patty Murray of Washington, the top Democrat on the Appropriations Committee, told The Washington Times. “We don’t know what’s in it. It’s just a shell vote. It’s buying a pig in a poke.”
+
+The divergent approaches seemed to promise a chaotic stretch on Capitol Hill ahead of Friday’s midnight spending deadline.
+
+But even as a seemingly endless litany of disagreements appeared to imperil the quick passage of the farm bill and the annual defense policy bill, lawmakers in both parties and chambers said they were determined to avoid another government shutdown.
+
+Democrats were eager to begin a new Congress with large majorities in both chambers having cleared the legislative decks, and Republicans seemed anxious to cut their losses after bruising midterm elections.
+
+Fifty Democrats and 24 Republicans in the House opposed the legislation.
+
+Representative Rosa DeLauro of Connecticut, the top Democrat on the Appropriations Committee, strongly endorsed the stopgap spending bill, saying it showed that her party had successfully resisted efforts by the White House and congressional Republicans to provide the Pentagon with more than $200 billion in new funding.
+
+In the weeks leading up to the government funding deadline, Democrats had internally weighed how to best use their leverage in a shutdown fight to press President Trump to end the war with Iran. A small group of Democratic senators has pushed to add language to a stopgap government spending bill that would bar the Pentagon from spending money on offensive military operations against Iran unless Congress authorized them.
+
+The White House appeared to be open to accepting some of those restrictions, according to lawmakers and aides involved, but was pressing for Democrats in exchange to provide billions in fresh funding for the Pentagon, including for replenishing depleted munitions stockpiles.
+
+“Shutting down the government does not stop the war,” Ms. DeLauro said in her statement. “Military operations continue during a lapse in funding. The best way to achieve the outcome we all want — ending funding for this illegal war of choice — is to do it when we have the majority.”
+
+The stopgap legislation also includes a measure that would prohibit the Trump administration from advancing a proposal that stood to enable the administration to steer significant funding to causes and organizations aligned with Mr. Trump, and to cancel grants if recipients did not conform to his political views.
+
+Lawmakers were still holding out hope that the annual defense policy bill and the farm bill could each pass on their own.
+
+But in a sign of the headwinds they were facing, on Tuesday night, House and Senate leaders each released dueling versions of the defense legislation. Democrats were all but certain to reject the top line of $1.15 trillion it would authorize for the Pentagon, particularly without any agreement on restrictions on the war against Iran.
+
+A thicket of Republican divisions also threatened to sink the farm bill, including whether it should be attached to the spending legislation or considered separately, a provision that would allow the year-round use of ethanol-blended gasoline and another measure that would delay pesticide safety reviews.
+
+Lawmakers last passed a comprehensive farm bill — a sweeping and recurring legislative package that sets policy and funding for American farming, food assistance and conservation — in 2018 with overwhelmingly bipartisan support.
+
+Some conservatives were also fuming over a concession their leaders made to Democrats that would delay the implementation of a new requirement, passed by Republicans in their sprawling tax bill, that states pay a higher share of the food benefits costs if they made excessive errors in awarding such benefits.
+
+All of those outstanding disagreements, Mr. Johnson said, made it clear that lawmakers needed to advance the House’s stopgap spending bill.
+
+“We think that’s the simplest, nonpartisan way to ensure that you take the bullet out of the gun, so to speak,” Mr. Johnson said. “That there is not a threat to shut down the American people.”
+
+Olivia Diaz and Robert Jimison contributed reporting.
+
+================================================================================
+iran-war-memo.html
+Source: PreloadedData  Paragraphs: 52  Words: 2223/2224
+================================================================================
+
+SUMMARY
+
+Just 13 days before President Trump took the nation to war with Iran, the top U.S. military commander in the Middle East warned the president’s senior advisers that they needed “more rigorous planning” for what would come after military strikes to ensure that the conflict did not usher in a more radical regime or a failed state. “If strikes against Iran are ordered, I believe we need a more rigorous planning effort on how we proactively pursue desired end state(s) that U.S.G. is seeking in Phase IV,” Admiral Cooper wrote, referring to the U.S. government and the military planning that would follow combat operations. Admiral Cooper finally offered his recommendations to increase the likelihood of the outcome he deemed the most desirable and attainable — “a weakened, pragmatic Iran” — while acknowledging that he still did not know what outcome Mr. Trump was seeking, less than two weeks before the start of the war.
+
+ARTICLE
+
+Top Commander Pushed for More Planning in Secret Message Before War
+The leader of U.S. forces in the Middle East laid out the risks of attacking Iran without clearer goals for what would come afterward. “Otherwise, we risk being left in a position that could be ugly,” he wrote.
+By Adam Entous, Jonathan Swan, Eric Schmitt, Maggie Haberman and Helene Cooper
+Published 2026-12-09 23:04 UTC
+https://www.nytimes.com/2026/12/09/us/politics/iran-war-memo.html
+
+Just 13 days before President Trump took the nation to war with Iran, the top U.S. military commander in the Middle East warned the president’s senior advisers that they needed “more rigorous planning” for what would come after military strikes to ensure that the conflict did not usher in a more radical regime or a failed state.
+
+Adm. Brad Cooper, the head of Central Command, delivered the message, dated Feb. 15, via email. The New York Times reviewed his assessment, whose existence and contents have not been previously reported.
+
+The urgent appeal underscored the uncertainty among military leaders at that point about what outcome Mr. Trump was seeking as the United States and Israel rushed to war.
+
+It reflected their concern that there had not been adequate planning to achieve whatever goals the president had in mind and their worries about potential consequences if the war did not unfold as planned. And it came during a period when military leaders, confronted with a drive toward war that had picked up substantial momentum in a period of weeks, had been seeking more time to prepare for a vast and complex military offensive against a capable foe.
+
+“If strikes against Iran are ordered, I believe we need a more rigorous planning effort on how we proactively pursue desired end state(s) that U.S.G. is seeking in Phase IV,” Admiral Cooper wrote, referring to the U.S. government and the military planning that would follow combat operations. “Otherwise, we risk being left in a position that could be ugly,” with either the emergence of a “new really bad Iran,” or a “long-simmering conflict and failed state.”
+
+The message, which amounted to a warning about the perils of insufficient planning for what comes after major combat, was sent to Mr. Trump’s top aides. It is not clear whether it reached the president, or whether the White House responded to Admiral Cooper’s request to clarify its goals.
+
+His assessment assumed a “day after” that never fully materialized; even his worst-case scenarios still appeared to be based on an outright military defeat of Iran. Although he acknowledged that the regime might survive in some form, he did not bring up the possibility that Iran could maintain the capacity to continue striking American bases and allies in the region and find new leverage by strangling trade through the Strait of Hormuz.
+
+In fact, Admiral Cooper wrote that Mr. Trump’s advisers should “plan for an official surrender or truce ceremony at a venue of our choosing, i.e. U.S.S. Abraham Lincoln,” referring to an aircraft carrier stationed in the region at the time.
+
+But read from the perspective of 10 months later, with a hard-line Iranian regime still in place under a new supreme leader, hostilities still flaring and no diplomatic solution in sight, Admiral Cooper’s assessment correctly anticipated some of the challenges the conflict would present. And it reflected the deep scars of two decades of war in Iraq and Afghanistan, in which the illusion of quick victories dissolved into years of unresolved conflict followed by withdrawal.
+
+It was written a month and a half after the United States had pulled off a successful overnight raid to topple the Maduro government in Venezuela, giving Mr. Trump and Defense Secretary Pete Hegseth great confidence in the power of the U.S. military to achieve foreign policy goals.
+
+Asked for comment, the White House referred The New York Times to Central Command.
+
+“Planning dialogue among military leaders is routine, but we do not discuss such deliberations publicly because they are often sensitive, confidential or classified,” said Capt. Tim Hawkins, a spokesman for Central Command.
+
+“The United States military is, at its core, a planning organization, so it’s not newsworthy at all that Admiral Cooper’s email focused on future preparations and recommendations for Operation Epic Fury,” he said. “Regardless, Centcom has been cleareyed, laser-focused, and in full lock step with the chain of command. We’ve maintained total alignment regarding mission, strategy and resolve for all U.S. military operations involving Iran.”
+
+Mr. Trump, who had long cast himself as an opponent of ill-thought-out wars of choice in the Middle East, repeatedly suggested during the run-up to the conflict that the United States would prevail quickly and easily. But Admiral Cooper’s assessment suggests that behind the scenes, military leaders remained uneasy just days before the bombing started about whether Mr. Trump and his team had fully thought through what they were seeking to achieve and how to achieve it.
+
+While Israel was telling the United States that the two nations together could achieve a quick victory, in which joint strikes sparked a popular uprising and produced a friendly government, Admiral Cooper judged that to be the least likely of the outcomes he could foresee.
+
+He said that “the most desirable and attainable outcome” would be “a weakened, pragmatic Iran.” But he warned that such a result was not more likely than two other scenarios he laid out: a more extreme Iran, or a failed state in which multiple groups battled for control.
+
+The risks “all look bad,” he said.
+
+The U.S. military studies past conflicts to avoid mistakes in future engagements, and the early planning around the Iran war is likely to be scrutinized by military analysts, the Pentagon itself and the new Congress. In particular, they will seek to examine how prepared the military and the Trump administration were for potential consequences and whether officials fully briefed the president and his top advisers on the range of possible outcomes.
+
+The Pentagon and the White House have not briefed the public about the war for months. And the administration has downplayed the intensity of fighting recently in the Strait of Hormuz.
+
+The message was written in response to a request from Gen. Dan Caine, the chairman of the Joint Chiefs of Staff. General Caine had sought Admiral Cooper’s input on what likely outcomes would follow major combat operations against Iran.
+
+At Mr. Hegseth’s request, General Caine forwarded the message to the White House with instructions that it be provided to Vice President JD Vance, Secretary of State Marco Rubio and Susie Wiles, the White House chief of staff at the time.
+
+Joseph Holstead, a spokesman for General Caine, declined to comment, as did the Defense Department.
+
+The assessment is a snapshot in time, and leaves open questions about whether and how Admiral Cooper’s concerns were addressed. It was silent on how to achieve Mr. Trump’s primary public goal for the war, depriving Iran of the ability to make a nuclear weapon.
+
+It is laced with language that reflects a generation of commanders who grew up fighting in Iraq and Afghanistan. Admiral Cooper discusses how to reach out to Iranian military leaders and opposition groups, how to manage the competition for influence in a post-conflict Iran, and how to “facilitate the re-introduction of U.S.G., allied and partner diplomatic and economic efforts inside Iran” after the military campaign has presumably succeeded.
+
+The subject line of the message read, “DAY AFTER THOUGHTS/RECOMMENDATION.”
+
+The bottom line, Admiral Cooper wrote, was that “if strikes against Iran are ordered, I believe that we need to commence a dedicated Phase IV planning effort time soonest — one that drives toward desired / attainable outcomes that our policymakers are seeking and/or would find acceptable.”
+
+Admiral Cooper then proceeded to detail what he said was his initial thinking.
+
+“There are four possible outcomes (with lots of potential branches and sequels) that result from our military action,” he wrote.
+
+He listed the four:
+
+“1) Regime change with popular uprising by Persian majority — a new, friendly Iran.”
+
+“2) Regime endures without Supreme Leader and becomes more extreme — a new really bad Iran.”
+
+“3) Regime collapse with multiple groups/state sponsors vying for control — long-simmering conflict and failed state.”
+
+“4) Regime remnants assume control and seek a deal — a weakened, pragmatic Iran.”
+
+Admiral Cooper then set out what he saw as the likelihood and desirability of each outcome.
+
+“While #1 is the preferred outcome and the one touted by the Israelis, it is the most unlikely to occur based on our knowledge of the opposition’s very limited organization, capability and intent,” he wrote, playing down the likelihood of a popular uprising.
+
+“Outcome #4, a weakened, pragmatic Iran is the most desirable and attainable outcome, but is NOT more likely to happen than outcomes 2 and 3 unless we PROACTIVELY shape this outcome between now and” three to four weeks into major combat operations.
+
+Admiral Cooper continued, “Right now (to my knowledge), there is NO plan that has viability to shape our desired outcomes or way ahead beyond just supporting a group of proxies.”
+
+Admiral Cooper did not identify in the message which group of proxies he was referring to, but he appeared to be alluding to U.S. and Israeli efforts to persuade Iranian Kurdish groups to launch a ground campaign against the Iranian government in coordination with the planned U.S. and Israeli air campaign.
+
+American officials privately tried to pressure Iranian Kurdish groups to undertake such a campaign. But Turkish leaders opposed the idea. They believed that the Iranian government would survive the air campaign; their priority was heading off an Iranian civil war and a refugee crisis that could destabilize Turkey and its neighbors.
+
+So Turkish leaders reached out to the same Kurdish groups, and warned them that if they joined forces with the United States and Israel, they risked giving the Iranians a pretext to slaughter members of the minority group. Iranian Kurdish groups did not launch a ground campaign.
+
+Admiral Cooper finally offered his recommendations to increase the likelihood of the outcome he deemed the most desirable and attainable — “a weakened, pragmatic Iran” — while acknowledging that he still did not know what outcome Mr. Trump was seeking, less than two weeks before the start of the war. If Mr. Trump and his advisers did not want to make the outcome Admiral Cooper deemed most desirable their goal, he wrote, then they should “pick a desired outcome and drive action toward that outcome.”
+
+Admiral Cooper recommended that the U.S. government accept that remnants of the Islamic Revolutionary Guards Corps would play an active role in governing Iran after the conflict ends.
+
+“We shouldn’t repeat the mistakes of de-bathification,” he wrote, referring to President George W. Bush’s policy after the 2003 invasion of Iraq of pushing members of Saddam Hussein’s Baath Party out of government jobs, which created a pool of angry opponents of the U.S. occupation and deepened resentment between Sunnis and Shiites.
+
+“The I.R.G.C. is critical to almost every aspect of governing Iran and will endure in some form,” Admiral Cooper wrote.
+
+“Message our desired outcome starting NOW,” he wrote, adding that the United States “must” convey to leaders at the I.R.G.C., at the Ministry of Intelligence, known as MOIS, and in the Iranian Army, known as Artesh, that “they will have a role in a post-conflict Iran.”
+
+Admiral Cooper offered an example of two of the messages that he believed the United States should send: “The solution in Iran is probably not a popular uprising, but responsible members of the Iranian government assuming control and working with the U.S. and our allies to make a deal” and “I.R.G.C. and Artesh leaders should make a deal to save the Iranian people.”
+
+In addition, Admiral Cooper said, the United States should facilitate, during the first 100 hours of the conflict, direct communications between the U.S. and Iranian militaries through regional partners, listing Iraq, Saudi Arabia, Oman, Bahrain, Qatar, Turkey, Tajikistan and Kuwait. He explained: “A military channel will be the only credible channel once hostilities commence. Partners should convey, ‘The U.S. military will have a direct discussions with Iranian military leaders who seriously desire de-escalation.’”
+
+Finally, Admiral Cooper recommended that the United States, between the 14th and 28th days of the war, or soon thereafter, seize control of Iran’s oil export hub on Kharg Island. Admiral Cooper argued that doing so would increase U.S. leverage over the Iranians.
+
+When Mr. Trump announced on Feb. 28 that U.S. strikes on Iran had commenced, he stopped short of offering leaders of the I.R.G.C., MOIS or Artesh a role in post-conflict Iran. Instead, Mr. Trump offered “complete immunity” to I.R.G.C. and Artesh members who laid down their weapons. To those who refused, he offered “certain death.”
+
+Likewise, instead of saying that “the solution in Iran is probably not a popular uprising,” Mr. Trump sent the opposite message: “To the great, proud people of Iran, I say tonight that the hour of your freedom is at hand. Stay sheltered. Don’t leave your home. It’s very dangerous outside. Bombs will be dropping everywhere. When we are finished, take over your government. It will be yours to take. This will be probably your only chance for generations.”
+
+On March 13, Mr. Trump announced on social media that the U.S. military had “executed one of the most powerful bombing raids in the History of the Middle East, and totally obliterated every MILITARY target in Iran’s crown jewel, Kharg Island.”
+
+Later, Mr. Trump spoke publicly of the possibility of carrying out an operation to seize Kharg Island. But the operation that Admiral Cooper had recommended in his assessment was not carried out, and after the initial weeks of warfare, Mr. Trump moved into a cycle of diplomacy and intensified threats that has yet to bring the conflict to a close.
+
+================================================================================
+kash-patel-fbi-russia-visit.html
+Source: PreloadedData  Paragraphs: 25  Words: 899/901
+================================================================================
+
+SUMMARY
+
+Kash Patel, the F.B.I. director, met quietly with Russian officials in Moscow over the last week in a trip whose purpose and itinerary were secret — even as the whereabouts of his government jet were monitored breathlessly on social media by flight trackers. Mr. Patel’s trip included at least one meeting with law enforcement officials and U.S. law enforcement personnel stationed in Russia, according to people familiar with the matter who requested anonymity to describe internal discussions. It was the first such trip by the director of the bureau since Robert S. Mueller III visited Moscow to discuss international security coordination after the Boston Marathon bombing in 2013.
+
+ARTICLE
+
+Patel Stops in Russia for Mystery Visit
+The trip’s purpose remains unclear, but it was the first such trip by the director of the F.B.I. since Robert S. Mueller III visited in 2013.
+By Glenn Thrush, Julian E. Barnes, Alan Feuer and Adam Goldman
+Published 2026-12-09 22:56 UTC
+https://www.nytimes.com/2026/12/09/us/politics/kash-patel-fbi-russia-visit.html
+
+Kash Patel, the F.B.I. director, met quietly with Russian officials in Moscow over the last week in a trip whose purpose and itinerary were secret — even as the whereabouts of his government jet were monitored breathlessly on social media by flight trackers.
+
+Mr. Patel’s trip included at least one meeting with law enforcement officials and U.S. law enforcement personnel stationed in Russia, according to people familiar with the matter who requested anonymity to describe internal discussions.
+
+Attorney General Todd Blanche, at a news conference, pushed back against the perception that the trip was unusual, though he offered few specifics of the visit.
+
+“There’s a lot that we, meaning law enforcement, need to discuss with our counterparts in a lot of countries including Russia,” he said. “And this has to do with cybersecurity, it has to do with antiterrorism and other issues where we don’t necessarily agree or sometimes are even at odds.”
+
+The visit came at a moment of knife-edge uncertainty in Russia’s protracted war with Ukraine, with the capital regularly under fire, even though it is far from the front lines. It was the first such trip by the director of the bureau since Robert S. Mueller III visited Moscow to discuss international security coordination after the Boston Marathon bombing in 2013.
+
+Two people with knowledge of the situation said that Washington had asked Ukraine to hold fire on Moscow during his visit. Ukraine routinely launches armed drones at Moscow, and its operations often endanger the airspace, forcing flight cancellations and delays.
+
+He also visited as Russia has been lashing out at allies of the United States that support Ukraine, launching a campaign of sabotage, assassination attempts, espionage and cyberattacks.
+
+The secrecy of the trip stands in striking contrast to Mr. Mueller’s visit, which bureau officials announced, acknowledged and openly discussed.
+
+Online tracking sites followed the progress of the government jet carrying Mr. Patel, whose penchant for taxpayer-financed foreign travel has irked some in the White House.
+
+The plane hopscotched across Europe, making a trip between London and Moscow on Sunday, then back to Moscow and also to St. Petersburg on Tuesday. It also touched down in Riga, records showed.
+
+A bureau spokesman did not respond to requests for comment over the past several days about Mr. Patel’s whereabouts or the purpose of his talks with foreign governments.
+
+“Director Patel just returned from a series of counterpart engagements to advance the mission of U.S. national security and defending the homeland,” Ben Williamson, the spokesman, wrote in an email on Wednesday after Axios earlier reported details of the trip.
+
+“We have no further comment,” he added.
+
+Mr. Patel is scheduled to appear with President Trump at the F.B.I. Academy in Quantico, Va., on Thursday, where he is expected to be named an honorary special agent, according to a person familiar with the planning.
+
+Mr. Trump will use the speech to amp up his criticism of Democrats on law-and-order issues, a return to a conventional Republican political theme that has been a mainstay of his earlier political successes. He will reprise his criticism of Democrats who support cash bail, criticize local police and take New York City officials to task for a recent rise in violence on the city’s subway system.
+
+On Wednesday, Mr. Blanche sent Mayor Zohran Mamdani of New York a letter slamming the city’s response to subway crime, calling Gov. Kathy Hochul’s plan to deploy more city police and National Guard troops insufficient and offering a surge of federal officers.
+
+While the Russia trip is likely to stoke outrage among Democrats and other critics of Mr. Patel, it dovetails with Mr. Trump’s increasingly defiant embrace of President Vladimir V. Putin of Russia, whom he recently called “my friend.”
+
+In August, John Ratcliffe, director of the C.I.A., made an unannounced visit to Moscow in an effort to broker an end to the war in Ukraine.
+
+The visit to Moscow came a few months after Mr. Patel sent instructions to the F.B.I.’s cyber division to look for ways to work in partnership with the F.S.B., Russia’s powerful internal security service — an order that created consternation among some agents in the division, according to two people familiar with the matter.
+
+At the time, Mr. Patel specifically asked the cybersecurity agents to see if there were opportunities to work with the F.S.B. to counteract ransomware attacks, the people said, though it remained unclear if that was a topic of discussion during his trip to Russia in recent days.
+
+In the first Trump administration, Mr. Putin proposed a cyber partnership with the United States. Mr. Trump initially appeared warm to the idea, which was criticized by both parties, given Russian hackers’ destructive attacks in cyberspace. At the end of Mr. Trump’s first term, Mr. Putin renewed the overture.
+
+During a summit the next year, President Joseph R. Biden Jr. pushed for stronger guardrails to stop Russian cyberattacks on U.S. critical infrastructure.
+
+Secretary of State Marco Rubio, speaking to reporters in Washington on Wednesday, said it was “not unusual” for senior law enforcement and national security officials to communicate with counterparts in Russia.
+
+In 2025, Mr. Rubio signed a memo requiring officials to coordinate high-stakes overseas travel with the department.
+
+He did not say whether Mr. Patel had submitted such a memo but dismissed that the issue was still a matter for concern. “We don’t have a problem with that anymore,” he said.
+
+Tyler Pager, Michael Crowley, Siobhán O’Grady, Aric Toler and Kevin Draper contributed reporting.
+
+================================================================================
+nancy-pelosi-farewell-congress-trump.html
+Source: PreloadedData  Paragraphs: 26  Words: 1112/1112
+================================================================================
+
+SUMMARY
+
+As she wrapped up her 40-year congressional career this week, Representative Nancy Pelosi, who made history as the first female speaker of the House, denounced what she described in her farewell address as “the darkness that confronts us.” As a longtime member of the Appropriations Committee, Ms. Pelosi also made it clear she believed the president was violating the “power of the purse” the founders granted to Congress, a conflict that has arisen again with the White House unilaterally spending money from a legal settlement on favored Trump projects. “When we impeached, we had no choice,” Ms. Pelosi said about the charges House Democrats brought against Mr. Trump for misconduct in pressuring Ukrainian leaders and for inciting the Jan. 6, 2021, assault on the Capitol.
+
+ARTICLE
+
+Pelosi Departs Seeing ‘Darkness’ of Trump and Hope in a New Congress
+Making her farewell rounds on Capitol Hill, the former speaker said Congress had failed to serve as a check on President Trump but could renew its role as Democrats assume power next month.
+By Carl Hulse
+Published 2026-12-09 20:25 UTC
+https://www.nytimes.com/2026/12/09/us/politics/nancy-pelosi-farewell-congress-trump.html
+
+As she wrapped up her 40-year congressional career this week, Representative Nancy Pelosi, who made history as the first female speaker of the House, denounced what she described in her farewell address as “the darkness that confronts us.”
+
+She placed some of the blame for the shadow she said looms over the nation and its political system squarely on the institution that she led for eight years and reveres. The House, governed by Republicans, had failed to fulfill its constitutional role over the past two years, she argued.
+
+“The darkness that we are suffering deeply here now is the fact that the legislative branch has abdicated its constitutional responsibility to be a check on the president,” Ms. Pelosi told a group of reporters on Wednesday as she revisited her tenure in a wide-ranging discussion.
+
+But she also blamed President Trump, who she said had trampled on Congress and abused his office.
+
+“The darkness that we have is actually thuggery, in my view, in the White House in terms of how they have dealt with our responsibilities, and the personal corruption and the rest of that,” she said.
+
+“There are those in this Congress who just look the other way,” she added.
+
+Ms. Pelosi had an extremely combative relationship with the president, whom she referred to in the round-table session as “what’s his name down the street.” She famously ripped apart her copy of his State of the Union address after he delivered it in February 2020 as she sat behind him. She led two impeachments of Mr. Trump, though the Senate acquitted him both times.
+
+As a longtime member of the Appropriations Committee, Ms. Pelosi also made it clear she believed the president was violating the “power of the purse” the founders granted to Congress, a conflict that has arisen again with the White House unilaterally spending money from a legal settlement on favored Trump projects.
+
+“The Congress of the United States, enabling him to take money and spend it any way he wants, it is almost heartbreaking for our founders,” she said.
+
+But Ms. Pelosi, who singled out the passage of the Affordable Care Act in 2010 as her top legislative achievement, said the American public responded decisively last month to what it had seen from Washington, producing the Democratic election sweep. She said the results could reset the congressional course when her party takes control of the House and Senate on Jan. 3.
+
+“The public is aware; they spoke out,” she said. “ They made their voices heard. Humanity won the election.”
+
+As she looked ahead to the first Congress that she will not be a part of since she was elected in 1987, Ms. Pelosi cautioned, however, that even with her view of Mr. Trump and his administration’s conduct, she would not advise Democrats to initiate impeachment proceedings against him immediately.
+
+“When we impeached, we had no choice,” Ms. Pelosi said about the charges House Democrats brought against Mr. Trump for misconduct in pressuring Ukrainian leaders and for inciting the Jan. 6, 2021, assault on the Capitol. “If they have no choice, they will make their own decision. Nothing is ever off the table. But I don’t think you start with that. You start with lowering the cost of living.”
+
+Ms. Pelosi gave her farewell speech in the House chamber on Tuesday night with scores of House Democrats on the floor and the spectator galleries crowded with family, friends and former aides. Few Republicans, who suffered politically at the hands of Ms. Pelosi in multiple elections, were on hand, though Speaker Mike Johnson was present for the speech.
+
+She noted that when she was sworn to represent San Francisco, she was one of 12 Democratic women serving in the House. One hundred and twenty were elected this year.
+
+“And you know what?” she said. “We still want more.”
+
+Ms. Pelosi, who had served as head of the California Democratic Party, said she never aspired to a role in House leadership. But she became frustrated by Democrats repeatedly failing to win back the House after Republicans claimed the majority in 1994 after 40 years in the minority.
+
+She decided to take matters into her own hands and became the No. 2 House Democrat in 2001 and party leader in 2003, applying her fund-raising prowess and political acumen to build a powerful campaign organization.
+
+“As we lost the House in 1994, people would say, ‘The pendulum will swing; that’s the way it is,’” she said, adding, “Instead of waiting for the pendulum, I fashioned a wrecking ball.”
+
+With Ms. Pelosi leading Democrats in their opposition to the Iraq war, Democrats won the majority in 2006. In January 2007, Ms. Pelosi, a mother of five, was installed as speaker with children surrounding her on the rostrum as she took the oath of office.
+
+She teamed with President Barack Obama after his election in 2008 to pass the health care bill, overcoming multiple setbacks. The resulting backlash cost her the House majority and the speakership in 2010. But she regained it again in 2018 and ended up working with President Joseph R. Biden Jr. to enact a series of major measures as the nation recovered from the coronavirus pandemic.
+
+She also played a role in Mr. Biden’s decision to withdraw from the presidential race in 2024, acknowledging that she visited him and asked him to seek polling information from outside his campaign and to consider taking and making public the results of a mental acuity test. The discussion caused a rift between the longtime friends, but she said it has since been repaired and that they have dined together.
+
+“I never asked anybody not to run,” she said. “But I did say that I thought the path that we were on was not necessarily a winning path according to what his campaign was doing.”
+
+Ms. Pelosi, who said she would be teaching and overseeing an institute named for her at the University of California, Berkeley, said she was reluctant to offer Representative Hakeem Jeffries of New York, who is likely to become the next speaker, advice about how to do his job. She said he was well prepared and encouraged him not to be knocked off course by distractions from the White House.
+
+“Just do your own thing and make your own fight,” she said in the meeting with reporters. “Be yourself, know your purpose. Be ready for everything.”
+
+At the end of the remarks on the House floor, she and Mr. Jeffries joined hands and waved them over their heads in victory, the first female speaker handing off to the man in line to become the first Black lawmaker to hold the post.
+
+================================================================================
+rubio-chip-exports-nvidia-scandal.html
+Source: PreloadedData  Paragraphs: 21  Words: 804/804
+================================================================================
+
+SUMMARY
+
+Secretary of State Marco Rubio said on Wednesday that U.S. agencies in the Trump administration had competing visions over how to limit exports of valuable semiconductor chips and over the Nvidia scandal. Mr. Rubio said at his annual year-end news conference at the State Department, which lasted more than two and a half hours, that the agency he ran and the White House National Security Council had made their views known during internal discussions of chip exports, but that the Commerce Department might have had different priorities. “I think we should all care about our national security, but the Commerce Department is interested about its implication on American commerce.
+
+ARTICLE
+
+Rubio Says U.S. Agencies Have Differences Over Chip Exports and Spy Scandal
+Secretary of State Marco Rubio said the State Department and the National Security Council had different priorities than the Commerce Department, which promotes business.
+By Edward Wong
+Published 2026-12-09 23:37 UTC
+https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html
+
+Secretary of State Marco Rubio said on Wednesday that U.S. agencies in the Trump administration had competing visions over how to limit exports of valuable semiconductor chips and over the Nvidia scandal.
+
+Administration officials debated what to do about the fact that the chief executive of Nvidia, Jensen Huang, had been in a relationship with a Chinese businesswoman suspected of being in touch with China’s main spy agency.
+
+Mr. Rubio said at his annual year-end news conference at the State Department, which lasted more than two and a half hours, that the agency he ran and the White House National Security Council had made their views known during internal discussions of chip exports, but that the Commerce Department might have had different priorities.
+
+“It is my job as the national security adviser to make sure that all of the principals involved in this process are aware of our views from a national security standpoint,” he said when asked about the Nvidia scandal. Mr. Rubio is also President Trump’s national security adviser and manages the National Security Council.
+
+“There are other agencies in our government that have a different perspective,” he said. “I think we should all care about our national security, but the Commerce Department is interested about its implication on American commerce. The Treasury has its own equity. The Department of War has theirs.”
+
+He added that he was “100 percent confident” that the National Security Council and the State Department had fulfilled their obligations “in informing our system accurately about both the opportunities and the dangers involved in any commercial relations, both in respect to chips but also in respect to any other topic.”
+
+Mr. Rubio did not give more details of the different views among agencies.
+
+When a reporter later asked Mr. Rubio why the Trump administration had taken a lax approach to export controls by scrapping or relaxing important regulations, Mr. Rubio said that the Commerce Department, led by Howard Lutnick, a businessman friend of Mr. Trump, had final say over the regulations after interagency discussions in the drafting process.
+
+“Ultimately, the decision on what the final rule looked like belongs to Commerce,” he said. “Under the law, they make that decision, but they took input from different agencies, and the State Department participated and made our views very clear.”
+
+The Commerce Department did not reply to a request for comment for this article.
+
+In talking about input from his end, Mr. Rubio might have been alluding to a highly classified memo whose drafting he oversaw this spring and that highlighted the relationship between Mr. Huang and the Chinese executive, Alice Huang. The Singapore-based company at which Ms. Huang worked, Megaspeed, was buying chips from Nvidia.
+
+The New York Times first reported on the memo, which was based on electronic surveillance of Ms. Huang by U.S. spy agencies, though Mr. Rubio has never publicly acknowledged its existence or his role in its creation.
+
+At the time, U.S. officials were investigating Megaspeed for illegally smuggling advanced chips into China. On Tuesday, the Justice Department indicted a Chinese executive working for Megaspeed, Shuwei Shao, on charges of illegally diverting chips to China.
+
+“We’re going to know a lot more about it two months from now, three months from now, four weeks from now, than we do today,” Mr. Rubio said.
+
+Mr. Trump lobbied Nvidia to reinstate Mr. Huang as its chief executive after he resigned last month. When asked whether Mr. Huang’s return to the company posed any national security risk, Mr. Rubio demurred.
+
+“My job as national security adviser and secretary of state is not to tell a board who they need to hire or not hire,” he said.
+
+A larger question looming over U.S.-China relations is whether the two superpowers, which are both rapidly developing artificial intelligence, can engage in a meaningful dialogue about safety issues related to the technology, including A.I. becoming autonomous.
+
+The two governments do not trust each other on matters of technology and military advancement, and they have different priorities on A.I. safety, with the Chinese Communist Party being most concerned about how the technology could undermine its rule, analysts say. For his part, Mr. Trump has called threats related to A.I. a “hoax.”
+
+When asked whether the United States and China can have fruitful conversations on the subject, Mr. Rubio said it was possible.
+
+“I think obviously there’s some disagreements with them in terms of what we want to see,” he said. “I think we share some common concerns, and perhaps those are areas to work on. But I think we have some different concerns, too.”
+
+He added that many countries were concerned about A.I., and that he expected a range of leaders to raise the issue at the Group of 20 summit that Mr. Trump is hosting next week in Miami and Doral, Fla.
+
+================================================================================
+supreme-court-privacy-video-streaming.html
+Source: PreloadedData  Paragraphs: 17  Words: 702/702
+================================================================================
+
+SUMMARY
+
+In its first decision in an argued case this term, the Supreme Court on Wednesday unanimously ruled that a federal law enacted in 1988 to protect the privacy of people who rented movies from their local video stores may have a role to play in the streaming era. In agreeing that some of the language in the 1988 law was broad enough to forbid such activity, the decision could open the door to a flood of litigation claiming violations of privacy rights by companies that offer online videos. Justice Neil M. Gorsuch, writing for the court, said the old law is still relevant.
+
+ARTICLE
+
+VHS-Era Law May Protect Internet Privacy, Supreme Court Rules
+In a unanimous decision, the justices cleared a path for a newsletter subscriber’s suit against a website covering college sports.
+By Adam Liptak
+Published 2026-12-09 20:10 UTC
+https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html
+
+In its first decision in an argued case this term, the Supreme Court on Wednesday unanimously ruled that a federal law enacted in 1988 to protect the privacy of people who rented movies from their local video stores may have a role to play in the streaming era.
+
+The justices ruled for a California man who objected to tracking software that served up targeted advertisements after he signed up for an online newsletter. In agreeing that some of the language in the 1988 law was broad enough to forbid such activity, the decision could open the door to a flood of litigation claiming violations of privacy rights by companies that offer online videos.
+
+Justice Neil M. Gorsuch, writing for the court, said the old law is still relevant.
+
+“Of course, almost no one uses physical video tapes anymore to watch videos,” he wrote. “But even if Congress originally enacted” the 1988 law “with them in mind, it has always defined a ‘videotape service provider’ as someone engaged in the business ‘of rental, sale or delivery of prerecorded videocassette tapes or similar audio visual materials.’”
+
+The law arose from the battle over President Ronald Reagan’s nomination of Judge Robert H. Bork to the Supreme Court in 1987. A reporter obtained a list of 146 movies the judge and his family had rented.
+
+“The reporter didn’t unearth anything salacious,” Justice Gorsuch wrote. “The judge, it seemed, favored Hitchcock and whodunits.”
+
+Judge Bork’s nomination was rejected by the Senate for reasons unrelated to his taste in cinema. But lawmakers were upset enough about the incident to enact legislation to prohibit video stores from disclosing the private information of customers.
+
+The case decided on Wednesday had nothing to do with videotapes.
+
+It started when Michael Salazar, a California resident, signed up for a free online newsletter from the media company Paramount Global through 247Sports.com, a website that provides news coverage of college athletics. Mr. Salazar provided his email address and received a daily newsletter with links to articles — some with videos — and photographs.
+
+Mr. Salazar sued Paramount, saying that the company had used tracking software installed on its website to give his personally identifiable information to Facebook, which he said had used that information to create targeted advertising.
+
+Paramount responded by pointing to several provisions of the 1988 law that it said barred the suit. Justice Gorsuch’s opinion considered only one of them, whether Mr. Salazar was a “consumer” for purposes of the law. In sending the case back to lower courts, Justice Gorsuch wrote that Paramount’s other arguments that Mr. Salazar’s claims should not prevail “may remain available.”
+
+Lawyers for Paramount argued that Mr. Salazar was not a consumer who could sue under the statute, noting that the 1988 law defined the term as “any renter, purchaser or subscriber of goods or services from a videotape service provider.” Free marketing emails and newsletters have nothing to do with the videotapes that had concerned Congress, they said in court filings.
+
+Lower courts were split over the meaning of the word “consumer.” Some found that it referred to anyone who bought, rented or subscribed to any of the defendant’s products. Others restricted it to users only of audiovisual content and said for that reason, people like Mr. Salazar could not sue.
+
+Justice Gorsuch said the broader reading was the better one.
+
+“Take a highway driver on a break who braves a meal of gas-station sushi,” he wrote. “He would naturally say he purchased his meal ‘from a gas station’ even though gas stations primarily sell gas, not sushi. And just as naturally, someone in 1988 would have described himself as a consumer of goods or services from Blockbuster, Walmart or Target whether he bought a video or something else entirely.”
+
+Should Paramount’s other arguments ultimately fail, it will face the possibility of penalties of $2,500 per violation. In urging the court to rule against Mr. Salazar, Paramount’s lawyers said those penalties could add up fast.
+
+“Under Salazar’s interpretation,” Paramount’s lawyers wrote, “any company that provides video content, even without any rental, purchase or subscription — which is to say virtually any company with a website — could face potentially ruinous class-action liability just for engaging in ‘commonplace computer activity.’”
+
+================================================================================
+supreme-court-third-country-deportations.html
+Source: PreloadedData  Paragraphs: 27  Words: 1244/1247
+================================================================================
+
+SUMMARY
+
+A majority of the Supreme Court appeared skeptical on Wednesday of the Trump administration’s process for deporting migrants to countries other than their own — but potentially uncertain and split over how courts could respond. During nearly two hours of arguments over the legality of the way thousands of people are removed from the United States to countries to which they have no ties, the justices repeatedly raised concerns about whether migrants have been provided enough notice or adequate time to raise fears of persecution and torture before deportation. In some cases, the administration has sent migrants to countries around the world based on “diplomatic assurances” that the deportees will not face persecution or torture.
+
+ARTICLE
+
+Supreme Court Appears Skeptical of Process for Third-Country Deportations
+A majority of the justices questioned whether migrants were provided enough notice before the Trump administration sent them to third countries.
+By Abbie VanSickle
+Published 2026-12-09 10:03 UTC
+https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html
+
+A majority of the Supreme Court appeared skeptical on Wednesday of the Trump administration’s process for deporting migrants to countries other than their own — but potentially uncertain and split over how courts could respond.
+
+During nearly two hours of arguments over the legality of the way thousands of people are removed from the United States to countries to which they have no ties, the justices repeatedly raised concerns about whether migrants have been provided enough notice or adequate time to raise fears of persecution and torture before deportation.
+
+The concern appeared to extend to justices appointed by both Republicans and Democrats. Justice Neil M. Gorsuch, who often votes with the administration, referred to the “bare-bones notice” of 24 hours given to some migrants before deportation, pressing an administration lawyer on whether that would be enough time.
+
+Justice Brett M. Kavanaugh, another conservative, echoed those concerns, asking: “Why not 72 hours?”
+
+Chief Justice John G. Roberts Jr. likewise seemed concerned migrants might not be able to contact a lawyer to press claims that they might be tortured or persecuted if deported. “Is he provided with any information about where he could contact a lawyer, or do you just give him the phone book?” he asked.
+
+But despite the justices’ discomfort, it was unclear how the court might address their concerns. The justices also spent considerable time discussing whether courts are limited in second-guessing the executive branch’s policies on third-country deportations. And justices have also repeatedly used emergency orders to allow third-country deportations on a temporary basis in the past, a possible sign of where they might ultimately land on the issue.
+
+On behalf of the administration, Solicitor General D. John Sauer told the justices that the courts have little power to curb presidential powers in the area of immigration, calling it “the executive’s sovereign prerogatives.”
+
+Historically, cases of third-country deportations were rare. But since returning to office, President Trump has made the practice a cornerstone of his immigration policy, rolling out a formal Department of Homeland Security measure on third-country deportations in March 2025.
+
+In some cases, the administration has sent migrants to countries around the world based on “diplomatic assurances” that the deportees will not face persecution or torture. When the administration hasn’t received such assurances, they have typically given detainees 24 hours — or sometimes less — to raise such fears.
+
+Human rights organizations have been critical of the program, noting that some deportees have faced abusive and harsh conditions abroad. A group of immigrants who faced deportation to countries to which they have no ties sued, arguing that federal law and an international treaty prohibit the United States from sending migrants to countries where they could face persecution or torture.
+
+Migrants sent to some African countries have been found being held indefinitely in prisons or hotels, guarded by local armed security officers. A study found that many had symptoms consistent with post-traumatic stress disorder, and several showed signs of physical abuse. Other deportees have ended up back in their home countries, even those with a court order that had prevented the United States from returning them there directly.
+
+Under the policy, the Trump administration has struck deals with at least 35 countries to accept deportees who could not be legally sent to their home countries for a variety of reasons, including judicial findings that they could face persecution if sent home. Among the countries migrants have been sent where they have had no connection: South Sudan, Liberia, Equatorial Guinea, Honduras and Eswatini.
+
+The court is expected to rule by June or July. If the justices side with the federal government, the administration could continue its policy of swiftly removing immigrants, giving them little to no opportunity to object, so long as the third country has promised the Trump administration that deportees will not face persecution or torture.
+
+Depending on how broadly the court rules, a victory for the immigrants could slow or even essentially stymie third-country deportations.
+
+Mr. Sauer told the justices that the law does not require providing migrants any notice at all and that the current process in which they typically receive 24 hours had been extended as a result of “our good graces.”
+
+He said that it took only a brief time for a person to say that they believed they would be persecuted or tortured if sent to another country. “It takes minutes, not hours, to assert a fear-based claim,” he said.
+
+Justice Samuel A. Alito Jr. appeared sympathetic to the administration’s concerns about giving migrants more time to object. “The judicial review can go on forever,” he said. In the meantime, migrants, including some with criminal histories, could be released into the United States.
+
+The lawyer for the immigrants, Matthew H. Adams, of the Northwest Immigrant Rights Project, responded that “convenience and efficiency are not the primary objectives nor the hallmarks of a democratic government.”
+
+Some justices, including Justice Gorsuch, signaled they may look to craft a narrow ruling that could result in the case being returned to the trial court for more proceedings. There, each immigrant’s case could be heard individually rather than the courts trying to set rules for migrants facing similar circumstances.
+
+The case before the justices, Department of Homeland Security v. D.V.D., was initially filed by four migrants, identified by only their initials.
+
+They cited high-profile cases, including more than 200 Venezuelan men who were sent to a maximum-security prison in El Salvador and many of whom asserted they were tortured at the facility. They also pointed to a group of men who were stranded in legal limbo in a shipping container in Djibouti before being sent to South Sudan, where they remain confined without charges with limited food and water.
+
+They also cited instances in which immigrants were returned to their home countries, despite court orders that they were likely to face persecution and torture. Under this practice, known as “chain refoulement,” they asserted, people have been “forcibly returned or pressured to return” to their home countries “from which they had won protection.”
+
+Justice Sonia Sotomayor pressed Mr. Sauer about whether the administration has investigated claims that the migrants it has shipped around the world have been mistreated or returned to their home countries, in some cases despite court orders. He was noncommittal in response but said that it should not be up to the courts to figure out whether the secretary of state had “fulfilled our humanitarian obligations” in such cases.
+
+The administration has said the third-country deportation policy allows it to expel migrants who have committed serious crimes and whose own countries would not accept them. In filings to the court, the administration referred to “dangerous criminals” and “the worst criminal aliens.” But Justice Sotomayor also pointed out that many of those deported have “established roots” in the United States and no criminal records.
+
+Likewise, Justice Elena Kagan pressed Mr. Sauer on the Trump administration’s reliance on broad diplomatic assurances from foreign countries that migrants would not be mistreated. The justice, who served as solicitor general during the Obama administration, told Mr. Sauer that, during her tenure, the government received individualized assurances from countries, tailored to the specifics of each person’s case.
+
+She pressed him on the current agreements, asking whether “they include assurances that the country will not send the people on to a place where they will be tortured or killed.”
+
+He responded: “In the main, yes,” adding that investigating allegations of mistreatment was a “job for the executive branch.”
+
+Ann E. Marimow, Adam Liptak, Adam Sella, Hamed Aleaziz, Jazmine Ulloa, Madeleine Ngo, and Mattathias Schwartz contributed reporting.
+
+================================================================================
+iran-shutdown-flu-energy-holiday.html
+Source: PreloadedData  Paragraphs: 13  Words: 522/522
+================================================================================
+
+SUMMARY
+
+The Iranian government has declared an unexpected one-day national shutdown to fight a major flu outbreak and conserve fuel, a signal of the difficulties the country is facing heading into winter under a U.S. naval and economic blockade. The flu outbreak comes as prices of basic goods, including medicine, have climbed in Iran — in part due to the war with the United States and Iran that began in February. In announcing the one-day shutdown, the Iranian government also cited the need to conserve fuel, state media reported on Tuesday.
+
+ARTICLE
+
+Iran Shuts Down to Contend With Flu and Energy Crisis
+The impromptu announcement of a one-day national shutdown underscored the challenges the country faces heading into winter.
+By Yeganeh Torbati and Sanam Mahoozi
+Published 2026-12-09 11:57 UTC
+https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html
+
+The Iranian government has declared an unexpected one-day national shutdown to fight a major flu outbreak and conserve fuel, a signal of the difficulties the country is facing heading into winter under a U.S. naval and economic blockade.
+
+Fatemeh Mohajerani, a spokeswoman for Iran’s president, said at a news conference that government offices would close on Wednesday and that schools would hold online classes.
+
+The move is intended to blunt the impact of two crises for Iranians already grappling with soaring inflation and the threat of renewed conflict.
+
+A sharp rise in influenza cases has torn through the country, leading health officials to urge the elderly and other at-risk populations to take special precautions.
+
+Mahshid Nasehi, a health ministry official, said in an interview published on Tuesday that nearly 45 percent of patients presenting with acute respiratory infections were testing positive for influenza. That was a sharp increase from just two weeks prior, she told an Iranian news agency, warning that the rate was expected to rise. Children and adolescents have been particularly affected, Dr. Nasehi added, with 43 percent of the positive cases in people under the age of 15.
+
+The flu outbreak comes as prices of basic goods, including medicine, have climbed in Iran — in part due to the war with the United States and Iran that began in February.
+
+The United States has also intensified a campaign of sanctions and maintained a naval blockade on the country for months, largely preventing it from exporting oil and thus earning revenue that it could then use to purchase key imports.
+
+Fighting between the United States and Iran over the Strait of Hormuz, a vital shipping lane, recently reached its highest intensity since the summer, according to U.S. officials with direct knowledge of the clashes, and Israeli officials have been privately lobbying President Trump to escalate the war.
+
+In announcing the one-day shutdown, the Iranian government also cited the need to conserve fuel, state media reported on Tuesday. U.S.-Israeli airstrikes this year damaged energy infrastructure, worsening Iran’s fuel shortages.
+
+Iran’s national electricity company, Tavanir, announced rolling blackouts last month. The company said the power outages were necessary since attacks on Iran’s energy infrastructure had exacerbated a shortage of the gas that feeds the country’s power plants, according to Iranian news reports from the time.
+
+Iranian state television also aired footage last month of President Masoud Pezeshkian working in a darkened office as part of his efforts to encourage Iranians to use less energy. The footage sparked some backlash in Iran, including from commentators who said the government was failing to meet people’s basic needs.
+
+Fuel supplies are expected to come under further pressure as winter takes hold. Already, the country is facing a cold snap this week, which will strain supplies as Iranians try to heat their homes.
+
+“The imbalance between gas supply and demand has worsened this year compared with last year due to the war,” Hamid Bovard, the acting minister of petroleum, said in comments reported by Iranian media this week. He urged Iranians to turn down their thermostats and adopt other conservation strategies to ease demand on the system.
 
 ================================================================================
 best-movies-amazon-prime.html
