@@ -16,6 +16,7 @@ export default defineConfig({
             provider: 'v8',
             allowExternal: true,
             include: [`${repository}src/Chaos.Web/**/*.js`],
+            exclude: [`${repository}src/Chaos.Web/obj/**`, `${repository}src/Chaos.Web/bin/**`],
             reporter: ['text', 'cobertura'],
             reportsDirectory: `${repository}artifacts/coverage/js`,
         },
