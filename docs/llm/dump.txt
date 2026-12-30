@@ -1,12 +1,12 @@
 ===============================================================================
 PROJECT EXPORT
-Generated (UTC): 2026-12-30 14:18:10
+Generated (UTC): 2026-12-30 14:45:28
 Project Path:    /home/kushal/src/dotnet/chaos-velixir-run
-Git Commit:      bfff096b91af64774ec4cd83e5c5193b5f15b45f
+Git Commit:      10aa21eeaa78985aaad984b0aa83dcb2e01722cc
 Git Branch:      main
-Git Dirty:       yes (uncommitted changes are included below)
+Git Dirty:       no
 .NET SDK:        11.0.101
-Files Exported:  213
+Files Exported:  215
 ===============================================================================
 
 DIRECTORY STRUCTURE (exported files only):
@@ -133,6 +133,7 @@ DIRECTORY STRUCTURE (exported files only):
                 CookielessAntiforgery.cs
                 HubGuard.cs
                 JsCleanup.cs
+                JsModule.cs
                 KeyedCooldowns.cs
                 KeyedTokenBuckets.cs
                 ModulePath.cs
@@ -226,6 +227,7 @@ DIRECTORY STRUCTURE (exported files only):
             HttpPipelineTests.cs
             ImageSanitizerTests.cs
             InfrastructureTests.cs
+            JsModuleTests.cs
             LatencyRunTests.cs
             LatencyServiceTests.cs
             MessageFormatTests.cs
@@ -260,7 +262,7 @@ FILE:     .editorconfig
 SIZE:     0.57 KB (586 bytes)
 LINES:    23
 SHA256:   627b26d0d5e5300432e4ae76604e746156211c296813dcf42e78539e17d61da3
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 root = true
@@ -293,7 +295,7 @@ FILE:     .gitattributes
 SIZE:     0.04 KB (36 bytes)
 LINES:    2
 SHA256:   41c9067849395f502c4057e2f2c6cd3535457c33df7491a406335f7596989371
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 * text=auto eol=lf
@@ -305,7 +307,7 @@ FILE:     .github/dependabot.yml
 SIZE:     0.42 KB (431 bytes)
 LINES:    23
 SHA256:   6b340ba9b0fd39f042661a9e106c833a403b8ad126390023ed10bebd6a8ba23c
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 version: 2
@@ -338,7 +340,7 @@ FILE:     .github/workflows/ci.yml
 SIZE:     0.62 KB (637 bytes)
 LINES:    36
 SHA256:   c1aadcc4f24843947c5e70f539ee35cf23a61623d4c0fc5994e6f189ca7e7375
-MODIFIED: 2026-12-30 13:44:50 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 name: CI
@@ -384,7 +386,7 @@ FILE:     .github/workflows/velixir.yml
 SIZE:     0.89 KB (912 bytes)
 LINES:    34
 SHA256:   6a21f27f1e7db2896a831324083c36cc9fa03b1d5acb99b2f07967625036eded
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 name: Deploy to velixir
@@ -428,7 +430,7 @@ FILE:     .gitignore
 SIZE:     0.14 KB (142 bytes)
 LINES:    17
 SHA256:   1304a4b55c6a3c69cceae452bffd21abb6d53088c3bfa085395d792d622ea7b3
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 bin/
@@ -455,7 +457,7 @@ FILE:     Directory.Build.props
 SIZE:     0.58 KB (590 bytes)
 LINES:    16
 SHA256:   d7fec52a417fa7346e11a6b323a45624a42896aea1a2285bda90f8122e7cc013
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 <Project>
@@ -481,7 +483,7 @@ FILE:     Directory.Packages.props
 SIZE:     0.46 KB (469 bytes)
 LINES:    14
 SHA256:   e0d7f2dd59d49245bf1beb8cd3f4d3932d293131ef3e94120262658ee1138d73
-MODIFIED: 2026-12-30 13:43:08 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 <Project>
@@ -505,7 +507,7 @@ FILE:     README.md
 SIZE:     4.25 KB (4348 bytes)
 LINES:    48
 SHA256:   e29cda5981a7447687e6260e6e689d70a45ade0bcfc000e5e6f74437337d4c47
-MODIFIED: 2026-12-30 13:45:39 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 # chaos-velixir-run
@@ -563,7 +565,7 @@ FILE:     REUSE.toml
 SIZE:     0.17 KB (175 bytes)
 LINES:    7
 SHA256:   40077ff82577a91e00ea1d964375653c22b4af93ca209e79a2786162f0eb0e6a
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 version = 1
@@ -580,7 +582,7 @@ FILE:     chaos-velixir-run.slnx
 SIZE:     0.27 KB (275 bytes)
 LINES:    9
 SHA256:   2f50a150df24277eab7904f79e997b51a20c35ce736e758fb48c28e4afda3e30
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 <Solution>
@@ -599,7 +601,7 @@ FILE:     docs/adr/0001-record-decisions.md
 SIZE:     0.24 KB (249 bytes)
 LINES:    5
 SHA256:   c9676eb849b047f1e8176a632c747d051cd86967eeb5d7d5859950f6d21a01ba
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 # 0001 Record decisions as ADRs
@@ -614,7 +616,7 @@ FILE:     docs/adr/0002-rendering-model.md
 SIZE:     2.11 KB (2156 bytes)
 LINES:    13
 SHA256:   980963e0cf8253937511944cbd9db4bd7cde3f465c646eac64c36ed144450c5d
-MODIFIED: 2026-11-02 14:26:27 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 # 0002 Static SSR with interactive islands
@@ -634,10 +636,10 @@ Status: accepted
 
 ================================================================================
 FILE:     docs/adr/0003-deploy-only-the-web-project.md
-SIZE:     1.22 KB (1251 bytes)
-LINES:    11
-SHA256:   67986b4f46897c04989b6667a2b2caabf2f5eef0e1fe8c76fcd0d015606f8d7f
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+SIZE:     1.43 KB (1462 bytes)
+LINES:    12
+SHA256:   df7c8cff5e2acfc4b4ea9c890eb641bcdbdb3517455e98c492ffcc1f4c32080e
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 # 0003 Deploy only the web project
@@ -648,6 +650,7 @@ velixir builds with a Nixpacks-style plan: `dotnet restore` and `dotnet publish 
 
 - The deploy workflow runs `velixir deploy --app <id> --source-dir ./src/Chaos.Web`, the documented monorepo option.
 - `Chaos.Web.csproj` is self-sufficient: target framework, nullable, implicit usings and runtime settings are in the project, not only in `Directory.Build.props`. `global.json`, central package management and analyzers do not reach the velixir build, which is fine because the project has no package references.
+- velixir picks the .NET version from `TargetFramework`. Its [.NET page](https://velixir.net/languages/dotnet) listed .NET Core 1.0 to .NET 10 on 2026-12-30, so confirm .NET 11 support before pushing to `main`.
 - The start command runs from the upload root, so the content root is the source folder, not `out/`. The web root is set to `wwwroot` next to the assembly when it exists, so published assets are served. The content root is left alone because `WebApplicationFactory` sets it.
 - The app binds to `PORT` when set, like zen.
 - Deploys are not gated on CI, matching zen. A failing velixir build keeps the previous release; the `/health` probe stops a release that does not start.
@@ -658,7 +661,7 @@ FILE:     docs/adr/0004-message-ids-and-reconciliation.md
 SIZE:     1.26 KB (1288 bytes)
 LINES:    10
 SHA256:   0d9476f09dae9f964dee0871a291328e8f7096baafb2790a2c495ebfe5a6f4b3
-MODIFIED: 2026-10-31 02:28:55 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 # 0004 UUIDv7 ids and handshake rules
@@ -678,7 +681,7 @@ FILE:     docs/adr/0005-local-history.md
 SIZE:     1.41 KB (1440 bytes)
 LINES:    12
 SHA256:   77031b8d1ebbbc17756ad657df0704ad9881235de9a473de44c280c49b8c0de5
-MODIFIED: 2026-11-02 14:24:33 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 # 0005 IndexedDB local history
@@ -700,7 +703,7 @@ FILE:     docs/adr/0006-canvas-protocol.md
 SIZE:     2.38 KB (2438 bytes)
 LINES:    16
 SHA256:   8fb3d00411c65256f5f8088a90a78400a044ca6aae9e954a7ac1b7d395b556db
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 # 0006 Canvas coordinates, epochs and storage
@@ -723,10 +726,10 @@ Status: accepted
 
 ================================================================================
 FILE:     docs/adr/0007-realtime-delivery.md
-SIZE:     1.14 KB (1165 bytes)
-LINES:    10
-SHA256:   423c4277a2bf0cebc1947e949c5718d379804e9fb3bb82cc1b96736ddac281e4
-MODIFIED: 2026-10-29 20:03:06 (UTC)
+SIZE:     1.38 KB (1410 bytes)
+LINES:    11
+SHA256:   28dcfd01815aeef507a17ace4d87fbb097e737eda49551f821adf4d1d8a69608
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 # 0007 Per-client outboxes over the circuit
@@ -736,6 +739,7 @@ Status: accepted
 - Transport is the Blazor circuit itself: JS calls `[JSInvokable]` methods, the server calls the module's `apply`. No separate SignalR hub and no extra JavaScript client.
 - Each island owns a bounded channel (`Outbox<T>`) drained by one pump that sends batches in order and waits for the browser to finish each batch. A full outbox, a failed call or a 20 s stall drops the subscriber.
 - The pump waits until the island's module has been attached. JavaScript can call `Join` before `attach` has returned to .NET, and an earlier send would fault the outbox.
+- .NET calls JavaScript only inside a `try` with a `catch` (analyzer BL0016). `JsModule` ignores `JSDisconnectedException` alone, because the circuit is already being disposed; any other failure still reaches the error bar or faults the outbox.
 - Subscribing enqueues a snapshot under the same lock as updates, so nothing is missed or duplicated.
 - Board deltas carry `version` and `previous`; a gap triggers a fresh snapshot. Canvas updates carry an offset per stroke; a gap triggers a fresh snapshot. Slots and latency deltas use the board rules; a latency `state` update only carries `running`, and latency snapshots and changed deltas carry `boards` (ADR 0020).
 - The browser pings every 25 s and resubscribes when the server says it was dropped, and resubscribes after every reconnect.
@@ -746,7 +750,7 @@ FILE:     docs/adr/0008-abuse-limits.md
 SIZE:     2.19 KB (2246 bytes)
 LINES:    36
 SHA256:   a0fdce81557b5a31b94ef161d9d457e3a4b7e3521ae046971c2f48fe25924000
-MODIFIED: 2026-10-31 22:55:39 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 # 0008 Rate and connection limits
@@ -792,7 +796,7 @@ FILE:     docs/adr/0009-security-headers.md
 SIZE:     1.56 KB (1598 bytes)
 LINES:    12
 SHA256:   601101c5c1c238d322e5cd92c5e67c62b7a4e74c912a0127f229853ca79e47cf
-MODIFIED: 2026-10-31 22:55:39 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 # 0009 Security headers, CSP, origin check
@@ -814,7 +818,7 @@ FILE:     docs/adr/0010-no-cookies.md
 SIZE:     0.40 KB (414 bytes)
 LINES:    5
 SHA256:   fb06ac2a3a103d90105360d32480212d4b33c33dd43b3142eab8ee12b745c7a6
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 # 0010 No cookies
@@ -829,7 +833,7 @@ FILE:     docs/adr/0011-theme.md
 SIZE:     0.61 KB (623 bytes)
 LINES:    8
 SHA256:   b450c1dbcde8c28fbd73558e395d81c05aaf24333002c17bfed92c799710c768
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 # 0011 Theme without a flash
@@ -847,7 +851,7 @@ FILE:     docs/adr/0012-reconnect-and-cold-start.md
 SIZE:     0.72 KB (735 bytes)
 LINES:    9
 SHA256:   6ec4a7165c7e01a9b6200650cfff103d464a4dc597b019fcf5c1de8bc2acd5f5
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 # 0012 Reconnect, backoff, cold start
@@ -866,7 +870,7 @@ FILE:     docs/adr/0013-runtime-footprint.md
 SIZE:     0.82 KB (840 bytes)
 LINES:    12
 SHA256:   1686f56d06b35458ad96d91248c108573da51f126ca4b1bcc3e1b21f6731a0e5
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 # 0013 Memory and CPU settings
@@ -885,10 +889,10 @@ Status: accepted
 
 ================================================================================
 FILE:     docs/adr/0014-testing.md
-SIZE:     1.54 KB (1581 bytes)
-LINES:    10
-SHA256:   595f6d9c1ac0106857a6cd90f821c468ca33df8de93023ea17e22a71607119f4
-MODIFIED: 2026-10-31 22:55:39 (UTC)
+SIZE:     1.98 KB (2026 bytes)
+LINES:    12
+SHA256:   bb4b2414c3b3d21438b0c32606b854da6fe412a526efcc239eed99d7db232cd1
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 # 0014 Test strategy
@@ -897,8 +901,10 @@ Status: accepted
 
 - .NET: xUnit v3 (package `xunit.v3` 4.x) on Microsoft Testing Platform v2, enabled for `dotnet test` in `global.json`. Unit tests cover services and helpers; integration tests use `WebApplicationFactory` for pages, headers, cookies, the hub guard and compression.
 - JavaScript: Vitest in Node tests the pure exports of each module. DOM, IndexedDB, canvas and WebSocket behaviour is covered by Playwright, so no DOM library is installed.
-- End to end: Playwright .NET in `mcr.microsoft.com/playwright/dotnet:v<version>-noble`, which ships the .NET 10 SDK and browsers. The version comes from `Directory.Packages.props` only. The app is published and run inside the same container on localhost, in Production mode with relaxed limits (postcards included) and the server latency probe off. A second copy on port 5081 runs with `SlotDrawSymbols=7` so every spin is a jackpot (`CHAOS_RIGGED_URL`); browser requests to other sites are aborted by Playwright routes. It is started from the source copy, not its publish folder, like velixir starts it. The app log is printed when tests fail and kept in `artifacts/e2e/app.log`.
+- End to end: Playwright .NET in a local image that `test-e2e.sh` builds from `mcr.microsoft.com/playwright/dotnet:v<version>-noble` (browsers, but an older SDK) and `/usr/share/dotnet` of `mcr.microsoft.com/dotnet/sdk:<channel>`. The versions come from `Directory.Packages.props` and `global.json` only. The app is published and run inside the same container on localhost, in Production mode with relaxed limits (postcards included) and the server latency probe off. A second copy on port 5081 runs with `SlotDrawSymbols=7` so every spin is a jackpot (`CHAOS_RIGGED_URL`); browser requests to other sites are aborted by Playwright routes. It is started from the source copy, not its publish folder, like velixir starts it. The app log is printed when tests fail and kept in `artifacts/e2e/app.log`.
 - End-to-end tests run serially (`[assembly: Parallelization(Mode = ParallelMode.None)]`) because they share one server's board, canvas and slot machine. `CollectionBehavior.DisableTestParallelization` is obsolete in xUnit v3 4.x.
+- End-to-end tests must pass in any order. xUnit sorts by a hash that includes the assembly path, so a new target framework reorders them. `CanvasTests` waits out the 1 s reset cooldown before every reset it relies on.
+- `WaitForFunctionAsync` does not await async predicates, so IndexedDB checks poll `EvaluateAsync` instead.
 - Coverage is reported (Cobertura for .NET and JavaScript) with no threshold.
 - Test projects use the default analyzer set; the app uses the recommended set. Warnings are errors everywhere.
 
@@ -908,7 +914,7 @@ FILE:     docs/adr/0015-dependencies.md
 SIZE:     0.70 KB (717 bytes)
 LINES:    9
 SHA256:   58c75617d041c91b51ba238d2d10b5e8875e5454cee2badc0af3415fefd94573
-MODIFIED: 2026-12-30 13:44:41 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 # 0015 Dependencies and versions
@@ -927,7 +933,7 @@ FILE:     docs/adr/0016-licensing.md
 SIZE:     0.38 KB (384 bytes)
 LINES:    7
 SHA256:   d423e677f3ff2a2b52c7b875b22da2363ace3d28f2c632593da0c608cf9b93f2
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 # 0016 AGPL and REUSE
@@ -944,7 +950,7 @@ FILE:     docs/adr/0017-scripts-and-ci.md
 SIZE:     0.73 KB (744 bytes)
 LINES:    8
 SHA256:   3d123d4089fb76dd4dafdeadf886a9111b0e3831536c4cce49807eb733c3ee80
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 # 0017 Scripts and CI
@@ -962,7 +968,7 @@ FILE:     docs/adr/0018-export.md
 SIZE:     0.55 KB (563 bytes)
 LINES:    8
 SHA256:   49912261d8e4abd56520ef62bf4604e31d68b34c98b65d038fe9afbb6f953893
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 # 0018 Export dump rules
@@ -980,7 +986,7 @@ FILE:     docs/adr/0019-slots.md
 SIZE:     3.82 KB (3907 bytes)
 LINES:    19
 SHA256:   8551ff3a1e865728ce39827203bff685eb45cc5a6f5d2197c3c8e0f227062a38
-MODIFIED: 2026-10-19 05:30:14 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 # 0019 Shared slot machine
@@ -1009,7 +1015,7 @@ FILE:     docs/adr/0020-latency.md
 SIZE:     2.65 KB (2714 bytes)
 LINES:    15
 SHA256:   11e90e37991f0be3804a157273eb11d3dd276ea8dde3c68c5da0bae31a200a17
-MODIFIED: 2026-10-31 02:28:55 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 # 0020 Shared latency test
@@ -1034,7 +1040,7 @@ FILE:     docs/adr/0021-server-clock.md
 SIZE:     0.74 KB (759 bytes)
 LINES:    7
 SHA256:   cbca6ae4f1d54d85d6f2ccfdf3634e20be5f6a2599634e51ff4933d809f601ea
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 # 0021 Server clock in the footer
@@ -1051,7 +1057,7 @@ FILE:     docs/adr/0022-message-details.md
 SIZE:     2.22 KB (2277 bytes)
 LINES:    16
 SHA256:   01e82f574a945454d7fd07326ddfb354d6d48008446d15574a6f17393723e8b4
-MODIFIED: 2026-10-31 22:55:39 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 # 0022 Optional location and browser details on board messages
@@ -1077,7 +1083,7 @@ FILE:     docs/adr/0023-postcards.md
 SIZE:     3.71 KB (3799 bytes)
 LINES:    17
 SHA256:   468d72d844fc2a406425a26bacacaec20f8d39d284f3d657f8da4968eb5210c6
-MODIFIED: 2026-11-01 11:10:57 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 # 0023 Postcards: one long message with images
@@ -1104,7 +1110,7 @@ FILE:     docs/adr/0024-reading.md
 SIZE:     2.17 KB (2220 bytes)
 LINES:    11
 SHA256:   8b68c9b979b3e194ffe241abeef5a97e8b921fce7cac5ccde12ed2aa9201e010
-MODIFIED: 2026-11-02 15:38:32 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 # 0024 Random article reader
@@ -1125,7 +1131,7 @@ FILE:     docs/adr/README.md
 SIZE:     1.54 KB (1582 bytes)
 LINES:    28
 SHA256:   ea390088c6d6af354f30a0bc3a7e5368c5205c7c06cbdddc9c8d0119cbbe254d
-MODIFIED: 2026-11-02 14:24:33 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 # Architecture decision records
@@ -1162,13 +1168,13 @@ MODIFIED: 2026-11-02 14:24:33 (UTC)
 FILE:     global.json
 SIZE:     0.17 KB (171 bytes)
 LINES:    10
-SHA256:   018844570df0737567b63349ed450c9e6def0d9af83434a616892501ba75eec2
-MODIFIED: 2026-12-30 14:17:37 (UTC)
+SHA256:   1e867200042ac9af56df44daf3c59b3e3fe6df9061ad988f3c09b3b6ca7eef92
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 {
   "sdk": {
-    "version": "11.0.101",
+    "version": "11.0.100",
     "rollForward": "latestFeature",
     "allowPrerelease": false
   },
@@ -1183,7 +1189,7 @@ FILE:     scripts/build.sh
 SIZE:     0.33 KB (334 bytes)
 LINES:    13
 SHA256:   2f1f39397a0155e5d3e9dd3d71e88849a0ce509e993b1f1b1f08c0d6e1480670
-MODIFIED: 2026-10-31 02:55:58 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 #!/usr/bin/env bash
@@ -1203,10 +1209,10 @@ dotnet list package --outdated
 
 ================================================================================
 FILE:     scripts/e2e-container.sh
-SIZE:     2.30 KB (2357 bytes)
-LINES:    83
-SHA256:   ebd93d1a8849d7b54dad29b596f63b39983bc8556811eccdbab631412d78e454
-MODIFIED: 2026-12-30 14:11:05 (UTC)
+SIZE:     2.20 KB (2248 bytes)
+LINES:    81
+SHA256:   7532ec8556dca56e51346c0f7ee06db4d895b5b1ba9e63b1ba23cf6734906f08
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 #!/usr/bin/env bash
@@ -1227,8 +1233,6 @@ tar -C /src \
     --exclude='*/bin' --exclude='*/obj' --exclude='*/node_modules' \
     -cf - . | tar -C "$work" -xf -
 cd "$work"
-
-curl -fsSL https://dot.net/v1/dotnet-install.sh | bash -s -- --channel 11.0 --install-dir /usr/share/dotnet
 
 dotnet publish src/Chaos.Web --configuration Release --output "$app"
 
@@ -1299,7 +1303,7 @@ FILE:     scripts/export.sh
 SIZE:     7.64 KB (7821 bytes)
 LINES:    260
 SHA256:   9ddae0823b8a703504ac990ee70959878d47992bbedee74dd009991d0018e0cd
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 #!/usr/bin/env bash
@@ -1566,10 +1570,10 @@ log "$CYAN" "Total source size: ${TOTAL_MB} MB across ${FILE_COUNT} files"
 
 ================================================================================
 FILE:     scripts/lib.sh
-SIZE:     1.04 KB (1068 bytes)
-LINES:    40
-SHA256:   f933975e8513633d3f2ed2caa359e34484403f790dcdb377a5421a39a43505a4
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+SIZE:     1.31 KB (1337 bytes)
+LINES:    50
+SHA256:   7c3b03df9b55e47e3314f11d396b60852596590e82ad7432f4b9828e9411fcd8
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -1603,6 +1607,16 @@ playwright_version() {
     printf '%s\n' "$version"
 }
 
+sdk_channel() {
+    local channel
+    channel="$(sed -n 's/.*"version": "\([0-9]*\.[0-9]*\)\..*/\1/p' "$ROOT/global.json")"
+    if [ -z "$channel" ]; then
+        printf 'error: no SDK version in global.json\n' >&2
+        exit 1
+    fi
+    printf '%s\n' "$channel"
+}
+
 coverage_percent() {
     local rate
     rate="$(sed -n 's/.*<coverage[^>]* line-rate="\([0-9.]*\)".*/\1/p' "$1" | head -n 1)"
@@ -1619,7 +1633,7 @@ FILE:     scripts/run-all.sh
 SIZE:     0.74 KB (753 bytes)
 LINES:    35
 SHA256:   01198f7bbe13f82c4060edffeb38b78e0b6b7d23c460841f697fa1d8b01e5470
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 #!/usr/bin/env bash
@@ -1661,10 +1675,10 @@ step "All steps passed"
 
 ================================================================================
 FILE:     scripts/test-e2e.sh
-SIZE:     0.57 KB (587 bytes)
-LINES:    22
-SHA256:   2036cc25ca44289718a7f58ce3168bcdd099641a5f2a1a2e719b1b48633dfc73
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+SIZE:     0.87 KB (890 bytes)
+LINES:    30
+SHA256:   c630ad91c63fbd7af0abf23f64a2e28f73498bfff54c785688d9c8895e0b621f
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 #!/usr/bin/env bash
@@ -1674,13 +1688,21 @@ require podman
 cd "$ROOT"
 
 version="$(playwright_version)"
-image="mcr.microsoft.com/playwright/dotnet:v$version-noble"
+channel="$(sdk_channel)"
+browsers="mcr.microsoft.com/playwright/dotnet:v$version-noble"
+sdk="mcr.microsoft.com/dotnet/sdk:$channel"
+image="localhost/chaos-e2e:v$version-sdk$channel"
 out="$ARTIFACTS/e2e"
 rm -rf "$out"
 mkdir -p "$out"
 
-step "End-to-end tests in $image"
-podman pull --quiet "$image" >/dev/null
+step "End-to-end tests in $browsers with $sdk"
+podman pull --quiet "$browsers" >/dev/null
+podman pull --quiet "$sdk" >/dev/null
+podman build --quiet --tag "$image" - >/dev/null <<EOF
+FROM $browsers
+COPY --from=$sdk /usr/share/dotnet /usr/share/dotnet
+EOF
 podman run --rm \
     --shm-size=1g \
     --security-opt label=disable \
@@ -1696,7 +1718,7 @@ FILE:     scripts/test-js.sh
 SIZE:     0.20 KB (206 bytes)
 LINES:    9
 SHA256:   b9b54022e6a468f6f62ce197bdb930e2e15914f8bdc6991a895847376904f162
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 #!/usr/bin/env bash
@@ -1715,7 +1737,7 @@ FILE:     scripts/test-unit.sh
 SIZE:     0.70 KB (719 bytes)
 LINES:    20
 SHA256:   43773dafa4be84a7da1fbd3abb510b4aea6364e51d28115c3f5e85b786100d80
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 #!/usr/bin/env bash
@@ -1745,7 +1767,7 @@ FILE:     src/Chaos.Web/Chaos.Web.csproj
 SIZE:     0.82 KB (843 bytes)
 LINES:    22
 SHA256:   2f6ec22930edc42f0c07a40296aeaa190e5d1ab81be685fbaa4d976673d632f2
-MODIFIED: 2026-12-30 13:45:07 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 <Project Sdk="Microsoft.NET.Sdk.Web">
@@ -1777,7 +1799,7 @@ FILE:     src/Chaos.Web/Components/App.razor
 SIZE:     0.89 KB (907 bytes)
 LINES:    23
 SHA256:   e82224a302c270d2c7205abf94605602191240bcb78aabdc991379c4cd1e96b4
-MODIFIED: 2026-11-02 14:24:33 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 <!DOCTYPE html>
@@ -1810,7 +1832,7 @@ FILE:     src/Chaos.Web/Components/App.razor.js
 SIZE:     10.58 KB (10839 bytes)
 LINES:    328
 SHA256:   0de21ac8590c653efe7c2d33ea38b64526c72fac93d752025e3a426289742e96
-MODIFIED: 2026-11-02 14:24:33 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 export const THEME_KEY = 'chaos-theme';
@@ -2145,10 +2167,10 @@ if (typeof window !== 'undefined' && window.Blazor) {
 
 ================================================================================
 FILE:     src/Chaos.Web/Components/Islands/BoardIsland.razor
-SIZE:     6.28 KB (6435 bytes)
-LINES:    213
-SHA256:   b30e3af87582c01d93bbd1bec03e0a87c5663655d3f5340c8e367314f85a5dc6
-MODIFIED: 2026-12-30 14:04:38 (UTC)
+SIZE:     6.04 KB (6182 bytes)
+LINES:    212
+SHA256:   78df19c314943f6e9db80e4c927dcfb85ef74dcf078ba2eeb1f58f3c77592f13
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 @implements IAsyncDisposable
@@ -2197,10 +2219,13 @@ MODIFIED: 2026-12-30 14:04:38 (UTC)
         }
 
         _self = DotNetObjectReference.Create(this);
-#pragma warning disable BL0016
-        _module = await JS.InvokeAsync<IJSObjectReference>("import", ModulePath.Of(Assets["Components/Islands/BoardIsland.razor.js"]));
-        _client = await _module.InvokeAsync<IJSObjectReference>("attach", _self);
-#pragma warning restore BL0016
+        _module = await JsModule.ImportAsync(JS, Assets["Components/Islands/BoardIsland.razor.js"]);
+        _client = await JsModule.AttachAsync(_module, _self);
+        if (_client is null)
+        {
+            return;
+        }
+
         _attached.TrySetResult();
         _ready = true;
         StateHasChanged();
@@ -2337,11 +2362,7 @@ MODIFIED: 2026-12-30 14:04:38 (UTC)
     private async Task SendAsync(IReadOnlyList<BoardUpdate> batch, CancellationToken cancellationToken)
     {
         await _attached.Task.WaitAsync(cancellationToken);
-#pragma warning disable BL0016
-        await InvokeAsync(() => _client is null
-            ? Task.FromException(new InvalidOperationException("The board module is not attached."))
-            : _client.InvokeVoidAsync("apply", cancellationToken, batch).AsTask());
-#pragma warning restore BL0016
+        await InvokeAsync(() => JsModule.ApplyAsync(_client, batch, cancellationToken));
     }
 
     private async Task StopAsync()
@@ -2371,7 +2392,7 @@ FILE:     src/Chaos.Web/Components/Islands/BoardIsland.razor.css
 SIZE:     1.04 KB (1061 bytes)
 LINES:    72
 SHA256:   10cee4ceab7b3fd2e028e2dfac1d94ca26718f1a94b8f3a501de4cdde4afa190
-MODIFIED: 2026-10-31 02:26:39 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 .compose {
@@ -2453,7 +2474,7 @@ FILE:     src/Chaos.Web/Components/Islands/BoardIsland.razor.js
 SIZE:     29.78 KB (30498 bytes)
 LINES:    947
 SHA256:   70603fe6dacd6c49063ce3c4d0bb97d767f6bb586f64bb24c95697cbb60a88fc
-MODIFIED: 2026-11-02 14:24:33 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 export const DB_NAME = 'chaos-board';
@@ -3407,10 +3428,10 @@ export function attach(dotnet) {
 
 ================================================================================
 FILE:     src/Chaos.Web/Components/Islands/CanvasIsland.razor
-SIZE:     5.72 KB (5858 bytes)
-LINES:    191
-SHA256:   cf8bdbf346b6d432334fc87d17d3b1872d8fe4b88d9a668094a105fc472ab44a
-MODIFIED: 2026-12-30 14:04:15 (UTC)
+SIZE:     5.43 KB (5563 bytes)
+LINES:    188
+SHA256:   efcdd2819437b399f89aeb117e9e5ca86598bba54aa10436546bce2f1969d869
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 @implements IAsyncDisposable
@@ -3455,10 +3476,13 @@ MODIFIED: 2026-12-30 14:04:15 (UTC)
         }
 
         _self = DotNetObjectReference.Create(this);
-#pragma warning disable BL0016
-        _module = await JS.InvokeAsync<IJSObjectReference>("import", ModulePath.Of(Assets["Components/Islands/CanvasIsland.razor.js"]));
-        _client = await _module.InvokeAsync<IJSObjectReference>("attach", _canvas, _self);
-#pragma warning restore BL0016
+        _module = await JsModule.ImportAsync(JS, Assets["Components/Islands/CanvasIsland.razor.js"]);
+        _client = await JsModule.AttachAsync(_module, _canvas, _self);
+        if (_client is null)
+        {
+            return;
+        }
+
         _attached.TrySetResult();
         _ready = true;
         StateHasChanged();
@@ -3563,18 +3587,12 @@ MODIFIED: 2026-12-30 14:04:15 (UTC)
         await _attached.Task.WaitAsync(cancellationToken);
         await InvokeAsync(() =>
         {
-            if (_client is null)
-            {
-                return Task.FromException(new InvalidOperationException("The canvas module is not attached."));
-            }
-
             if (batch.Any(update => update.Kind == "reset"))
             {
                 SetStatus(null);
             }
-#pragma warning disable BL0016
-            return _client.InvokeVoidAsync("apply", cancellationToken, batch).AsTask();
-#pragma warning restore BL0016
+
+            return JsModule.ApplyAsync(_client, batch, cancellationToken);
         });
     }
 
@@ -3611,7 +3629,7 @@ FILE:     src/Chaos.Web/Components/Islands/CanvasIsland.razor.css
 SIZE:     0.54 KB (554 bytes)
 LINES:    31
 SHA256:   152545ac9e59a3ea2976846ad6091e0555441a2623d551a248c7117b05deb59a
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 .stage {
@@ -3652,7 +3670,7 @@ FILE:     src/Chaos.Web/Components/Islands/CanvasIsland.razor.js
 SIZE:     21.13 KB (21638 bytes)
 LINES:    693
 SHA256:   18c8e9fba4cde6deea53859fff36247bf9d86d0890758a4d283faefe61cce16a
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 import { deleteDatabase, excessOf, openDatabase, timestampOf } from './BoardIsland.razor.js';
@@ -4352,10 +4370,10 @@ export function attach(canvas, dotnet) {
 
 ================================================================================
 FILE:     src/Chaos.Web/Components/Islands/LatencyIsland.razor
-SIZE:     5.30 KB (5430 bytes)
-LINES:    157
-SHA256:   8d5cd177a6fa7755eb41331f3375e48141ac8312ff7318323f0050b6d319df56
-MODIFIED: 2026-12-30 14:04:27 (UTC)
+SIZE:     5.05 KB (5175 bytes)
+LINES:    156
+SHA256:   ca7ef3c74a60fcb5b5aec5ad351b8b9e89a335837bd5a74cecce8bc1577b9679
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 @implements IAsyncDisposable
@@ -4418,10 +4436,13 @@ MODIFIED: 2026-12-30 14:04:27 (UTC)
         }
 
         _self = DotNetObjectReference.Create(this);
-#pragma warning disable BL0016
-        _module = await JS.InvokeAsync<IJSObjectReference>("import", ModulePath.Of(Assets["Components/Islands/LatencyIsland.razor.js"]));
-        _client = await _module.InvokeAsync<IJSObjectReference>("attach", _panel, _self);
-#pragma warning restore BL0016
+        _module = await JsModule.ImportAsync(JS, Assets["Components/Islands/LatencyIsland.razor.js"]);
+        _client = await JsModule.AttachAsync(_module, _panel, _self);
+        if (_client is null)
+        {
+            return;
+        }
+
         _attached.TrySetResult();
     }
 
@@ -4488,11 +4509,7 @@ MODIFIED: 2026-12-30 14:04:27 (UTC)
     private async Task SendAsync(IReadOnlyList<LatencyUpdate> batch, CancellationToken cancellationToken)
     {
         await _attached.Task.WaitAsync(cancellationToken);
-#pragma warning disable BL0016
-        await InvokeAsync(() => _client is null
-            ? Task.FromException(new InvalidOperationException("The latency module is not attached."))
-            : _client.InvokeVoidAsync("apply", cancellationToken, batch).AsTask());
-#pragma warning restore BL0016
+        await InvokeAsync(() => JsModule.ApplyAsync(_client, batch, cancellationToken));
     }
 
     private async Task StopAsync()
@@ -4522,7 +4539,7 @@ FILE:     src/Chaos.Web/Components/Islands/LatencyIsland.razor.css
 SIZE:     1.50 KB (1536 bytes)
 LINES:    96
 SHA256:   e7fcf1712a9433d7e4ffa05eaab33ec3a384072428b4c4bc3d43338a43bcbee3
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 .probe {
@@ -4628,7 +4645,7 @@ FILE:     src/Chaos.Web/Components/Islands/LatencyIsland.razor.js
 SIZE:     29.56 KB (30271 bytes)
 LINES:    856
 SHA256:   aa8892239b29df9b21b572aa29658adbd73374c084fb1b55708d19a0718f3582
-MODIFIED: 2026-11-02 14:24:33 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 import { LocalHistory, OFFER_LIMIT, PAGE_SIZE, StatusLine, announce, chunkOffers, isoOf, labelOf, needsResync, newestFirst } from './BoardIsland.razor.js';
@@ -5491,10 +5508,10 @@ export function attach(panel, dotnet) {
 
 ================================================================================
 FILE:     src/Chaos.Web/Components/Islands/PostcardIsland.razor
-SIZE:     7.54 KB (7718 bytes)
-LINES:    208
-SHA256:   f25cfd3328a13ee5c9cac0b5445a6c660fdd2a8c7cb02079e734a2132a1b99c5
-MODIFIED: 2026-12-30 14:03:17 (UTC)
+SIZE:     7.29 KB (7462 bytes)
+LINES:    207
+SHA256:   db20a1e5c143cf1f3ddd6157d43589c00d9c8520a468d943a173b52c2c8f7a8b
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 @implements IAsyncDisposable
@@ -5545,10 +5562,13 @@ MODIFIED: 2026-12-30 14:03:17 (UTC)
         }
 
         _self = DotNetObjectReference.Create(this);
-#pragma warning disable BL0016
-        _module = await JS.InvokeAsync<IJSObjectReference>("import", ModulePath.Of(Assets["Components/Islands/PostcardIsland.razor.js"]));
-        _client = await _module.InvokeAsync<IJSObjectReference>("attach", _self);
-#pragma warning restore BL0016
+        _module = await JsModule.ImportAsync(JS, Assets["Components/Islands/PostcardIsland.razor.js"]);
+        _client = await JsModule.AttachAsync(_module, _self);
+        if (_client is null)
+        {
+            return;
+        }
+
         _attached.TrySetResult();
     }
 
@@ -5678,11 +5698,7 @@ MODIFIED: 2026-12-30 14:03:17 (UTC)
     private async Task SendAsync(IReadOnlyList<PostcardUpdate> batch, CancellationToken cancellationToken)
     {
         await _attached.Task.WaitAsync(cancellationToken);
-#pragma warning disable BL0016
-        await InvokeAsync(() => _client is null
-            ? Task.FromException(new InvalidOperationException("The postcard module is not attached."))
-            : _client.InvokeVoidAsync("apply", cancellationToken, batch).AsTask());
-#pragma warning restore BL0016
+        await InvokeAsync(() => JsModule.ApplyAsync(_client, batch, cancellationToken));
     }
 
     private async Task StopAsync()
@@ -5712,7 +5728,7 @@ FILE:     src/Chaos.Web/Components/Islands/PostcardIsland.razor.css
 SIZE:     2.21 KB (2259 bytes)
 LINES:    139
 SHA256:   48d5a5a0133fc46d5adc79e31bf6ab13e16026e9c37115d042233b692cc5be9f
-MODIFIED: 2026-10-31 22:43:55 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 .compose {
@@ -5861,7 +5877,7 @@ FILE:     src/Chaos.Web/Components/Islands/PostcardIsland.razor.js
 SIZE:     30.56 KB (31292 bytes)
 LINES:    932
 SHA256:   ab4922acbba1922da6bfeb44760abf5bf7340a417172c3185f1f407a752a7690
-MODIFIED: 2026-11-01 11:10:29 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 import { LocalHistory, POSITION_OPTIONS, announce, collectMeta, countText, excessOf, isoOf, labelOf, metaElement, newestFirst, readShare, shareDefault, writeShare } from './BoardIsland.razor.js';
@@ -6800,10 +6816,10 @@ export function attach(dotnet) {
 
 ================================================================================
 FILE:     src/Chaos.Web/Components/Islands/SlotIsland.razor
-SIZE:     5.31 KB (5438 bytes)
-LINES:    163
-SHA256:   83aba10766cb78dd6efadcdf20f6b5f6da1a2db44f3693120502123fe8aab179
-MODIFIED: 2026-12-30 14:02:41 (UTC)
+SIZE:     5.06 KB (5186 bytes)
+LINES:    162
+SHA256:   73b554eafd995b75a40dac9933441cbfad82f9a74d185e8be035b2ccca6ef962
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 @implements IAsyncDisposable
@@ -6873,10 +6889,13 @@ MODIFIED: 2026-12-30 14:02:41 (UTC)
         }
 
         _self = DotNetObjectReference.Create(this);
-#pragma warning disable BL0016
-        _module = await JS.InvokeAsync<IJSObjectReference>("import", ModulePath.Of(Assets["Components/Islands/SlotIsland.razor.js"]));
-        _client = await _module.InvokeAsync<IJSObjectReference>("attach", _machine, _self);
-#pragma warning restore BL0016
+        _module = await JsModule.ImportAsync(JS, Assets["Components/Islands/SlotIsland.razor.js"]);
+        _client = await JsModule.AttachAsync(_module, _machine, _self);
+        if (_client is null)
+        {
+            return;
+        }
+
         _attached.TrySetResult();
     }
 
@@ -6942,11 +6961,7 @@ MODIFIED: 2026-12-30 14:02:41 (UTC)
     private async Task SendAsync(IReadOnlyList<SlotUpdate> batch, CancellationToken cancellationToken)
     {
         await _attached.Task.WaitAsync(cancellationToken);
-#pragma warning disable BL0016
-        await InvokeAsync(() => _client is null
-            ? Task.FromException(new InvalidOperationException("The slot module is not attached."))
-            : _client.InvokeVoidAsync("apply", cancellationToken, batch).AsTask());
-#pragma warning restore BL0016
+        await InvokeAsync(() => JsModule.ApplyAsync(_client, batch, cancellationToken));
     }
 
     private async Task StopAsync()
@@ -6976,7 +6991,7 @@ FILE:     src/Chaos.Web/Components/Islands/SlotIsland.razor.css
 SIZE:     8.01 KB (8207 bytes)
 LINES:    404
 SHA256:   ca6a87748dd5db648808583f6f87f6fdc0d2453e29fac190567d4148cd5d338e
-MODIFIED: 2026-10-16 10:30:20 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 .machine {
@@ -7390,7 +7405,7 @@ FILE:     src/Chaos.Web/Components/Islands/SlotIsland.razor.js
 SIZE:     40.72 KB (41699 bytes)
 LINES:    1154
 SHA256:   b263e9a2c07ad53fcc12246d297ee14d5536f1c33520ac6e4f528f96d5eff49e
-MODIFIED: 2026-11-02 14:24:33 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 import { LocalHistory, OFFER_LIMIT, PAGE_SIZE, StatusLine, announce, chunkOffers, isoOf, labelOf, needsResync, newestFirst } from './BoardIsland.razor.js';
@@ -8554,7 +8569,7 @@ FILE:     src/Chaos.Web/Components/Layout/MainLayout.razor
 SIZE:     1.34 KB (1371 bytes)
 LINES:    42
 SHA256:   660ac9b4bc4e5422b5cd882d7a559afebb5ccd228d9ab1c7df0ebde2e85712bb
-MODIFIED: 2026-11-02 14:59:23 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 @inherits LayoutComponentBase
@@ -8606,7 +8621,7 @@ FILE:     src/Chaos.Web/Components/Layout/MainLayout.razor.css
 SIZE:     1.95 KB (1996 bytes)
 LINES:    109
 SHA256:   255ce6495a09d1b861e2a87902bb65a7c708f6045f7d13aa65d6d3bb4f4e09d5
-MODIFIED: 2026-11-02 14:24:33 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 .site-header {
@@ -8725,7 +8740,7 @@ FILE:     src/Chaos.Web/Components/Layout/ReconnectBanner.razor
 SIZE:     0.75 KB (765 bytes)
 LINES:    8
 SHA256:   fca081eabd6d68679415f6ac53ed96fc1cb70e40707b29cedb4b8041ec88f86a
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 <div id="components-reconnect-modal" class="reconnect" role="status" data-nosnippet>
@@ -8743,7 +8758,7 @@ FILE:     src/Chaos.Web/Components/Layout/ReconnectBanner.razor.css
 SIZE:     1.19 KB (1220 bytes)
 LINES:    55
 SHA256:   f88444796cafdc80fc51e055b93015b4a20dd986043719255e3c09b2c460c980
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 .reconnect {
@@ -8808,7 +8823,7 @@ FILE:     src/Chaos.Web/Components/Layout/ThemeToggle.razor
 SIZE:     0.23 KB (237 bytes)
 LINES:    4
 SHA256:   6766530e3cb6a3c9ae9ecf33f1b1bff6d47aa7a09bd48eb281bbe2ac34763c96
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" title="Switch between light and dark">
@@ -8822,7 +8837,7 @@ FILE:     src/Chaos.Web/Components/Layout/ThemeToggle.razor.css
 SIZE:     0.45 KB (460 bytes)
 LINES:    23
 SHA256:   d18fee1428fba9577c5ae70d65539e33e7a89a080d07fbb020fd680cad47eeec
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 .theme-toggle {
@@ -8855,7 +8870,7 @@ FILE:     src/Chaos.Web/Components/Pages/About.razor
 SIZE:     10.68 KB (10933 bytes)
 LINES:    64
 SHA256:   704191a5049781eee4e56c023a6738b95165703b6089d5b285f2931f993702a3
-MODIFIED: 2026-11-02 14:24:33 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 @page "/about"
@@ -8929,7 +8944,7 @@ FILE:     src/Chaos.Web/Components/Pages/About.razor.css
 SIZE:     0.57 KB (582 bytes)
 LINES:    42
 SHA256:   455edffb6bdf29d53c5f0d0d5207c2466f7988040c578fe46d7cd338003512bc
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 dl {
@@ -8981,7 +8996,7 @@ FILE:     src/Chaos.Web/Components/Pages/BoardPage.razor
 SIZE:     2.16 KB (2207 bytes)
 LINES:    53
 SHA256:   ced81f81bda82b27a57d4529447dfe7bd7ac1a0fa867f5c5a53269cbd931df7b
-MODIFIED: 2026-10-31 02:26:39 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 @page "/board"
@@ -9044,7 +9059,7 @@ FILE:     src/Chaos.Web/Components/Pages/BoardPage.razor.css
 SIZE:     1.92 KB (1967 bytes)
 LINES:    110
 SHA256:   1a2dbe22c8a46240befa6dc732b4702ac23cec1c7122a0933979c456bddae892
-MODIFIED: 2026-10-31 02:26:39 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 .feed {
@@ -9164,7 +9179,7 @@ FILE:     src/Chaos.Web/Components/Pages/CanvasPage.razor
 SIZE:     0.71 KB (732 bytes)
 LINES:    19
 SHA256:   ea257fc5d93364399f976757beca4a36b681143b6436242f1a7fc8894e0d6c2c
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 @page "/canvas"
@@ -9193,7 +9208,7 @@ FILE:     src/Chaos.Web/Components/Pages/CanvasPage.razor.css
 SIZE:     0.08 KB (81 bytes)
 LINES:    5
 SHA256:   33ee406f97f8b99ce92b0c56782a82a9a6c072c53a36c31d19f4faad9765cd03
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 .note {
@@ -9208,7 +9223,7 @@ FILE:     src/Chaos.Web/Components/Pages/Error.razor
 SIZE:     0.53 KB (540 bytes)
 LINES:    21
 SHA256:   a269a8d7591a4dedbe6df4353064968f265bc4eb8d7931d1298a18fbfd6f8421
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 @page "/Error"
@@ -9239,7 +9254,7 @@ FILE:     src/Chaos.Web/Components/Pages/Error.razor.css
 SIZE:     0.04 KB (38 bytes)
 LINES:    3
 SHA256:   a27ea01e5be525fe1b3d551d808789d9689a00bd7ed345d9e4321eff5a90b7b6
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 .danger {
@@ -9252,7 +9267,7 @@ FILE:     src/Chaos.Web/Components/Pages/Home.razor
 SIZE:     1.62 KB (1664 bytes)
 LINES:    51
 SHA256:   88270ca218645559a5febc23b94bce89189fb1948f41ef0f5a423e88befde4bb
-MODIFIED: 2026-11-02 14:24:33 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 @page "/"
@@ -9313,7 +9328,7 @@ FILE:     src/Chaos.Web/Components/Pages/Home.razor.css
 SIZE:     0.69 KB (706 bytes)
 LINES:    39
 SHA256:   35d94f37bf280f833e0074d59b8d39777123ee821eda9e51d8eb934a21106d06
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 .entries {
@@ -9362,7 +9377,7 @@ FILE:     src/Chaos.Web/Components/Pages/LatencyPage.razor
 SIZE:     6.48 KB (6634 bytes)
 LINES:    139
 SHA256:   318791fab51994cc227cbd3c7c5b397e7b4220e8a8d4f79170c7bea50ae3e19f
-MODIFIED: 2026-10-31 02:28:29 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 @page "/latency"
@@ -9511,7 +9526,7 @@ FILE:     src/Chaos.Web/Components/Pages/LatencyPage.razor.css
 SIZE:     2.86 KB (2926 bytes)
 LINES:    170
 SHA256:   9f60e1274af52b88c77be83d1799d86da69bb1e23fad98b271c9221ad61c5619
-MODIFIED: 2026-10-29 19:42:52 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 .feed {
@@ -9691,7 +9706,7 @@ FILE:     src/Chaos.Web/Components/Pages/NotFound.razor
 SIZE:     0.21 KB (210 bytes)
 LINES:    7
 SHA256:   6368d41f15714ba92646f33b74675b4b70503d1f033e60df1e96910755e11452
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 @page "/not-found"
@@ -9708,7 +9723,7 @@ FILE:     src/Chaos.Web/Components/Pages/PostcardPage.razor
 SIZE:     2.68 KB (2748 bytes)
 LINES:    66
 SHA256:   393841c451d4daaeb80a3adc2f8f5b17c8cd21c3db7aca0ed550932611243681
-MODIFIED: 2026-10-31 22:43:42 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 @page "/postcard"
@@ -9784,7 +9799,7 @@ FILE:     src/Chaos.Web/Components/Pages/PostcardPage.razor.css
 SIZE:     2.50 KB (2561 bytes)
 LINES:    140
 SHA256:   a43383c160f4dddf0c28abd023ef582d2cceffe44c69300499773094b982f04b
-MODIFIED: 2026-10-31 22:43:55 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 .feed {
@@ -9934,7 +9949,7 @@ FILE:     src/Chaos.Web/Components/Pages/ReadPage.razor
 SIZE:     3.08 KB (3151 bytes)
 LINES:    99
 SHA256:   7805f7b6305c1580b5553899690f724d6358b728f0cd5cf501ebd5445f2053b9
-MODIFIED: 2026-11-02 15:38:14 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 @page "/read"
@@ -10043,7 +10058,7 @@ FILE:     src/Chaos.Web/Components/Pages/ReadPage.razor.css
 SIZE:     3.39 KB (3474 bytes)
 LINES:    195
 SHA256:   2a3b016d7b3612c65d29fa4dc1d8d60a254b19149909d433516740ac039e2e9f
-MODIFIED: 2026-11-02 14:15:16 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 .kicker {
@@ -10248,7 +10263,7 @@ FILE:     src/Chaos.Web/Components/Pages/ReadPage.razor.js
 SIZE:     5.57 KB (5699 bytes)
 LINES:    182
 SHA256:   fdc7044a0f6a37d7a4f5ab8f27c864b11f32d5bffc38bb55f1106a49d0cd7805
-MODIFIED: 2026-11-02 14:11:32 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 import { openDatabase } from '../Islands/BoardIsland.razor.js';
@@ -10440,7 +10455,7 @@ FILE:     src/Chaos.Web/Components/Pages/SlotResult.razor
 SIZE:     1.47 KB (1505 bytes)
 LINES:    60
 SHA256:   e40d7a3b69a64b40d2af18ac24d5866f3afe3746787a46228a0ecf7cba6d4364
-MODIFIED: 2026-10-16 10:28:43 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 <li class="@Classes" data-id="@Id">
@@ -10510,7 +10525,7 @@ FILE:     src/Chaos.Web/Components/Pages/SlotsPage.razor
 SIZE:     3.01 KB (3084 bytes)
 LINES:    69
 SHA256:   ec751bfc35b6454552e7dbf2110a8247d1868176b03d5c375e1e338a7f7f78a1
-MODIFIED: 2026-10-19 05:30:14 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 @page "/slots"
@@ -10589,7 +10604,7 @@ FILE:     src/Chaos.Web/Components/Pages/SlotsPage.razor.css
 SIZE:     5.04 KB (5157 bytes)
 LINES:    259
 SHA256:   e5c9e8c3db1dfd4adda18523449c8d3e9f363398749241d4dcab758b3a0e062e
-MODIFIED: 2026-10-16 10:30:03 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 .feed {
@@ -10858,7 +10873,7 @@ FILE:     src/Chaos.Web/Components/Routes.razor
 SIZE:     0.28 KB (291 bytes)
 LINES:    6
 SHA256:   fed8052a689ad172d87626cc0cb963dc94f6e4d0c38a87d1d12a9b5d6adac0c8
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 <Router AppAssembly="typeof(Program).Assembly" NotFoundPage="typeof(Pages.NotFound)">
@@ -10874,7 +10889,7 @@ FILE:     src/Chaos.Web/Components/_Imports.razor
 SIZE:     0.45 KB (460 bytes)
 LINES:    14
 SHA256:   35413533c2db3a0819df13c3c877ab714eb939c32ed4685b0930259804511492
-MODIFIED: 2026-11-02 14:24:33 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 @using Microsoft.AspNetCore.Components.Routing
@@ -10898,7 +10913,7 @@ FILE:     src/Chaos.Web/Drawing/CanvasService.cs
 SIZE:     10.88 KB (11136 bytes)
 LINES:    416
 SHA256:   13b7ad69c03054df3ffa314dfb53f20674e8deb316a10506ab0664c7819599b6
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Chaos.Web.Infrastructure;
@@ -11324,7 +11339,7 @@ FILE:     src/Chaos.Web/Drawing/CanvasSession.cs
 SIZE:     0.38 KB (390 bytes)
 LINES:    16
 SHA256:   0bd850527b04e0b7e0e5aa7491daaf2e182e2102a777cc0cc99207f198e16964
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Chaos.Web.Infrastructure;
@@ -11350,7 +11365,7 @@ FILE:     src/Chaos.Web/Drawing/CanvasUpdate.cs
 SIZE:     1.39 KB (1428 bytes)
 LINES:    29
 SHA256:   709fc3eabe1fd72f02bed5a762bf50600ffa7bbf4a2043bbe5eb47deaf3177f1
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Text.Json.Serialization;
@@ -11389,7 +11404,7 @@ FILE:     src/Chaos.Web/Drawing/DrawReply.cs
 SIZE:     0.38 KB (389 bytes)
 LINES:    12
 SHA256:   adf43b16f36720f9b24baaaabc0be7cc165c3ebc2829ede74d2fbc139a49b2fd
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Globalization;
@@ -11411,7 +11426,7 @@ FILE:     src/Chaos.Web/Drawing/DrawResult.cs
 SIZE:     0.15 KB (157 bytes)
 LINES:    11
 SHA256:   5577557a8f91d08540fe300783d5690eb0a0dfda50ad046e9eeab460f079c51e
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Drawing;
@@ -11432,7 +11447,7 @@ FILE:     src/Chaos.Web/Drawing/ICanvasSubscriber.cs
 SIZE:     0.11 KB (110 bytes)
 LINES:    6
 SHA256:   940286760f4975ffb5d5d8a01a3eafccfd6634d19da53130de04c1f0de66e807
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Drawing;
@@ -11448,7 +11463,7 @@ FILE:     src/Chaos.Web/Drawing/ResetResult.cs
 SIZE:     0.08 KB (87 bytes)
 LINES:    7
 SHA256:   f96f60cdfc40c4e763d162762a65bc4f7eb1ea1307f4cbd425c3835f3e62cf0c
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Drawing;
@@ -11465,7 +11480,7 @@ FILE:     src/Chaos.Web/Drawing/Stroke.cs
 SIZE:     0.46 KB (468 bytes)
 LINES:    20
 SHA256:   21dc705d14bcaa784ea92a309369653c9a3c571ce6b9d9c58342eb516476a4b6
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Drawing;
@@ -11495,7 +11510,7 @@ FILE:     src/Chaos.Web/Drawing/StrokeOffer.cs
 SIZE:     0.10 KB (102 bytes)
 LINES:    3
 SHA256:   6262f98537e616106728c07c2258f3f3a81be49e662be627afb22bdaecfc2df8
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Drawing;
@@ -11508,7 +11523,7 @@ FILE:     src/Chaos.Web/Infrastructure/ChaosOptions.cs
 SIZE:     3.02 KB (3088 bytes)
 LINES:    102
 SHA256:   4f66f62cd76372fb586b64fe69393ff5e3bc453bbe7e67cb5ea8267e89cab473
-MODIFIED: 2026-11-02 14:24:33 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Chaos.Web.Drawing;
@@ -11620,7 +11635,7 @@ FILE:     src/Chaos.Web/Infrastructure/ClientAddress.cs
 SIZE:     0.69 KB (704 bytes)
 LINES:    32
 SHA256:   74a4d1218ab5ecb1794edc6d20c47bc8c36ec2a8a85f707ff47c4078626a1aeb
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Net;
@@ -11662,7 +11677,7 @@ FILE:     src/Chaos.Web/Infrastructure/ConnectionTracker.cs
 SIZE:     2.03 KB (2083 bytes)
 LINES:    93
 SHA256:   85bbdf0dc0ab73870c586aeca1133ce287bbcf6e10d467fe87e845faab20ffb3
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Microsoft.Extensions.Options;
@@ -11765,7 +11780,7 @@ FILE:     src/Chaos.Web/Infrastructure/CookielessAntiforgery.cs
 SIZE:     1.17 KB (1202 bytes)
 LINES:    33
 SHA256:   d1c8a702eb5c5696733a93657d87fc2133eac786b5496d92e3e88b8ba5b014ef
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Microsoft.AspNetCore.Antiforgery;
@@ -11808,7 +11823,7 @@ FILE:     src/Chaos.Web/Infrastructure/HubGuard.cs
 SIZE:     2.75 KB (2811 bytes)
 LINES:    74
 SHA256:   a408ef9ce598195ffe10a451c4824934a286b1f288b0b4aa3d64aaee523bf857
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Microsoft.Extensions.Options;
@@ -11892,7 +11907,7 @@ FILE:     src/Chaos.Web/Infrastructure/JsCleanup.cs
 SIZE:     1.11 KB (1137 bytes)
 LINES:    55
 SHA256:   b4b59c8188084f902c04d57679e6ae90d2c7b4be5eb85c7b39905d3ca5b3fac8
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Microsoft.JSInterop;
@@ -11953,11 +11968,74 @@ internal static class JsCleanup
 
 
 ================================================================================
+FILE:     src/Chaos.Web/Infrastructure/JsModule.cs
+SIZE:     1.35 KB (1378 bytes)
+LINES:    53
+SHA256:   105787e43820282383e133d9733a9a3bab840d9c6263aab16395842852a08794
+MODIFIED: 2026-12-30 14:43:37 (UTC)
+================================================================================
+
+using Microsoft.JSInterop;
+
+namespace Chaos.Web.Infrastructure;
+
+internal static class JsModule
+{
+    public static async Task<IJSObjectReference?> ImportAsync(IJSRuntime js, string asset)
+    {
+        ArgumentNullException.ThrowIfNull(js);
+
+        try
+        {
+            return await js.InvokeAsync<IJSObjectReference>("import", ModulePath.Of(asset)).ConfigureAwait(false);
+        }
+        catch (JSDisconnectedException)
+        {
+            return null;
+        }
+    }
+
+    public static async Task<IJSObjectReference?> AttachAsync(IJSObjectReference? module, params object?[] arguments)
+    {
+        if (module is null)
+        {
+            return null;
+        }
+
+        try
+        {
+            return await module.InvokeAsync<IJSObjectReference>("attach", arguments).ConfigureAwait(false);
+        }
+        catch (JSDisconnectedException)
+        {
+            return null;
+        }
+    }
+
+    public static async Task ApplyAsync<T>(IJSObjectReference? client, IReadOnlyList<T> batch, CancellationToken cancellationToken)
+    {
+        if (client is null)
+        {
+            throw new InvalidOperationException("The module is not attached.");
+        }
+
+        try
+        {
+            await client.InvokeVoidAsync("apply", cancellationToken, batch).ConfigureAwait(false);
+        }
+        catch (JSDisconnectedException)
+        {
+        }
+    }
+}
+
+
+================================================================================
 FILE:     src/Chaos.Web/Infrastructure/KeyedCooldowns.cs
 SIZE:     1.50 KB (1536 bytes)
 LINES:    63
 SHA256:   0864e0362ff44b3fe378068a4b18cfbf161204f3f1f6f33da06b6b115cb95c38
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Infrastructure;
@@ -12030,7 +12108,7 @@ FILE:     src/Chaos.Web/Infrastructure/KeyedTokenBuckets.cs
 SIZE:     1.17 KB (1203 bytes)
 LINES:    53
 SHA256:   12894e606c92126391a757dd388a180e67244ab530c9fffa23961e57fa33beac
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Infrastructure;
@@ -12093,7 +12171,7 @@ FILE:     src/Chaos.Web/Infrastructure/ModulePath.cs
 SIZE:     0.28 KB (291 bytes)
 LINES:    10
 SHA256:   f32857ac2b1dac7095c277465d793e2be9eb8b763253b7fda6df217853ecb56c
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Infrastructure;
@@ -12113,7 +12191,7 @@ FILE:     src/Chaos.Web/Infrastructure/OriginPolicy.cs
 SIZE:     0.84 KB (865 bytes)
 LINES:    28
 SHA256:   3b44e7d51702ba2ee6f628a530f8090d0412ff3f7cee127133cb50766f8324cc
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Infrastructure;
@@ -12151,7 +12229,7 @@ FILE:     src/Chaos.Web/Infrastructure/Outbox.cs
 SIZE:     2.40 KB (2456 bytes)
 LINES:    76
 SHA256:   11196d5fe596cad580b40bf643ca437998eb0e31072825ec2354c6eed3421474
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Threading.Channels;
@@ -12237,7 +12315,7 @@ FILE:     src/Chaos.Web/Infrastructure/RequestLimits.cs
 SIZE:     1.55 KB (1586 bytes)
 LINES:    36
 SHA256:   261f6cc7f811ee6e83db130b194f1ac28b8f37b88a38eb5d7a514e81ce70b973
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Threading.RateLimiting;
@@ -12283,7 +12361,7 @@ FILE:     src/Chaos.Web/Infrastructure/SecurityHeaders.cs
 SIZE:     1.26 KB (1290 bytes)
 LINES:    32
 SHA256:   6a2cdefbfd3defe1f5a1bdc83af2ef9fe60c8a67ccbf4d70f569ae6578780ebd
-MODIFIED: 2026-10-31 22:42:53 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Chaos.Web.Latency;
@@ -12325,7 +12403,7 @@ FILE:     src/Chaos.Web/Infrastructure/ServerClock.cs
 SIZE:     1.21 KB (1240 bytes)
 LINES:    34
 SHA256:   6b9ae315320b4662c2447241747ca4f8e03a2d7ee30f75d167fa9b345cd13196
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Globalization;
@@ -12369,7 +12447,7 @@ FILE:     src/Chaos.Web/Infrastructure/TokenBucket.cs
 SIZE:     1.08 KB (1108 bytes)
 LINES:    49
 SHA256:   5fcd089cd8dfb76622bbc8126100708b503d7663d17ae3c773b3fedd5db2f40d
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Infrastructure;
@@ -12428,7 +12506,7 @@ FILE:     src/Chaos.Web/Latency/HttpLatencyProbe.cs
 SIZE:     4.18 KB (4280 bytes)
 LINES:    116
 SHA256:   1d645519f8832a1055ff559ea82dbaa9b51259a2724cc132f98e858319126fb5
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Diagnostics;
@@ -12554,7 +12632,7 @@ FILE:     src/Chaos.Web/Latency/ILatencyProbe.cs
 SIZE:     0.19 KB (194 bytes)
 LINES:    6
 SHA256:   17c0424c82a98214519876f93068b199671587832526477840ee5c9926e4f04b
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Latency;
@@ -12570,7 +12648,7 @@ FILE:     src/Chaos.Web/Latency/ILatencySubscriber.cs
 SIZE:     0.11 KB (112 bytes)
 LINES:    6
 SHA256:   5b9dc45f5c31273deab049e29c9e59099e29dc6b8a09e63b2404e138e7038f6a
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Latency;
@@ -12586,7 +12664,7 @@ FILE:     src/Chaos.Web/Latency/LatencyCatalog.cs
 SIZE:     3.61 KB (3698 bytes)
 LINES:    51
 SHA256:   c6cfa1ae0e52958040f82fac5385aa074dc7d4fb871bc28721bf5952b3d97be5
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Latency;
@@ -12647,7 +12725,7 @@ FILE:     src/Chaos.Web/Latency/LatencyEndpoint.cs
 SIZE:     0.39 KB (403 bytes)
 LINES:    11
 SHA256:   3a84fd32b6806b0cca853437284a0c8de06d6ec647a157b83389eabac1f3ed4a
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Latency;
@@ -12668,7 +12746,7 @@ FILE:     src/Chaos.Web/Latency/LatencyLeaders.cs
 SIZE:     4.79 KB (4909 bytes)
 LINES:    122
 SHA256:   cf37bc6b74c24ba99f0f987cb38116a35d3ef87c76b7d9246c6181ef03ee4e6e
-MODIFIED: 2026-10-29 19:41:38 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Chaos.Web.Messages;
@@ -12800,7 +12878,7 @@ FILE:     src/Chaos.Web/Latency/LatencyRun.cs
 SIZE:     5.89 KB (6029 bytes)
 LINES:    185
 SHA256:   620f96d30d77e6b717207a6a9aefab7cc4a6891d98eaf2248b5e394a0411e328
-MODIFIED: 2026-10-29 19:41:38 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Diagnostics.CodeAnalysis;
@@ -12995,7 +13073,7 @@ FILE:     src/Chaos.Web/Latency/LatencyService.cs
 SIZE:     8.58 KB (8791 bytes)
 LINES:    287
 SHA256:   626fb6dbf03ff7d30b956c4d9374546257b1ebf6183fe98807899abea6d2b08c
-MODIFIED: 2026-10-29 19:41:53 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Chaos.Web.Infrastructure;
@@ -13292,7 +13370,7 @@ FILE:     src/Chaos.Web/Latency/LatencyStart.cs
 SIZE:     0.75 KB (764 bytes)
 LINES:    26
 SHA256:   331fe9062dfcebe4049153e866da46593703f1c79988638ee40b73334481b1f2
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Globalization;
@@ -13328,7 +13406,7 @@ FILE:     src/Chaos.Web/Latency/LatencyUpdate.cs
 SIZE:     0.94 KB (964 bytes)
 LINES:    22
 SHA256:   62c262355b354e27639096c50f403aeec71721167bc8afd556b761192e9485ff
-MODIFIED: 2026-10-29 19:41:38 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Text.Json.Serialization;
@@ -13360,7 +13438,7 @@ FILE:     src/Chaos.Web/Messages/BoardMessage.cs
 SIZE:     0.25 KB (253 bytes)
 LINES:    8
 SHA256:   fab62b34cfb57a92eccae6443fdf636d427ee9aea43e20b9cf6289421a2999e4
-MODIFIED: 2026-10-31 02:26:05 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Text.Json.Serialization;
@@ -13378,7 +13456,7 @@ FILE:     src/Chaos.Web/Messages/BoardService.cs
 SIZE:     4.45 KB (4556 bytes)
 LINES:    167
 SHA256:   da4c4b06df144e57ad316e203350be0b439e5e8b5067ffdf024938b74087de53
-MODIFIED: 2026-10-31 02:26:12 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Chaos.Web.Infrastructure;
@@ -13555,7 +13633,7 @@ FILE:     src/Chaos.Web/Messages/BoardUpdate.cs
 SIZE:     0.50 KB (517 bytes)
 LINES:    10
 SHA256:   a22420ec27ecb9eee95b41752482acc5f8889336b20cf4e6f6ecaaea7004cf37
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Messages;
@@ -13575,7 +13653,7 @@ FILE:     src/Chaos.Web/Messages/IBoardSubscriber.cs
 SIZE:     0.11 KB (109 bytes)
 LINES:    6
 SHA256:   90d88644418472058ffd3fa7c6d3a3c6ce81e012e6cc18605e74a791ef87ec6d
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Messages;
@@ -13591,7 +13669,7 @@ FILE:     src/Chaos.Web/Messages/MessageFormat.cs
 SIZE:     0.55 KB (568 bytes)
 LINES:    17
 SHA256:   be8aaafe6d8c492f257948688603e15535c144bfc5c127983a85151045a3f03e
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Globalization;
@@ -13618,7 +13696,7 @@ FILE:     src/Chaos.Web/Messages/MessageMeta.cs
 SIZE:     4.82 KB (4939 bytes)
 LINES:    155
 SHA256:   255660a372ad15b9a8a89eb7d20fedfd3f539fe5e919fcf9b7802c54269afdfd
-MODIFIED: 2026-10-31 02:26:05 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Globalization;
@@ -13783,7 +13861,7 @@ FILE:     src/Chaos.Web/Messages/MessageText.cs
 SIZE:     1.37 KB (1401 bytes)
 LINES:    48
 SHA256:   8f0f49397f37554c7386888f21046244cfa71a2604f6c8bb1e7ef172bf92ebe6
-MODIFIED: 2026-10-31 22:41:28 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Globalization;
@@ -13841,7 +13919,7 @@ FILE:     src/Chaos.Web/Messages/MessageWindow.cs
 SIZE:     1.43 KB (1460 bytes)
 LINES:    43
 SHA256:   33e7308c8bdaa014e7f94c55cec7d22ffc642d215a810345ad0fc5bb242a6f17
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Messages;
@@ -13894,7 +13972,7 @@ FILE:     src/Chaos.Web/Messages/MetaEntry.cs
 SIZE:     0.09 KB (89 bytes)
 LINES:    3
 SHA256:   16e104a0ecc46cda2e3667676be397a6f080eba5058f40b5d9eeba0dde46f618
-MODIFIED: 2026-10-31 02:26:58 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Messages;
@@ -13907,7 +13985,7 @@ FILE:     src/Chaos.Web/Messages/MetaField.cs
 SIZE:     0.24 KB (242 bytes)
 LINES:    6
 SHA256:   012f865995f93c27f1b78bb5402d6be30dd93a6d96435c83d22a00751d7046d2
-MODIFIED: 2026-10-31 02:26:05 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Messages;
@@ -13923,7 +14001,7 @@ FILE:     src/Chaos.Web/Messages/PostReply.cs
 SIZE:     0.11 KB (114 bytes)
 LINES:    3
 SHA256:   0b3b9cee49ac4a1e5a37cc7ab977abf3150b896cdca0cc47b84cdc65217ab00b
-MODIFIED: 2026-10-31 02:26:05 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Messages;
@@ -13936,7 +14014,7 @@ FILE:     src/Chaos.Web/Messages/PostResult.cs
 SIZE:     0.11 KB (110 bytes)
 LINES:    9
 SHA256:   4e52658936c7f0a9668a5dc44971f7279df9ee6803aaf91b22216f8829b9ec66
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Messages;
@@ -13955,7 +14033,7 @@ FILE:     src/Chaos.Web/Messages/Uuid7.cs
 SIZE:     1.30 KB (1332 bytes)
 LINES:    48
 SHA256:   86bdcb01daac28537513bb8cdb83b8ab2946fb987e94022fa038c03dc2854bd6
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Messages;
@@ -14013,7 +14091,7 @@ FILE:     src/Chaos.Web/Postcards/CleanImage.cs
 SIZE:     0.10 KB (101 bytes)
 LINES:    3
 SHA256:   f5656c6dd7d3ac5b8d4187c286451a1a2218a06bc014503125d0c7ca816c9c22
-MODIFIED: 2026-10-31 22:41:40 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Postcards;
@@ -14026,7 +14104,7 @@ FILE:     src/Chaos.Web/Postcards/IPostcardSubscriber.cs
 SIZE:     0.11 KB (116 bytes)
 LINES:    6
 SHA256:   87a01cd3a348e9714e984c90e889b6e86a2007c8032d0b54b1fe3694069a9d84
-MODIFIED: 2026-10-31 22:41:40 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Postcards;
@@ -14042,7 +14120,7 @@ FILE:     src/Chaos.Web/Postcards/ImageSanitizer.cs
 SIZE:     12.14 KB (12432 bytes)
 LINES:    436
 SHA256:   e1c05a1fcacd9d33b8b88bd9f4a13fd76fe3620aba6cc3f15933a387e4d2f9dd
-MODIFIED: 2026-10-31 22:42:12 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Buffers.Binary;
@@ -14488,7 +14566,7 @@ FILE:     src/Chaos.Web/Postcards/Postcard.cs
 SIZE:     0.31 KB (317 bytes)
 LINES:    10
 SHA256:   5bd110e776a9ec84e1cded00a9f7f9b2baef64636eb60abd92045b980047a3ec
-MODIFIED: 2026-10-31 22:41:40 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Text.Json.Serialization;
@@ -14508,7 +14586,7 @@ FILE:     src/Chaos.Web/Postcards/PostcardEndpoint.cs
 SIZE:     1.17 KB (1203 bytes)
 LINES:    33
 SHA256:   fe29a850358387dad39470ecf35ea9b2c07f260a400821f3fc7fd2a9da8361da
-MODIFIED: 2026-10-31 22:42:53 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Postcards;
@@ -14551,7 +14629,7 @@ FILE:     src/Chaos.Web/Postcards/PostcardImage.cs
 SIZE:     0.12 KB (118 bytes)
 LINES:    3
 SHA256:   1291b1272b69e4f92e8e7913aa40d6809724409b8d3e3e9243d3073bf99f6387
-MODIFIED: 2026-10-31 22:41:40 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Postcards;
@@ -14564,7 +14642,7 @@ FILE:     src/Chaos.Web/Postcards/PostcardReply.cs
 SIZE:     0.11 KB (116 bytes)
 LINES:    3
 SHA256:   0aea4a72f6813c70e5169db46f0c2b235959c035e056ca58f5f0e5b2582ea662
-MODIFIED: 2026-10-31 22:41:40 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Postcards;
@@ -14577,7 +14655,7 @@ FILE:     src/Chaos.Web/Postcards/PostcardResult.cs
 SIZE:     0.18 KB (184 bytes)
 LINES:    14
 SHA256:   52c0884bdff8eafe7ddc6d6ac2d273d746c2ed9355adc01acb97251531644d8b
-MODIFIED: 2026-10-31 22:41:40 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Postcards;
@@ -14601,7 +14679,7 @@ FILE:     src/Chaos.Web/Postcards/PostcardRules.cs
 SIZE:     0.55 KB (559 bytes)
 LINES:    15
 SHA256:   3b785b7a94b5135b851295f5ad5397f3dac5d95165ce65d74b2cfe99d1aa196e
-MODIFIED: 2026-10-31 22:41:40 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Postcards;
@@ -14626,7 +14704,7 @@ FILE:     src/Chaos.Web/Postcards/PostcardSent.cs
 SIZE:     1.09 KB (1119 bytes)
 LINES:    23
 SHA256:   59a6fe049f8e56ceffaaf31b21df5ef278b524aea9abe870a80bcfff68e04ccd
-MODIFIED: 2026-10-31 22:45:53 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Postcards;
@@ -14659,7 +14737,7 @@ FILE:     src/Chaos.Web/Postcards/PostcardService.cs
 SIZE:     7.83 KB (8021 bytes)
 LINES:    266
 SHA256:   7cb1dc6af3b7bf58897d5a86be29ecf11558ff862dd7d2594c65fd358056f958
-MODIFIED: 2026-10-31 22:42:53 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Chaos.Web.Infrastructure;
@@ -14935,7 +15013,7 @@ FILE:     src/Chaos.Web/Postcards/PostcardUpdate.cs
 SIZE:     0.32 KB (328 bytes)
 LINES:    8
 SHA256:   2422d6c71eb8ac5476984c0e27fb3fa5230f03b781736d2220ac6735276e913d
-MODIFIED: 2026-10-31 22:41:40 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Postcards;
@@ -14953,7 +15031,7 @@ FILE:     src/Chaos.Web/Program.cs
 SIZE:     4.34 KB (4445 bytes)
 LINES:    119
 SHA256:   b4fb623dbfda5eb9beb5c05e2a852955fa5b84d20eebc69f488de6ca81c6065e
-MODIFIED: 2026-11-02 15:38:02 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.IO.Compression;
@@ -15082,7 +15160,7 @@ FILE:     src/Chaos.Web/Properties/launchSettings.json
 SIZE:     0.33 KB (340 bytes)
 LINES:    14
 SHA256:   c9cd7aba771ca133ed8c2b95cf2ba9a2e1cccea5738ee6fc232a438299a65a2f
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 {
@@ -15106,7 +15184,7 @@ FILE:     src/Chaos.Web/Reading/Article.cs
 SIZE:     0.24 KB (242 bytes)
 LINES:    11
 SHA256:   1071e89e2994270b882628b47f3def50ce3103c6034c9decd7f03aef0afbdab6
-MODIFIED: 2026-11-02 14:05:46 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Reading;
@@ -15127,7 +15205,7 @@ FILE:     src/Chaos.Web/Reading/ArticleBlock.cs
 SIZE:     0.16 KB (164 bytes)
 LINES:    6
 SHA256:   2fcd5e89df643ddc52ea5c14939315f9b74863f3024cbbacb63229d20ff984fb
-MODIFIED: 2026-11-02 14:05:47 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Reading;
@@ -15143,7 +15221,7 @@ FILE:     src/Chaos.Web/Reading/ArticleEntry.cs
 SIZE:     0.11 KB (112 bytes)
 LINES:    3
 SHA256:   2c15389041c58033ff5f32f933167048c15899a70ced4571345ef25c201926cf
-MODIFIED: 2026-11-02 14:05:51 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Reading;
@@ -15156,7 +15234,7 @@ FILE:     src/Chaos.Web/Reading/ArticleLibrary.cs
 SIZE:     6.53 KB (6687 bytes)
 LINES:    222
 SHA256:   38a52d9403637d379aa64ad6a24db2fda72b937054257c6d45651eb214064fbf
-MODIFIED: 2026-11-02 14:07:11 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Security.Cryptography;
@@ -15388,7 +15466,7 @@ FILE:     src/Chaos.Web/Reading/ArticleText.cs
 SIZE:     8.26 KB (8456 bytes)
 LINES:    260
 SHA256:   caacb2a09195ebfbd1fc5096305b0a542c9e162d55d0d561d5dc380ee7e4bd7e
-MODIFIED: 2026-11-02 14:19:57 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Buffers;
@@ -15658,7 +15736,7 @@ FILE:     src/Chaos.Web/Reading/RandomArticle.cs
 SIZE:     0.91 KB (931 bytes)
 LINES:    25
 SHA256:   4bd7de8c9ba1e5c5de079b50e342a7485c74b7ba819c40c6d5927a8fe9128c76
-MODIFIED: 2026-11-02 15:37:55 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Reading;
@@ -15693,7 +15771,7 @@ FILE:     src/Chaos.Web/Slots/ISlotSubscriber.cs
 SIZE:     0.10 KB (104 bytes)
 LINES:    6
 SHA256:   63d1c07445d06854ba56ace70b109d4b55e1575b074a5cf37bd08031867e9b5c
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Slots;
@@ -15709,7 +15787,7 @@ FILE:     src/Chaos.Web/Slots/SlotPress.cs
 SIZE:     0.55 KB (566 bytes)
 LINES:    24
 SHA256:   7ce08512f3dd2aff785fa07ce8c7bfacbed14dc760c23eb471695b8b9f118f7f
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Slots;
@@ -15743,7 +15821,7 @@ FILE:     src/Chaos.Web/Slots/SlotRules.cs
 SIZE:     3.97 KB (4063 bytes)
 LINES:    151
 SHA256:   faf9a74c80ff3980794e84184be91a5a097697ef3fb81e224b4d07b8108272f8
-MODIFIED: 2026-10-19 05:28:11 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Diagnostics.CodeAnalysis;
@@ -15904,7 +15982,7 @@ FILE:     src/Chaos.Web/Slots/SlotService.cs
 SIZE:     7.67 KB (7859 bytes)
 LINES:    247
 SHA256:   b607319a012df1b21cacc47d8719b7aca5f9c1d7ef394f9269c136ae712f5e81
-MODIFIED: 2026-10-16 10:28:20 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Chaos.Web.Infrastructure;
@@ -16161,7 +16239,7 @@ FILE:     src/Chaos.Web/Slots/SlotUpdate.cs
 SIZE:     1.26 KB (1294 bytes)
 LINES:    37
 SHA256:   1f4e8d9b5a546275e67ee1f493f3e060e4e43d31a910f114d2ab6fd890941d04
-MODIFIED: 2026-10-16 10:27:43 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Text.Json.Serialization;
@@ -16208,7 +16286,7 @@ FILE:     src/Chaos.Web/Slots/SlotWin.cs
 SIZE:     0.18 KB (184 bytes)
 LINES:    13
 SHA256:   a90c65fe5b919572b57aa1a92a06ddf0dca02b0f7d334b20e98b06261cf15d9b
-MODIFIED: 2026-10-19 05:28:11 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Slots;
@@ -16231,7 +16309,7 @@ FILE:     src/Chaos.Web/appsettings.Development.json
 SIZE:     0.12 KB (119 bytes)
 LINES:    8
 SHA256:   817db0bf2ecca78364c41dbaf7949bf2504cf47a1c3d0d54f3be8178fefc030b
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 {
@@ -16249,7 +16327,7 @@ FILE:     src/Chaos.Web/appsettings.json
 SIZE:     0.21 KB (220 bytes)
 LINES:    12
 SHA256:   0bc840d3fcbac151cf5da44109712273335c0c6846895b532e6dee3606b470b0
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 {
@@ -16271,7 +16349,7 @@ FILE:     src/Chaos.Web/wwwroot/app.css
 SIZE:     2.27 KB (2328 bytes)
 LINES:    121
 SHA256:   2857c4ab9d4e997eb686add3ceabd3cd1c9238f1208ad564cca6ed163345e55e
-MODIFIED: 2026-11-02 14:24:33 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 :root {
@@ -16402,7 +16480,7 @@ FILE:     src/Chaos.Web/wwwroot/favicon.svg
 SIZE:     0.24 KB (250 bytes)
 LINES:    1
 SHA256:   b4a6c2a37d1eaeb71b36043383c94366285af51b96a26478d7817b3130b397a5
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#2f3bc7"/><path d="M6 21c4-10 8-13 10-8s4 6 10-5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -16413,7 +16491,7 @@ FILE:     src/Chaos.Web/wwwroot/theme-init.js
 SIZE:     0.21 KB (220 bytes)
 LINES:    10
 SHA256:   7191a3bda8d239aa0bc3cab9a29eb8a7b08c635ad4958287027fda6fe504c7fa
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 {
@@ -16433,7 +16511,7 @@ FILE:     tests/Chaos.E2E/BoardTests.cs
 SIZE:     11.20 KB (11471 bytes)
 LINES:    261
 SHA256:   7198df7555b04bdfe17de404c3fbc7fb9d79c4034b68b5b8f2d50299873c208c
-MODIFIED: 2026-10-31 02:36:14 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Text.RegularExpressions;
@@ -16704,7 +16782,7 @@ FILE:     tests/Chaos.E2E/BrowserFixture.cs
 SIZE:     2.24 KB (2298 bytes)
 LINES:    64
 SHA256:   defc35c16292bfa10022f19ef6fc5dba0b2878d70d605f0b9f9a3de51a1abb87
-MODIFIED: 2026-11-02 14:24:33 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Microsoft.Playwright;
@@ -16775,10 +16853,10 @@ public sealed class BrowserFixture : IAsyncLifetime
 
 ================================================================================
 FILE:     tests/Chaos.E2E/CanvasTests.cs
-SIZE:     5.66 KB (5800 bytes)
-LINES:    122
-SHA256:   a1f1fffa1ef8e36087de44214768fccc9f5873e7dae4ec81d2a2b4ebf396d429
-MODIFIED: 2026-11-02 14:26:27 (UTC)
+SIZE:     5.31 KB (5441 bytes)
+LINES:    131
+SHA256:   588f71ca77cde87c2e312a42ff5cd68e08fa8956ae8fc4656c587e219459ecf2
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Microsoft.Playwright;
@@ -16788,6 +16866,8 @@ namespace Chaos.E2E;
 
 public sealed class CanvasTests(BrowserFixture browser) : IClassFixture<BrowserFixture>
 {
+    private const float ResetCooldown = 1100;
+
     private const string Ink = """
         ([x, y]) => {
             const canvas = document.querySelector('canvas.paper');
@@ -16825,7 +16905,7 @@ public sealed class CanvasTests(BrowserFixture browser) : IClassFixture<BrowserF
         var late = await OpenCanvasAsync(lateContext);
         await late.WaitForFunctionAsync(Ink, centre);
 
-        await viewer.GetByRole(AriaRole.Button, new() { Name = "Reset canvas" }).ClickAsync();
+        await ResetAsync(viewer);
         await artist.WaitForFunctionAsync(Blank, centre);
         await late.WaitForFunctionAsync(Blank, centre);
     }
@@ -16837,14 +16917,12 @@ public sealed class CanvasTests(BrowserFixture browser) : IClassFixture<BrowserF
         await using var secondContext = await browser.NewContextAsync();
         var first = await OpenCanvasAsync(firstContext);
         var second = await OpenCanvasAsync(secondContext);
-        var reset = first.GetByRole(AriaRole.Button, new() { Name = "Reset canvas" });
 
-        await reset.ClickAsync();
-        await reset.ClickAsync();
+        await ResetAsync(first);
+        await ResetButton(first).ClickAsync();
         await Expect(first.Locator(".tools .status")).ToHaveTextAsync("It was just reset. Try again in a second.");
 
-        await second.WaitForTimeoutAsync(1500);
-        await second.GetByRole(AriaRole.Button, new() { Name = "Reset canvas" }).ClickAsync();
+        await ResetAsync(second);
         await Expect(second.Locator(".tools .status")).ToBeEmptyAsync();
         await Expect(first.Locator(".tools .status")).ToBeEmptyAsync();
     }
@@ -16860,45 +16938,54 @@ public sealed class CanvasTests(BrowserFixture browser) : IClassFixture<BrowserF
         await artist.Mouse.MoveAsync(box.X + (box.Width * 0.7f), box.Y + (box.Height * 0.6f), new() { Steps = 10 });
         await artist.Mouse.UpAsync();
 
-        await artist.WaitForFunctionAsync(StoredStrokes, 1);
+        await EventuallyAsync(async () => await artist.EvaluateAsync<int>(StoredStrokes) == 1);
 
-        await artist.GetByRole(AriaRole.Button, new() { Name = "Reset canvas" }).ClickAsync();
-        await artist.WaitForFunctionAsync(StoredStrokesAtMost, 0);
+        await ResetAsync(artist);
+        await EventuallyAsync(async () => await artist.EvaluateAsync<int>(StoredStrokes) == 0);
     }
 
     private const string StoredStrokes = """
-        async minimum => (await indexedDB.databases()).some(d => d.name === 'chaos-canvas') && await new Promise(resolve => {
+        async () => (await indexedDB.databases()).some(d => d.name === 'chaos-canvas') ? await new Promise((resolve, reject) => {
             const request = indexedDB.open('chaos-canvas');
             request.onsuccess = () => {
                 const db = request.result;
-                if (!db.objectStoreNames.contains('strokes')) { db.close(); resolve(false); return; }
+                if (!db.objectStoreNames.contains('strokes')) { db.close(); resolve(0); return; }
                 const count = db.transaction('strokes', 'readonly').objectStore('strokes').count();
-                count.onsuccess = () => { db.close(); resolve(count.result >= minimum); };
-                count.onerror = () => { db.close(); resolve(false); };
+                count.onsuccess = () => { db.close(); resolve(count.result); };
+                count.onerror = () => { db.close(); reject(count.error); };
             };
-            request.onerror = () => resolve(false);
-        })
+            request.onerror = () => reject(request.error);
+        }) : 0
         """;
 
-    private const string StoredStrokesAtMost = """
-        async maximum => (await indexedDB.databases()).some(d => d.name === 'chaos-canvas') && await new Promise(resolve => {
-            const request = indexedDB.open('chaos-canvas');
-            request.onsuccess = () => {
-                const db = request.result;
-                if (!db.objectStoreNames.contains('strokes')) { db.close(); resolve(false); return; }
-                const count = db.transaction('strokes', 'readonly').objectStore('strokes').count();
-                count.onsuccess = () => { db.close(); resolve(count.result <= maximum); };
-                count.onerror = () => { db.close(); resolve(false); };
-            };
-            request.onerror = () => resolve(false);
-        })
-        """;
+    private static ILocator ResetButton(IPage page) => page.GetByRole(AriaRole.Button, new() { Name = "Reset canvas" });
+
+    private static async Task ResetAsync(IPage page)
+    {
+        await page.WaitForTimeoutAsync(ResetCooldown);
+        await ResetButton(page).ClickAsync();
+    }
+
+    private static async Task EventuallyAsync(Func<Task<bool>> condition)
+    {
+        for (var attempt = 0; attempt < 50; attempt++)
+        {
+            if (await condition())
+            {
+                return;
+            }
+
+            await Task.Delay(100, TestContext.Current.CancellationToken);
+        }
+
+        Assert.True(await condition());
+    }
 
     private static async Task<IPage> OpenCanvasAsync(IBrowserContext context)
     {
         var page = await context.NewPageAsync();
         await page.GotoAsync("/canvas");
-        await Expect(page.GetByRole(AriaRole.Button, new() { Name = "Reset canvas" })).ToBeEnabledAsync();
+        await Expect(ResetButton(page)).ToBeEnabledAsync();
         await Expect(page.Locator("canvas.paper[data-ready]")).ToBeVisibleAsync();
         return page;
     }
@@ -16910,7 +16997,7 @@ FILE:     tests/Chaos.E2E/Chaos.E2E.csproj
 SIZE:     0.23 KB (236 bytes)
 LINES:    12
 SHA256:   3cecda3b6f9051e89c2122dcad22d772e872c098ec035b31f34e39e154ae06fc
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 <Project Sdk="Microsoft.NET.Sdk">
@@ -16932,7 +17019,7 @@ FILE:     tests/Chaos.E2E/LatencyTests.cs
 SIZE:     3.02 KB (3096 bytes)
 LINES:    60
 SHA256:   5c8ea60d7b519ebaf68c8edb78f6b271561fae38c18cbf0fdb9b845ce8a35415
-MODIFIED: 2026-11-02 14:40:58 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Microsoft.Playwright;
@@ -17002,7 +17089,7 @@ FILE:     tests/Chaos.E2E/PostcardTests.cs
 SIZE:     7.90 KB (8087 bytes)
 LINES:    174
 SHA256:   79a5a011fe92bbae9a2cda226f0f4f8de28566d7812cc1828568ddfdb9d2ccaf
-MODIFIED: 2026-10-31 22:54:53 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Text.RegularExpressions;
@@ -17186,7 +17273,7 @@ FILE:     tests/Chaos.E2E/ReadTests.cs
 SIZE:     3.61 KB (3693 bytes)
 LINES:    83
 SHA256:   216e3095f7881f8e826207a727ff69810227f73447f42f803a02a9c9475027bf
-MODIFIED: 2026-11-02 14:23:23 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Text.RegularExpressions;
@@ -17279,7 +17366,7 @@ FILE:     tests/Chaos.E2E/SiteTests.cs
 SIZE:     5.44 KB (5575 bytes)
 LINES:    133
 SHA256:   6f95f26e1cb725a2f15ac4a4c2adbc65c49834e5c096db7df2bd98272c0e012f
-MODIFIED: 2026-11-02 14:24:33 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Text.RegularExpressions;
@@ -17422,7 +17509,7 @@ FILE:     tests/Chaos.E2E/SlotTests.cs
 SIZE:     10.01 KB (10249 bytes)
 LINES:    217
 SHA256:   64fcab9416763b35c7ac3cc9d280567750f1b19ee87e018b77271c1abe48f543
-MODIFIED: 2026-11-02 14:24:33 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Microsoft.Playwright;
@@ -17649,7 +17736,7 @@ FILE:     tests/Chaos.Web.Tests/ArticleLibraryTests.cs
 SIZE:     6.26 KB (6407 bytes)
 LINES:    187
 SHA256:   52586195cc102d245eac703aa9e186783650284506405eedb5ec3f44d722dc80
-MODIFIED: 2026-11-02 14:24:56 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Text;
@@ -17846,7 +17933,7 @@ FILE:     tests/Chaos.Web.Tests/ArticleSamples.cs
 SIZE:     1.86 KB (1908 bytes)
 LINES:    50
 SHA256:   1d7a4737fe87c638c632bc894142bf11fd7ceaeb03fd014eccba4bedf1023b31
-MODIFIED: 2026-11-02 14:19:11 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 namespace Chaos.Web.Tests;
@@ -17906,7 +17993,7 @@ FILE:     tests/Chaos.Web.Tests/ArticleTextTests.cs
 SIZE:     5.32 KB (5445 bytes)
 LINES:    139
 SHA256:   0410579e9683d1c784d3cbb17a394198036d533180eea1c05236f340945f6093
-MODIFIED: 2026-11-02 14:19:57 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Text;
@@ -18055,7 +18142,7 @@ FILE:     tests/Chaos.Web.Tests/BoardServiceTests.cs
 SIZE:     7.82 KB (8003 bytes)
 LINES:    227
 SHA256:   33adf6ad27f54aa983a8874c914b382cda24b502132a47eed0b2e21424c3fbd8
-MODIFIED: 2026-10-31 02:31:03 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Chaos.Web.Infrastructure;
@@ -18292,7 +18379,7 @@ FILE:     tests/Chaos.Web.Tests/CanvasPersistenceTests.cs
 SIZE:     6.12 KB (6271 bytes)
 LINES:    162
 SHA256:   a7416c471efc0f4a21eba57243f22c943d6f7697d60adaeabcf9237b72b96bdb
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Chaos.Web.Drawing;
@@ -18464,7 +18551,7 @@ FILE:     tests/Chaos.Web.Tests/CanvasServiceTests.cs
 SIZE:     6.87 KB (7031 bytes)
 LINES:    187
 SHA256:   194a7673de331187aebeac5eb0640c6db83b70f45d951bc6401fb4c8cb935116
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Chaos.Web.Drawing;
@@ -18661,7 +18748,7 @@ FILE:     tests/Chaos.Web.Tests/Chaos.Web.Tests.csproj
 SIZE:     0.42 KB (427 bytes)
 LINES:    17
 SHA256:   eff11cbba2469b881894257ab013958a8e8f4df4f73e9079c18a8963b9c4d594
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 <Project Sdk="Microsoft.NET.Sdk">
@@ -18688,7 +18775,7 @@ FILE:     tests/Chaos.Web.Tests/ClockAndCooldownTests.cs
 SIZE:     3.07 KB (3147 bytes)
 LINES:    84
 SHA256:   8b4b6ada2e6b4fb9fdd2f05e2944e2ff00cc0c831ead94eea3596a980914d7d7
-MODIFIED: 2026-10-29 19:44:46 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Chaos.Web.Infrastructure;
@@ -18782,7 +18869,7 @@ FILE:     tests/Chaos.Web.Tests/HttpPipelineTests.cs
 SIZE:     13.34 KB (13656 bytes)
 LINES:    294
 SHA256:   f3d620e6f5c09cda276f0eea72871d20b2d3caefc93ebe6dcef654afbd6bfd3d
-MODIFIED: 2026-11-02 14:24:44 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Net;
@@ -19086,7 +19173,7 @@ FILE:     tests/Chaos.Web.Tests/ImageSanitizerTests.cs
 SIZE:     3.67 KB (3761 bytes)
 LINES:    100
 SHA256:   28c7a9db6ccef3cff5ca34922ebb539e1ec931bfe326d569ad47c917a85d7ce8
-MODIFIED: 2026-10-31 22:47:16 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Text;
@@ -19196,7 +19283,7 @@ FILE:     tests/Chaos.Web.Tests/InfrastructureTests.cs
 SIZE:     6.25 KB (6400 bytes)
 LINES:    179
 SHA256:   f26eb9c946584576cdf955cda299af8ebcf24ff2ad7471463ce084b05c7d2271
-MODIFIED: 2026-10-31 22:47:17 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Net;
@@ -19381,11 +19468,86 @@ public sealed class ChaosOptionsTests
 
 
 ================================================================================
+FILE:     tests/Chaos.Web.Tests/JsModuleTests.cs
+SIZE:     2.58 KB (2638 bytes)
+LINES:    65
+SHA256:   1bc40d28b084415e07237694bc896c33a76dd0ba924abb23f077c71cdf3739fd
+MODIFIED: 2026-12-30 14:43:37 (UTC)
+================================================================================
+
+using Chaos.Web.Infrastructure;
+using Microsoft.JSInterop;
+
+namespace Chaos.Web.Tests;
+
+public sealed class JsModuleTests
+{
+    private static CancellationToken Cancellation => TestContext.Current.CancellationToken;
+
+    [Fact]
+    public async Task ImportsAttachesAndApplies()
+    {
+        var calls = new List<(string Name, object?[] Arguments)>();
+        var js = new FakeJs((name, arguments) => calls.Add((name, arguments)));
+        IReadOnlyList<int> batch = [1, 2, 3];
+
+        var module = await JsModule.ImportAsync(js, "Components/App.razor.js");
+        var client = await JsModule.AttachAsync(module, "canvas", "island");
+        await JsModule.ApplyAsync(client, batch, Cancellation);
+
+        Assert.Equal(["import", "attach", "apply"], calls.Select(call => call.Name));
+        Assert.Equal(["./Components/App.razor.js"], calls[0].Arguments);
+        Assert.Equal(["canvas", "island"], calls[1].Arguments);
+        Assert.Same(batch, Assert.Single(calls[2].Arguments));
+    }
+
+    [Fact]
+    public async Task ADisconnectedCircuitIsNotAnError()
+    {
+        var js = new FakeJs((_, _) => throw new JSDisconnectedException("gone"));
+
+        Assert.Null(await JsModule.ImportAsync(js, "Components/App.razor.js"));
+        Assert.Null(await JsModule.AttachAsync(null));
+        Assert.Null(await JsModule.AttachAsync(js));
+        await JsModule.ApplyAsync(js, [1], Cancellation);
+    }
+
+    [Fact]
+    public async Task OtherFailuresReachTheCaller()
+    {
+        var js = new FakeJs((_, _) => throw new JSException("broken"));
+
+        await Assert.ThrowsAsync<JSException>(() => JsModule.ImportAsync(js, "Components/App.razor.js"));
+        await Assert.ThrowsAsync<JSException>(() => JsModule.AttachAsync(js));
+        await Assert.ThrowsAsync<JSException>(() => JsModule.ApplyAsync(js, [1], Cancellation));
+        await Assert.ThrowsAsync<InvalidOperationException>(() => JsModule.ApplyAsync(null, [1], Cancellation));
+    }
+
+    private sealed class FakeJs(Action<string, object?[]> called) : IJSRuntime, IJSObjectReference
+    {
+        public ValueTask<TValue> InvokeAsync<TValue>(string identifier, object?[]? args)
+        {
+            called(identifier, args ?? []);
+            return ValueTask.FromResult(this is TValue value ? value : default!);
+        }
+
+        public ValueTask<TValue> InvokeAsync<TValue>(string identifier, CancellationToken cancellationToken, object?[]? args)
+        {
+            called(identifier, args ?? []);
+            return ValueTask.FromResult(this is TValue value ? value : default!);
+        }
+
+        public ValueTask DisposeAsync() => ValueTask.CompletedTask;
+    }
+}
+
+
+================================================================================
 FILE:     tests/Chaos.Web.Tests/LatencyRunTests.cs
 SIZE:     2.88 KB (2952 bytes)
 LINES:    75
 SHA256:   165f88822be0cef76bb11b625bf0c9cec44445a2fd15ea0e2f6b412e3d0538e0
-MODIFIED: 2026-10-29 19:44:46 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Chaos.Web.Latency;
@@ -19470,7 +19632,7 @@ FILE:     tests/Chaos.Web.Tests/LatencyServiceTests.cs
 SIZE:     9.60 KB (9827 bytes)
 LINES:    204
 SHA256:   4d7d4faa8128cf44bdca092b7eae28bd2b2ec945991719225db858834cc6810e
-MODIFIED: 2026-10-29 19:45:04 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Chaos.Web.Infrastructure;
@@ -19684,7 +19846,7 @@ FILE:     tests/Chaos.Web.Tests/MessageFormatTests.cs
 SIZE:     0.73 KB (744 bytes)
 LINES:    26
 SHA256:   01184bb6f40006ce69a21d8d88ce8b7d77a4584d8bd890af68a43302d8fa4334
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Chaos.Web.Messages;
@@ -19720,7 +19882,7 @@ FILE:     tests/Chaos.Web.Tests/MessageMetaTests.cs
 SIZE:     4.72 KB (4834 bytes)
 LINES:    115
 SHA256:   7a52deb16f1efaa6434753d2cd40ca33e69723379739b8c827de8716a2392c83
-MODIFIED: 2026-10-31 02:31:03 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Chaos.Web.Messages;
@@ -19845,7 +20007,7 @@ FILE:     tests/Chaos.Web.Tests/MessageTextTests.cs
 SIZE:     1.79 KB (1836 bytes)
 LINES:    68
 SHA256:   8d0cbdf77c6fa19adb2bc28252db8112ef4801dcd507c3962ff3678ad8a87417
-MODIFIED: 2026-10-31 22:47:34 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Chaos.Web.Messages;
@@ -19923,7 +20085,7 @@ FILE:     tests/Chaos.Web.Tests/OutboxTests.cs
 SIZE:     2.60 KB (2658 bytes)
 LINES:    86
 SHA256:   0d4226257642cf4580bea840a5e060c2308ef1ae59db33dc67e968552cb9d5d5
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Chaos.Web.Infrastructure;
@@ -20019,7 +20181,7 @@ FILE:     tests/Chaos.Web.Tests/PostcardServiceTests.cs
 SIZE:     8.57 KB (8774 bytes)
 LINES:    211
 SHA256:   760a3655bc6e96df5597a7a41eb653d63783aacdbf28c5b630aa33590670775d
-MODIFIED: 2026-10-31 22:47:16 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Chaos.Web.Infrastructure;
@@ -20240,7 +20402,7 @@ FILE:     tests/Chaos.Web.Tests/ReadPageTests.cs
 SIZE:     4.87 KB (4985 bytes)
 LINES:    114
 SHA256:   09fc636fcd58cd7794cdf664917285e9727dbe08899bdb07f4b2d1c2ca1b5d72
-MODIFIED: 2026-11-02 15:38:23 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Net;
@@ -20364,7 +20526,7 @@ FILE:     tests/Chaos.Web.Tests/SlotRulesTests.cs
 SIZE:     3.37 KB (3451 bytes)
 LINES:    110
 SHA256:   d2e99866323ce426ab70e08b50bbbb97814a1e981243893109b2cd9b864a701e
-MODIFIED: 2026-10-19 05:29:52 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Chaos.Web.Slots;
@@ -20484,7 +20646,7 @@ FILE:     tests/Chaos.Web.Tests/SlotServiceTests.cs
 SIZE:     11.14 KB (11411 bytes)
 LINES:    322
 SHA256:   f76c0b87fff714a8751600b2741afb88800e3adee6ecec5e777f9306e950ae4e
-MODIFIED: 2026-10-19 05:29:46 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Chaos.Web.Infrastructure;
@@ -20816,7 +20978,7 @@ FILE:     tests/Chaos.Web.Tests/TestSupport.cs
 SIZE:     5.85 KB (5990 bytes)
 LINES:    212
 SHA256:   528a4553bc7aa2b047542f9d8ab4ac0322d5a99a69949c4c0b4d565d0fed0ee0
-MODIFIED: 2026-10-31 22:46:28 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using System.Buffers.Binary;
@@ -21038,7 +21200,7 @@ FILE:     tests/Chaos.Web.Tests/Uuid7Tests.cs
 SIZE:     1.25 KB (1278 bytes)
 LINES:    40
 SHA256:   7345f02347adc58c7fb1c83d1f107b8960f2c2bfe6d5dfa4b3140e0e92ab3864
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 using Chaos.Web.Messages;
@@ -21088,7 +21250,7 @@ FILE:     tests/Directory.Build.props
 SIZE:     0.32 KB (332 bytes)
 LINES:    12
 SHA256:   e10b352a167312cd0845d75a9eeee9bd6f14e5d9c832ce94c5e75406021d9f75
-MODIFIED: 2026-12-30 13:45:12 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 <Project>
@@ -21110,7 +21272,7 @@ FILE:     tests/js/app.test.js
 SIZE:     3.29 KB (3365 bytes)
 LINES:    97
 SHA256:   18aad557a47c19c955c3d5d40c45c011cbffefc137a51f3630a6ea73e142ba91
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 import { describe, expect, it } from 'vitest';
@@ -21217,7 +21379,7 @@ FILE:     tests/js/board.test.js
 SIZE:     10.90 KB (11159 bytes)
 LINES:    271
 SHA256:   b31ee90aa6453efb642bb4575b85c26234e750e28e4227c37fcfcfe71fdf0743
-MODIFIED: 2026-10-31 02:29:33 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 import { describe, expect, it } from 'vitest';
@@ -21498,7 +21660,7 @@ FILE:     tests/js/canvas.test.js
 SIZE:     6.72 KB (6886 bytes)
 LINES:    185
 SHA256:   af6f2a80592e01087958f52d3a59cfa1311ae08144baef9dc396627f6dbc7d84
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 import { describe, expect, it } from 'vitest';
@@ -21693,7 +21855,7 @@ FILE:     tests/js/latency.test.js
 SIZE:     6.79 KB (6951 bytes)
 LINES:    182
 SHA256:   480782d94bdc3dd43b15602f9838e27ddaef2413d8e66e4b163bd481bd396528
-MODIFIED: 2026-10-29 19:43:33 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 import { describe, expect, it } from 'vitest';
@@ -21885,7 +22047,7 @@ FILE:     tests/js/package.json
 SIZE:     0.22 KB (224 bytes)
 LINES:    12
 SHA256:   cd7f369fbaff7196400483a6f05ca8dcbc295c31565b1a7716ee42acbf677631
-MODIFIED: 2026-12-30 13:29:44 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 {
@@ -21907,7 +22069,7 @@ FILE:     tests/js/postcard.test.js
 SIZE:     5.21 KB (5339 bytes)
 LINES:    138
 SHA256:   51f50546c7b68dc3d4cc9bb462b7d64bc129bccf45fb416279d9685d20e64049
-MODIFIED: 2026-10-31 22:53:30 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 import { describe, expect, it } from 'vitest';
@@ -22055,7 +22217,7 @@ FILE:     tests/js/read.test.js
 SIZE:     4.26 KB (4365 bytes)
 LINES:    122
 SHA256:   c949c4f6501332c57f60d4ea0399f5f224fe846ba35b30fc05cca9f6c6090c75
-MODIFIED: 2026-11-02 14:18:30 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 import { describe, expect, it } from 'vitest';
@@ -22187,7 +22349,7 @@ FILE:     tests/js/slots.test.js
 SIZE:     12.15 KB (12442 bytes)
 LINES:    329
 SHA256:   2e7637f814ca13b67bb111ebb07c5e5eba3cd3d83b2e2dd80e0bae13cb61df56
-MODIFIED: 2026-10-19 05:28:54 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 import { describe, expect, it } from 'vitest';
@@ -22526,7 +22688,7 @@ FILE:     tests/js/status.test.js
 SIZE:     4.18 KB (4279 bytes)
 LINES:    125
 SHA256:   bef40847088060d457317ac6a4b09a2c7eadd9fc9639962191c1ff481bc3678d
-MODIFIED: 2026-11-02 14:18:13 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 import { describe, expect, it } from 'vitest';
@@ -22661,7 +22823,7 @@ FILE:     tests/js/vitest.config.mjs
 SIZE:     0.70 KB (716 bytes)
 LINES:    24
 SHA256:   0e74f188411135724ce18002773bb72176846a67f44825984a6bdc6d981cab57
-MODIFIED: 2026-12-30 14:09:33 (UTC)
+MODIFIED: 2026-12-30 14:43:37 (UTC)
 ================================================================================
 
 import { fileURLToPath } from 'node:url';
@@ -22691,9 +22853,9 @@ export default defineConfig({
 
 
 ===============================================================================
-EXPORT COMPLETED (UTC): 2026-12-30 14:18:12
-Total Files Exported:   213
-Total Source Size:      0.68 MB (709847 bytes)
+EXPORT COMPLETED (UTC): 2026-12-30 14:45:30
+Total Files Exported:   215
+Total Source Size:      0.68 MB (713557 bytes)
 Output File:            /home/kushal/src/dotnet/chaos-velixir-run/docs/llm/dump.txt
 ===============================================================================
-DUMP SHA256 (of all lines above this one): a9b6e5bb634d5e3d0f2c4893ab76e702d20ed2ac6ab78f823f3dc00bd2a72b90
+DUMP SHA256 (of all lines above this one): b0a61c48bf67c08fe4c755da19bff9be69b3c755c1b4aecbbbc8102286e2c483
