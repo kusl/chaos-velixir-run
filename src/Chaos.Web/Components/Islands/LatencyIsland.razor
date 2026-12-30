@@ -58,10 +58,13 @@
         }
 
         _self = DotNetObjectReference.Create(this);
-#pragma warning disable BL0016
-        _module = await JS.InvokeAsync<IJSObjectReference>("import", ModulePath.Of(Assets["Components/Islands/LatencyIsland.razor.js"]));
-        _client = await _module.InvokeAsync<IJSObjectReference>("attach", _panel, _self);
-#pragma warning restore BL0016
+        _module = await JsModule.ImportAsync(JS, Assets["Components/Islands/LatencyIsland.razor.js"]);
+        _client = await JsModule.AttachAsync(_module, _panel, _self);
+        if (_client is null)
+        {
+            return;
+        }
+
         _attached.TrySetResult();
     }
 
@@ -128,11 +131,7 @@
     private async Task SendAsync(IReadOnlyList<LatencyUpdate> batch, CancellationToken cancellationToken)
     {
         await _attached.Task.WaitAsync(cancellationToken);
-#pragma warning disable BL0016
-        await InvokeAsync(() => _client is null
-            ? Task.FromException(new InvalidOperationException("The latency module is not attached."))
-            : _client.InvokeVoidAsync("apply", cancellationToken, batch).AsTask());
-#pragma warning restore BL0016
+        await InvokeAsync(() => JsModule.ApplyAsync(_client, batch, cancellationToken));
     }
 
     private async Task StopAsync()

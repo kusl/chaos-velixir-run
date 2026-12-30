@@ -3,3 +3,98 @@
 
 I tried to manually upgrade to dotnet 11 but everything is broken. 
 Can you please take a look and fix everything properly? 
+
+I'll compare the two dumps, rebuild the repo here, and work through the failures until the build and tests pass.
+
+Two clean snapshots and a small diff. I'll rebuild both trees from the dumps with checksum verification.
+
+The .NET, NuGet and MCR hosts are blocked from here. Ubuntu's own archive may carry an SDK, so I'll check that while rebuilding the trees.
+
+All 213 files rebuilt with matching SHA-256 in both trees. The Ubuntu archive has the .NET 10 SDK for this release, and it may hold .NET 11 for newer releases, so I'll look there.
+
+`global.json` and the SDK setup have several separate problems, but the Playwright failure may be a real bug. I need the exact line that failed and the server side of the canvas.
+
+The assembly path is hashed into every ID, so now I can compute the real E2E order.
+
+Same packages, but from the public npm registry. I'll bundle the Blazor client with esbuild instead of the repo's full build.
+
+The .NET 10 baseline builds here. One bundling error left.
+
+Playwright 1.66.1 has a second image, `Dockerfile.resolute`. If it's based on the .NET 11 SDK, the runtime `curl | bash` install can go entirely.
+
+Your public `main` is still the .NET 10 version, so none of this has reached velixir yet. That matters for deployment, which I'll cover at the end.
+
+Making the changes now.
+
+My heredoc collided with the `EOF` inside the script. Nothing was applied. Rewriting it with a safe delimiter.
+
+Playwright .NET 1.66.1 compiles from source here. If xunit 4.0.4 does as well, I can run your real C# suites, with the same hashed order that failed on your machine.
+
+`xunit.v3.core` has no third-party dependencies, so I'll compile the real xunit engine and add a minimal runner around it.
+
+Both real test projects compile with warnings as errors and BL0016 active. Next, the unit and integration suite. Your log shows 313 tests, plus my 3 new ones.
+
+JavaScript passes 177/177 with your `vitest` exclude. My runner missed an xunit initialization call; fixing that.
+
+The order matches my prediction exactly, and the stricter stored-stroke check passes, so the app really does keep strokes. Now the full 32-test suite on the fixed code, in both orders.
+
+Clean, and the canary shows the analyzers really are active. Packaging now, with file modes taken from your git index, then a dry run of extracting it over a copy of your working tree.
+
+That's only a sandbox artifact: extracting as root kept the numeric owner. Repeating the dry run as a normal user would see it.
+
+<br>
+
+I've fixed the .NET 11 upgrade, but I couldn't run it on the real .NET 11 SDK because NuGet and Microsoft's download hosts are blocked here. Your next `run-all.sh` is the final check. **Don't push to `main` yet:** velixir's .NET page only goes up to .NET 10, and every push to `main` deploys. Your public `main` is still the .NET 10 version. ADR 0003 says a failed build keeps the current release, but confirm .NET 11 support with velixir first, or push to a branch.
+
+Extract it over your repo:
+
+```
+tar -xzf chaos-velixir-run-net11.tar.gz -C ~/src/dotnet
+```
+
+It changes 13 files, adds 2 and deletes none. The archive leaves out files your dump doesn't include, such as `LICENSE`, `package-lock.json` and `nytimes.txt`, so yours stay as they are.
+
+**What was wrong**
+- **BL0016 build errors:** I removed the `#pragma`s. JavaScript calls now go through a small `JsModule` helper that ignores only "the browser has disconnected". Other failures surface as before.
+- **Canvas test timeout:** this is a test bug, not a .NET 11 bug. xUnit orders tests by a hash that includes the `net11.0` folder name, so the upgrade reshuffled them. A reset then landed within the server's 1-second cooldown and was refused. Each test now waits out the cooldown.
+- **A test that checked nothing:** `FinishedStrokesAreKeptInTheBrowser` always passed, because Playwright doesn't wait for async conditions there. It now really checks, and passes.
+- **E2E container:** instead of downloading the SDK on every run, the script builds a small local image from Playwright's image plus Microsoft's `sdk:11.0`. Podman caches it after the first run.
+- **`global.json`:** back to `11.0.100`, matching your README and ADR.
+
+**What I tested (on .NET 10)**
+- Microsoft's 11.0.1 version of the BL0016 rule gives your exact 15 errors on the old code and none on the new code.
+- 316 .NET tests (your 313 plus 3 new), 177 JavaScript tests and all 32 end-to-end tests pass. The end-to-end tests pass in both the old and new order.
+- With a longer cooldown to mimic a faster machine, your original canvas test fails at the same line 46; the fixed one passes.
+- The container script builds correctly with real podman, but only on stand-in images.
+
+I also updated ADRs 0003, 0007 and 0014.
+
+The fix is in `chaos-velixir-run-net11.tar.gz`. After extracting it, run `scripts/run-all.sh`. If anything fails on the real .NET 11 SDK, paste the output here and I'll fix it.
+
+10
+12
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

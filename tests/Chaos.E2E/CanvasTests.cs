@@ -5,6 +5,8 @@ namespace Chaos.E2E;
 
 public sealed class CanvasTests(BrowserFixture browser) : IClassFixture<BrowserFixture>
 {
+    private const float ResetCooldown = 1100;
+
     private const string Ink = """
         ([x, y]) => {
             const canvas = document.querySelector('canvas.paper');
@@ -42,7 +44,7 @@ public sealed class CanvasTests(BrowserFixture browser) : IClassFixture<BrowserF
         var late = await OpenCanvasAsync(lateContext);
         await late.WaitForFunctionAsync(Ink, centre);
 
-        await viewer.GetByRole(AriaRole.Button, new() { Name = "Reset canvas" }).ClickAsync();
+        await ResetAsync(viewer);
         await artist.WaitForFunctionAsync(Blank, centre);
         await late.WaitForFunctionAsync(Blank, centre);
     }
@@ -54,14 +56,12 @@ public sealed class CanvasTests(BrowserFixture browser) : IClassFixture<BrowserF
         await using var secondContext = await browser.NewContextAsync();
         var first = await OpenCanvasAsync(firstContext);
         var second = await OpenCanvasAsync(secondContext);
-        var reset = first.GetByRole(AriaRole.Button, new() { Name = "Reset canvas" });
 
-        await reset.ClickAsync();
-        await reset.ClickAsync();
+        await ResetAsync(first);
+        await ResetButton(first).ClickAsync();
         await Expect(first.Locator(".tools .status")).ToHaveTextAsync("It was just reset. Try again in a second.");
 
-        await second.WaitForTimeoutAsync(1500);
-        await second.GetByRole(AriaRole.Button, new() { Name = "Reset canvas" }).ClickAsync();
+        await ResetAsync(second);
         await Expect(second.Locator(".tools .status")).ToBeEmptyAsync();
         await Expect(first.Locator(".tools .status")).ToBeEmptyAsync();
     }
@@ -77,45 +77,54 @@ public sealed class CanvasTests(BrowserFixture browser) : IClassFixture<BrowserF
         await artist.Mouse.MoveAsync(box.X + (box.Width * 0.7f), box.Y + (box.Height * 0.6f), new() { Steps = 10 });
         await artist.Mouse.UpAsync();
 
-        await artist.WaitForFunctionAsync(StoredStrokes, 1);
+        await EventuallyAsync(async () => await artist.EvaluateAsync<int>(StoredStrokes) == 1);
 
-        await artist.GetByRole(AriaRole.Button, new() { Name = "Reset canvas" }).ClickAsync();
-        await artist.WaitForFunctionAsync(StoredStrokesAtMost, 0);
+        await ResetAsync(artist);
+        await EventuallyAsync(async () => await artist.EvaluateAsync<int>(StoredStrokes) == 0);
     }
 
     private const string StoredStrokes = """
-        async minimum => (await indexedDB.databases()).some(d => d.name === 'chaos-canvas') && await new Promise(resolve => {
+        async () => (await indexedDB.databases()).some(d => d.name === 'chaos-canvas') ? await new Promise((resolve, reject) => {
             const request = indexedDB.open('chaos-canvas');
             request.onsuccess = () => {
                 const db = request.result;
-                if (!db.objectStoreNames.contains('strokes')) { db.close(); resolve(false); return; }
+                if (!db.objectStoreNames.contains('strokes')) { db.close(); resolve(0); return; }
                 const count = db.transaction('strokes', 'readonly').objectStore('strokes').count();
-                count.onsuccess = () => { db.close(); resolve(count.result >= minimum); };
-                count.onerror = () => { db.close(); resolve(false); };
+                count.onsuccess = () => { db.close(); resolve(count.result); };
+                count.onerror = () => { db.close(); reject(count.error); };
             };
-            request.onerror = () => resolve(false);
-        })
+            request.onerror = () => reject(request.error);
+        }) : 0
         """;
 
-    private const string StoredStrokesAtMost = """
-        async maximum => (await indexedDB.databases()).some(d => d.name === 'chaos-canvas') && await new Promise(resolve => {
-            const request = indexedDB.open('chaos-canvas');
-            request.onsuccess = () => {
-                const db = request.result;
-                if (!db.objectStoreNames.contains('strokes')) { db.close(); resolve(false); return; }
-                const count = db.transaction('strokes', 'readonly').objectStore('strokes').count();
-                count.onsuccess = () => { db.close(); resolve(count.result <= maximum); };
-                count.onerror = () => { db.close(); resolve(false); };
-            };
-            request.onerror = () => resolve(false);
-        })
-        """;
+    private static ILocator ResetButton(IPage page) => page.GetByRole(AriaRole.Button, new() { Name = "Reset canvas" });
+
+    private static async Task ResetAsync(IPage page)
+    {
+        await page.WaitForTimeoutAsync(ResetCooldown);
+        await ResetButton(page).ClickAsync();
+    }
+
+    private static async Task EventuallyAsync(Func<Task<bool>> condition)
+    {
+        for (var attempt = 0; attempt < 50; attempt++)
+        {
+            if (await condition())
+            {
+                return;
+            }
+
+            await Task.Delay(100, TestContext.Current.CancellationToken);
+        }
+
+        Assert.True(await condition());
+    }
 
     private static async Task<IPage> OpenCanvasAsync(IBrowserContext context)
     {
         var page = await context.NewPageAsync();
         await page.GotoAsync("/canvas");
-        await Expect(page.GetByRole(AriaRole.Button, new() { Name = "Reset canvas" })).ToBeEnabledAsync();
+        await Expect(ResetButton(page)).ToBeEnabledAsync();
         await Expect(page.Locator("canvas.paper[data-ready]")).ToBeVisibleAsync();
         return page;
     }

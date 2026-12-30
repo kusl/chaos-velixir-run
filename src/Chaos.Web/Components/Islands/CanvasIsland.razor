@@ -40,10 +40,13 @@
         }
 
         _self = DotNetObjectReference.Create(this);
-#pragma warning disable BL0016
-        _module = await JS.InvokeAsync<IJSObjectReference>("import", ModulePath.Of(Assets["Components/Islands/CanvasIsland.razor.js"]));
-        _client = await _module.InvokeAsync<IJSObjectReference>("attach", _canvas, _self);
-#pragma warning restore BL0016
+        _module = await JsModule.ImportAsync(JS, Assets["Components/Islands/CanvasIsland.razor.js"]);
+        _client = await JsModule.AttachAsync(_module, _canvas, _self);
+        if (_client is null)
+        {
+            return;
+        }
+
         _attached.TrySetResult();
         _ready = true;
         StateHasChanged();
@@ -148,18 +151,12 @@
         await _attached.Task.WaitAsync(cancellationToken);
         await InvokeAsync(() =>
         {
-            if (_client is null)
-            {
-                return Task.FromException(new InvalidOperationException("The canvas module is not attached."));
-            }
-
             if (batch.Any(update => update.Kind == "reset"))
             {
                 SetStatus(null);
             }
-#pragma warning disable BL0016
-            return _client.InvokeVoidAsync("apply", cancellationToken, batch).AsTask();
-#pragma warning restore BL0016
+
+            return JsModule.ApplyAsync(_client, batch, cancellationToken);
         });
     }
 

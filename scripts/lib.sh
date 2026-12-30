@@ -29,6 +29,16 @@ playwright_version() {
     printf '%s\n' "$version"
 }
 
+sdk_channel() {
+    local channel
+    channel="$(sed -n 's/.*"version": "\([0-9]*\.[0-9]*\)\..*/\1/p' "$ROOT/global.json")"
+    if [ -z "$channel" ]; then
+        printf 'error: no SDK version in global.json\n' >&2
+        exit 1
+    fi
+    printf '%s\n' "$channel"
+}
+
 coverage_percent() {
     local rate
     rate="$(sed -n 's/.*<coverage[^>]* line-rate="\([0-9.]*\)".*/\1/p' "$1" | head -n 1)"
