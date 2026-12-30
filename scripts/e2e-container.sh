@@ -17,6 +17,8 @@ tar -C /src \
     -cf - . | tar -C "$work" -xf -
 cd "$work"
 
+curl -fsSL https://dot.net/v1/dotnet-install.sh | bash -s -- --channel 11.0 --install-dir /usr/share/dotnet
+
 dotnet publish src/Chaos.Web --configuration Release --output "$app"
 
 start() {
