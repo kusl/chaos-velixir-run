@@ -1,28 +1,178 @@
-kushal@fedora:~/src/dotnet/chaos-velixir-run$ cd /home/kushal/src/dotnet/chaos-velixir-run; time bash scripts/run-all.sh
+cd /home/kushal/src/dotnet/chaos-velixir-run; time bash scripts/run-all.sh
+
+kushal@fedora:~/src/dotnet/MyBlog$ cd /home/kushal/src/dotnet/HelloXUnit; git status; time bash export.sh; time dotnet list package; time dotnet list package --outdated; time dotnet run --project CSharpConsoleApp/CSharpConsoleApp.csproj > /home/kushal/src/dotnet/HelloXUnit/docs/llm/vendor/nytimes.txt
+On branch master
+Your branch is ahead of 'origin/master' by 1 commit.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+Starting project export...
+Project Path: /home/kushal/src/dotnet/HelloXUnit
+Output File:  /home/kushal/src/dotnet/HelloXUnit/docs/llm/dump.txt
+Listing files via git...
+Found 19 files to export
+Processing (1/19): .config/dotnet-tools.json
+Processing (2/19): .editorconfig
+Processing (3/19): .gitignore
+Processing (4/19): CSharpClassLibrary/ArticleExtraction.cs
+Processing (5/19): CSharpClassLibrary/CSharpClassLibrary.csproj
+Processing (6/19): CSharpClassLibrary/FilenameString.cs
+Processing (7/19): CSharpConsoleApp/CSharpConsoleApp.csproj
+Processing (8/19): CSharpConsoleApp/Program.cs
+Processing (9/19): CSharpUnitTests/ArticleExtractionTests.cs
+Processing (10/19): CSharpUnitTests/CSharpUnitTests.csproj
+Processing (11/19): CSharpUnitTests/FilenameStringTests.cs
+Processing (12/19): CSharpUnitTests/stryker-config.json
+Processing (13/19): Directory.Build.props
+Processing (14/19): Directory.Packages.props
+Processing (15/19): HelloXUnit.slnx
+Processing (16/19): README.md
+Processing (17/19): export.sh
+Processing (18/19): global.json
+Processing (19/19): mutate.sh
+
+Export completed successfully!
+Output file: /home/kushal/src/dotnet/HelloXUnit/docs/llm/dump.txt
+Total source size: 0.17 MB across 19 files
+
+real	0m0.403s
+user	0m0.227s
+sys	0m0.229s
+Restore complete (0.7s)
+
+Build succeeded in 0.7s
+Project 'CSharpClassLibrary' has the following package references
+   [net11.0]: No packages were found for this framework.
+Project 'CSharpConsoleApp' has the following package references
+   [net11.0]: No packages were found for this framework.
+Project 'CSharpUnitTests' has the following package references
+   [net11.0]: 
+   Top-level Package                Requested   Resolved
+   > Microsoft.NET.Test.Sdk         18.13.0     18.13.0 
+   > xunit.runner.visualstudio      4.0.2       4.0.2   
+   > xunit.v3                       4.0.4       4.0.4   
+
+
+real	0m1.784s
+user	0m0.939s
+sys	0m0.275s
+Restore complete (0.1s)
+
+Build succeeded in 0.1s
+
+The following sources were used:
+   https://api.nuget.org/v3/index.json
+
+The given project `CSharpClassLibrary` has no updates given the current sources.
+The given project `CSharpConsoleApp` has no updates given the current sources.
+The given project `CSharpUnitTests` has no updates given the current sources.
+
+real	0m1.601s
+user	0m1.059s
+sys	0m0.293s
+
+real	0m3.830s
+user	0m11.028s
+sys	0m1.247s
+kushal@fedora:~/src/dotnet/HelloXUnit$ cd /home/kushal/src/dotnet/HelloXUnit; git status; time bash export.sh; time dotnet list package; time dotnet list package --outdated; time dotnet run --project CSharpConsoleApp/CSharpConsoleApp.csproj > /home/kushal/src/dotnet/HelloXUnit/docs/llm/vendor/nytimes.txt
+On branch master
+Your branch is ahead of 'origin/master' by 3 commits.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+Starting project export...
+Project Path: /home/kushal/src/dotnet/HelloXUnit
+Output File:  /home/kushal/src/dotnet/HelloXUnit/docs/llm/dump.txt
+Listing files via git...
+Found 19 files to export
+Processing (1/19): .config/dotnet-tools.json
+Processing (2/19): .editorconfig
+Processing (3/19): .gitignore
+Processing (4/19): CSharpClassLibrary/ArticleExtraction.cs
+Processing (5/19): CSharpClassLibrary/CSharpClassLibrary.csproj
+Processing (6/19): CSharpClassLibrary/FilenameString.cs
+Processing (7/19): CSharpConsoleApp/CSharpConsoleApp.csproj
+Processing (8/19): CSharpConsoleApp/Program.cs
+Processing (9/19): CSharpUnitTests/ArticleExtractionTests.cs
+Processing (10/19): CSharpUnitTests/CSharpUnitTests.csproj
+Processing (11/19): CSharpUnitTests/FilenameStringTests.cs
+Processing (12/19): CSharpUnitTests/stryker-config.json
+Processing (13/19): Directory.Build.props
+Processing (14/19): Directory.Packages.props
+Processing (15/19): HelloXUnit.slnx
+Processing (16/19): README.md
+Processing (17/19): export.sh
+Processing (18/19): global.json
+Processing (19/19): mutate.sh
+
+Export completed successfully!
+Output file: /home/kushal/src/dotnet/HelloXUnit/docs/llm/dump.txt
+Total source size: 0.17 MB across 19 files
+
+real	0m0.417s
+user	0m0.228s
+sys	0m0.209s
+Restore complete (0.1s)
+
+Build succeeded in 0.1s
+Project 'CSharpClassLibrary' has the following package references
+   [net11.0]: No packages were found for this framework.
+Project 'CSharpConsoleApp' has the following package references
+   [net11.0]: No packages were found for this framework.
+Project 'CSharpUnitTests' has the following package references
+   [net11.0]: 
+   Top-level Package                Requested   Resolved
+   > Microsoft.NET.Test.Sdk         18.13.0     18.13.0 
+   > xunit.runner.visualstudio      4.0.2       4.0.2   
+   > xunit.v3                       4.0.4       4.0.4   
+
+
+real	0m1.286s
+user	0m0.907s
+sys	0m0.306s
+Restore complete (0.1s)
+
+Build succeeded in 0.1s
+
+The following sources were used:
+   https://api.nuget.org/v3/index.json
+
+The given project `CSharpClassLibrary` has no updates given the current sources.
+The given project `CSharpConsoleApp` has no updates given the current sources.
+The given project `CSharpUnitTests` has no updates given the current sources.
+
+real	0m1.212s
+user	0m0.916s
+sys	0m0.282s
+
+real	0m3.730s
+user	0m10.733s
+sys	0m1.241s
+kushal@fedora:~/src/dotnet/HelloXUnit$ cd /home/kushal/src/dotnet/chaos-velixir-run; time bash scripts/run-all.sh
 
 ==> Restore
-Restore complete (9.7s)
+Restore complete (0.9s)
 
-Build succeeded in 9.8s
+Build succeeded in 1.0s
 
 ==> Build (Release, warnings are errors)
-  Chaos.E2E net10.0 succeeded (0.7s) → tests/Chaos.E2E/bin/Release/net10.0/Chaos.E2E.dll
-  Chaos.Web net10.0 succeeded (1.4s) → src/Chaos.Web/bin/Release/net10.0/Chaos.Web.dll
+  Chaos.E2E net10.0 succeeded (2.9s) → tests/Chaos.E2E/bin/Release/net10.0/Chaos.E2E.dll
+  Chaos.Web net10.0 succeeded (4.7s) → src/Chaos.Web/bin/Release/net10.0/Chaos.Web.dll
   Chaos.Web.Tests net10.0 succeeded (0.7s) → tests/Chaos.Web.Tests/bin/Release/net10.0/Chaos.Web.Tests.dll
 
-Build succeeded in 2.4s
+Build succeeded in 5.8s
 Restore complete (0.5s)
 
 Build succeeded in 0.6s
 Project 'Chaos.Web' has the following package references
    [net10.0]: 
    Top-level Package                                  Requested     Resolved
-   > Microsoft.AspNetCore.App.Internal.Assets   (A)   [10.0.15, )   10.0.15 
+   > Microsoft.AspNetCore.App.Internal.Assets   (A)   [10.0.16, )   10.0.16 
 
 Project 'Chaos.E2E' has the following package references
    [net10.0]: 
    Top-level Package           Requested   Resolved
-   > Microsoft.Playwright      1.65.2      1.65.2  
+   > Microsoft.Playwright      1.66.1      1.66.1  
    > xunit.v3                  4.0.4       4.0.4   
 
 Project 'Chaos.Web.Tests' has the following package references
@@ -50,7 +200,7 @@ Project `Chaos.Web.Tests` has the following updates to its packages
 
 ==> Unit and integration tests
 Running tests from tests/Chaos.Web.Tests/bin/Release/net10.0/Chaos.Web.Tests.dll (net10.0|x64)
-tests/Chaos.Web.Tests/bin/Release/net10.0/Chaos.Web.Tests.dll (net10.0|x64) passed (1s 526ms)
+tests/Chaos.Web.Tests/bin/Release/net10.0/Chaos.Web.Tests.dll (net10.0|x64) passed (1s 503ms)
 
   In process file artifacts produced:
     - artifacts/test-results/unit/coverage.cobertura.xml
@@ -60,29 +210,29 @@ Test run summary: Passed!
   failed: 0
   succeeded: 313
   skipped: 0
-  duration: 2s 461ms
+  duration: 2s 507ms
 .NET line coverage: 72.5%
 
 ==> JavaScript unit tests
 
-added 47 packages in 392ms
+added 47 packages in 658ms
 
- RUN  v5.0.5 /home/kushal/src/dotnet/chaos-velixir-run/tests/js
+ RUN  v5.1.2 /home/kushal/src/dotnet/chaos-velixir-run/tests/js
       Coverage enabled with v8
 
- ✓ status.test.js (9 tests) 7ms
- ✓ board.test.js (23 tests) 29ms
- ✓ postcard.test.js (15 tests) 9ms
- ✓ canvas.test.js (21 tests) 10ms
- ✓ app.test.js (13 tests) 10ms
- ✓ latency.test.js (33 tests) 12ms
- ✓ read.test.js (14 tests) 12ms
- ✓ slots.test.js (49 tests) 24ms
+ ✓ status.test.js (9 tests) 6ms
+ ✓ postcard.test.js (15 tests) 8ms
+ ✓ canvas.test.js (21 tests) 8ms
+ ✓ app.test.js (13 tests) 6ms
+ ✓ read.test.js (14 tests) 11ms
+ ✓ latency.test.js (33 tests) 11ms
+ ✓ board.test.js (23 tests) 45ms
+ ✓ slots.test.js (49 tests) 23ms
 
  Test Files  8 passed (8)
       Tests  177 passed (177)
-   Start at  19:25:17
-   Duration  390ms (transform 58%, import 17%, worker 13%, tests 11%)
+   Start at  08:30:17
+   Duration  374ms (transform 61%, worker 14%, import 14%, tests 11%)
 
  % Coverage report from v8
 --------------------------|---------|----------|---------|---------|-------------------------------------------
@@ -103,20 +253,20 @@ All files                 |   21.75 |    29.36 |   28.04 |   21.84 |
   theme-init.js           |       0 |        0 |     100 |       0 | 2-8                                       
 --------------------------|---------|----------|---------|---------|-------------------------------------------
 
-==> End-to-end tests in mcr.microsoft.com/playwright/dotnet:v1.65.2-noble
+==> End-to-end tests in mcr.microsoft.com/playwright/dotnet:v1.66.1-noble
   Determining projects to restore...
-  Restored /work/src/Chaos.Web/Chaos.Web.csproj (in 1.07 sec).
+  Restored /work/src/Chaos.Web/Chaos.Web.csproj (in 840 ms).
   Chaos.Web -> /work/src/Chaos.Web/bin/Release/net10.0/Chaos.Web.dll
   Chaos.Web -> /tmp/app/
 Running tests from /work/tests/Chaos.E2E/bin/Release/net10.0/Chaos.E2E.dll (net10.0|x64)
-/work/tests/Chaos.E2E/bin/Release/net10.0/Chaos.E2E.dll (net10.0|x64) passed (40s 179ms)
+/work/tests/Chaos.E2E/bin/Release/net10.0/Chaos.E2E.dll (net10.0|x64) passed (39s 589ms)
 
 Test run summary: Passed!
   total: 32
   failed: 0
   succeeded: 32
   skipped: 0
-  duration: 40s 337ms
+  duration: 39s 721ms
 Starting project export...
 Project Path: /home/kushal/src/dotnet/chaos-velixir-run
 Output File:  /home/kushal/src/dotnet/chaos-velixir-run/docs/llm/dump.txt
@@ -342,7 +492,7 @@ Total source size: 0.68 MB across 213 files
 
 ==> All steps passed
 
-real	3m2.022s
-user	0m48.589s
-sys	0m13.475s
+real	2m53.615s
+user	0m49.886s
+sys	0m12.588s
 kushal@fedora:~/src/dotnet/chaos-velixir-run$ 
