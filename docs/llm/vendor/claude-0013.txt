@@ -98,3 +98,208 @@ The fix is in `chaos-velixir-run-net11.tar.gz`. After extracting it, run `script
 
 
 
+Confirmed, velixir does not support dotneet 11 yet. 
+No idea why... 
+
+2026-12-30T14:47:51.7539628Z Current runner version: '2.338.2'
+2026-12-30T14:47:51.7563102Z ##[group]Runner Image Provisioner
+2026-12-30T14:47:51.7564166Z Hosted Compute Agent
+2026-12-30T14:47:51.7564825Z Version: 20261207.648
+2026-12-30T14:47:51.7565437Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-30T14:47:51.7566140Z Build Date: 2026-12-07T12:11:09Z
+2026-12-30T14:47:51.7566802Z Worker ID: {52a231aa-adef-4b55-93f6-ea6ceef9c15e}
+2026-12-30T14:47:51.7567643Z Region: eastus2
+2026-12-30T14:47:51.7568254Z Cloud: Azure
+2026-12-30T14:47:51.7568872Z ##[endgroup]
+2026-12-30T14:47:51.7570195Z ##[group]Operating System
+2026-12-30T14:47:51.7570783Z Ubuntu
+2026-12-30T14:47:51.7571272Z 26.04.1
+2026-12-30T14:47:51.7571945Z LTS
+2026-12-30T14:47:51.7572484Z ##[endgroup]
+2026-12-30T14:47:51.7573048Z ##[group]Runner Image
+2026-12-30T14:47:51.7574143Z Image: ubuntu-26.04
+2026-12-30T14:47:51.7574717Z Version: 20261214.36.1
+2026-12-30T14:47:51.7575960Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-30T14:47:51.7577385Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+2026-12-30T14:47:51.7578294Z ##[endgroup]
+2026-12-30T14:47:51.7579346Z ##[group]GITHUB_TOKEN Permissions
+2026-12-30T14:47:51.7581389Z Contents: read
+2026-12-30T14:47:51.7581919Z Metadata: read
+2026-12-30T14:47:51.7582494Z ##[endgroup]
+2026-12-30T14:47:51.7584749Z Secret source: Actions
+2026-12-30T14:47:51.7585670Z Cache mode: write
+2026-12-30T14:47:51.7586416Z Prepare workflow directory
+2026-12-30T14:47:51.7971043Z Prepare all required actions
+2026-12-30T14:47:51.8071855Z Getting action download info
+2026-12-30T14:47:52.1083567Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+2026-12-30T14:47:52.3440107Z Complete job name: deploy
+2026-12-30T14:47:52.4205303Z ##[group]Run actions/checkout@v7
+2026-12-30T14:47:52.4206112Z with:
+2026-12-30T14:47:52.4206759Z   repository: kusl/chaos-velixir-run
+2026-12-30T14:47:52.4210518Z   token: ***
+2026-12-30T14:47:52.4211052Z   ssh-strict: true
+2026-12-30T14:47:52.4211555Z   ssh-user: git
+2026-12-30T14:47:52.4212155Z   persist-credentials: true
+2026-12-30T14:47:52.4212725Z   clean: true
+2026-12-30T14:47:52.4213458Z   sparse-checkout-cone-mode: true
+2026-12-30T14:47:52.4214091Z   fetch-depth: 1
+2026-12-30T14:47:52.4214589Z   fetch-tags: false
+2026-12-30T14:47:52.4215140Z   show-progress: true
+2026-12-30T14:47:52.4215662Z   lfs: false
+2026-12-30T14:47:52.4216163Z   submodules: false
+2026-12-30T14:47:52.4216689Z   set-safe-directory: true
+2026-12-30T14:47:52.4217254Z   allow-unsafe-pr-checkout: false
+2026-12-30T14:47:52.4218178Z ##[endgroup]
+2026-12-30T14:47:52.5272441Z Syncing repository: kusl/chaos-velixir-run
+2026-12-30T14:47:52.5275348Z ##[group]Getting Git version info
+2026-12-30T14:47:52.5276696Z Working directory is '/home/runner/work/chaos-velixir-run/chaos-velixir-run'
+2026-12-30T14:47:52.5278478Z [command]/usr/bin/git version
+2026-12-30T14:47:52.5279217Z git version 2.56.1
+2026-12-30T14:47:52.5301224Z ##[endgroup]
+2026-12-30T14:47:52.5312118Z Temporarily overriding HOME='/home/runner/work/_temp/176570ae-3da6-41ac-abd0-1dc382981f99' before making global git config changes
+2026-12-30T14:47:52.5313793Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-30T14:47:52.5317452Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/chaos-velixir-run/chaos-velixir-run
+2026-12-30T14:47:52.5377574Z Deleting the contents of '/home/runner/work/chaos-velixir-run/chaos-velixir-run'
+2026-12-30T14:47:52.5381755Z ##[group]Determining repository object format
+2026-12-30T14:47:52.5385226Z ##[endgroup]
+2026-12-30T14:47:52.5386124Z ##[group]Initializing the repository
+2026-12-30T14:47:52.5392281Z [command]/usr/bin/git init /home/runner/work/chaos-velixir-run/chaos-velixir-run
+2026-12-30T14:47:52.5499640Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-30T14:47:52.5501312Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-30T14:47:52.5503295Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-30T14:47:52.5504520Z hint: call:
+2026-12-30T14:47:52.5505218Z hint:
+2026-12-30T14:47:52.5506171Z hint: 	git config --global init.defaultBranch <name>
+2026-12-30T14:47:52.5507131Z hint:
+2026-12-30T14:47:52.5508050Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-30T14:47:52.5509419Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-30T14:47:52.5510581Z hint:
+2026-12-30T14:47:52.5511361Z hint: 	git branch -m <name>
+2026-12-30T14:47:52.5512139Z hint:
+2026-12-30T14:47:52.5513432Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-30T14:47:52.5515194Z Initialized empty Git repository in /home/runner/work/chaos-velixir-run/chaos-velixir-run/.git/
+2026-12-30T14:47:52.5527012Z [command]/usr/bin/git remote add origin https://github.com/kusl/chaos-velixir-run
+2026-12-30T14:47:52.5578444Z ##[endgroup]
+2026-12-30T14:47:52.5579953Z ##[group]Disabling automatic garbage collection
+2026-12-30T14:47:52.5583008Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-30T14:47:52.5788565Z ##[endgroup]
+2026-12-30T14:47:52.5789891Z ##[group]Setting up auth
+2026-12-30T14:47:52.5790545Z Removing SSH command configuration
+2026-12-30T14:47:52.5802005Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-30T14:47:52.5833042Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-30T14:47:52.6217181Z Removing HTTP extra header
+2026-12-30T14:47:52.6223797Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-30T14:47:52.6257750Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-30T14:47:52.6470462Z Removing includeIf entries pointing to credentials config files
+2026-12-30T14:47:52.6475248Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-30T14:47:52.6505758Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-30T14:47:52.6723645Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-f55ce117-20c0-46fc-95d6-f64dcdd7dea0.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-30T14:47:52.6760885Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/chaos-velixir-run/chaos-velixir-run/.git.path /home/runner/work/_temp/git-credentials-f55ce117-20c0-46fc-95d6-f64dcdd7dea0.config
+2026-12-30T14:47:52.6791512Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/chaos-velixir-run/chaos-velixir-run/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-f55ce117-20c0-46fc-95d6-f64dcdd7dea0.config
+2026-12-30T14:47:52.6822690Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-f55ce117-20c0-46fc-95d6-f64dcdd7dea0.config
+2026-12-30T14:47:52.6853878Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-f55ce117-20c0-46fc-95d6-f64dcdd7dea0.config
+2026-12-30T14:47:52.6879472Z ##[endgroup]
+2026-12-30T14:47:52.6880516Z ##[group]Fetching the repository
+2026-12-30T14:47:52.6885796Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +3aedb8488c19d81bcaf089860370ed2ac799eaa9:refs/remotes/origin/main
+2026-12-30T14:47:53.5893922Z From https://github.com/kusl/chaos-velixir-run
+2026-12-30T14:47:53.5895717Z  * [new ref]         3aedb8488c19d81bcaf089860370ed2ac799eaa9 -> origin/main
+2026-12-30T14:47:53.5904326Z [command]/usr/bin/git branch --list --remote origin/main
+2026-12-30T14:47:53.5928750Z   origin/main
+2026-12-30T14:47:53.5936922Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+2026-12-30T14:47:53.5958702Z 3aedb8488c19d81bcaf089860370ed2ac799eaa9
+2026-12-30T14:47:53.5963402Z ##[endgroup]
+2026-12-30T14:47:53.5965334Z ##[group]Determining the checkout info
+2026-12-30T14:47:53.5967647Z ##[endgroup]
+2026-12-30T14:47:53.5969194Z [command]/usr/bin/git sparse-checkout disable
+2026-12-30T14:47:53.6026742Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-30T14:47:53.6057714Z ##[group]Checking out the ref
+2026-12-30T14:47:53.6060910Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-30T14:47:53.6682165Z Switched to a new branch 'main'
+2026-12-30T14:47:53.6687332Z branch 'main' set up to track 'origin/main'.
+2026-12-30T14:47:53.6694809Z ##[endgroup]
+2026-12-30T14:47:53.6738447Z [command]/usr/bin/git log -1 --format=%H
+2026-12-30T14:47:53.6760749Z 3aedb8488c19d81bcaf089860370ed2ac799eaa9
+2026-12-30T14:47:53.7027683Z ##[group]Run curl -fsSL https://velixir.net/install.sh | sh
+2026-12-30T14:47:53.7029881Z [36;1mcurl -fsSL https://velixir.net/install.sh | sh[0m
+2026-12-30T14:47:53.7031820Z [36;1mecho "$HOME/.velixir/bin" >> "$GITHUB_PATH"[0m
+2026-12-30T14:47:53.7062917Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-30T14:47:53.7064788Z ##[endgroup]
+2026-12-30T14:47:54.2349410Z Installing velixir (linux-x64, version: latest)
+2026-12-30T14:47:54.2350855Z   from https://cli-binaries.s3.de.io.cloud.ovh.net/latest/linux-x64
+2026-12-30T14:47:56.6743931Z velixir installed to /home/runner/.velixir/bin/velixir
+2026-12-30T14:47:56.6744461Z 
+2026-12-30T14:47:56.6744887Z Add velixir to your PATH by adding this line to your shell profile:
+2026-12-30T14:47:56.6745433Z   export PATH="/home/runner/.velixir/bin:$PATH"
+2026-12-30T14:47:56.7582169Z velixir 2.9.0
+2026-12-30T14:47:56.7733301Z ##[group]Run if [ -z "$VELIXIR_API_KEY" ]; then
+2026-12-30T14:47:56.7734017Z [36;1mif [ -z "$VELIXIR_API_KEY" ]; then[0m
+2026-12-30T14:47:56.7734781Z [36;1m  echo "::error::Add a repository secret named VELIXIR_API_KEY with a velixir API key that has Write permission (Settings > Secrets and variables > Actions)."[0m
+2026-12-30T14:47:56.7735469Z [36;1m  exit 1[0m
+2026-12-30T14:47:56.7735750Z [36;1mfi[0m
+2026-12-30T14:47:56.7736182Z [36;1mvelixir deploy --app e6f606e7-3aba-4b3a-85df-945eb931dc97 --source-dir ./src/Chaos.Web[0m
+2026-12-30T14:47:56.7767261Z shell: /usr/bin/bash -e {0}
+2026-12-30T14:47:56.7767817Z env:
+2026-12-30T14:47:56.7768591Z   VELIXIR_API_KEY: ***
+2026-12-30T14:47:56.7768945Z ##[endgroup]
+2026-12-30T14:47:56.9176449Z ● Verifying app...
+2026-12-30T14:47:57.4661351Z   App: chaos (chaos.velixir.run)
+2026-12-30T14:47:57.4662419Z ● Packaging source...
+2026-12-30T14:47:57.4785558Z   Language: DotNet (net11.0)
+2026-12-30T14:47:57.6912097Z   Packaged 129 file(s), 2.8 MB
+2026-12-30T14:47:57.6913075Z ● Creating release...
+2026-12-30T14:47:57.8626468Z   Release: v45 (33d4f6b662e04f54a0d889c60fc24651)
+2026-12-30T14:47:57.8628513Z ● Uploading source...
+2026-12-30T14:47:59.2471297Z ✓ Upload complete.
+2026-12-30T14:47:59.2472146Z ● Building and deploying (build runs on the platform)...
+2026-12-30T14:47:59.6009312Z   Status: Pending
+2026-12-30T14:48:06.0755577Z   Status: Failed
+2026-12-30T14:48:06.0757961Z Deployment failed: Build failed. See the release build log.
+2026-12-30T14:48:06.2092693Z ✗ 
+2026-12-30T14:48:06.2095307Z 
+2026-12-30T14:48:06.2095667Z   The part of the build log that failed:
+2026-12-30T14:48:06.2096559Z     0.637 
+2026-12-30T14:48:06.2096964Z     0.637 ----------------
+2026-12-30T14:48:06.2098052Z     0.637 Write your first app: https://aka.ms/dotnet-hello-world
+2026-12-30T14:48:06.2098889Z     0.637 Find out what's new: https://aka.ms/dotnet-whats-new
+2026-12-30T14:48:06.2099551Z     0.637 Explore documentation: https://aka.ms/dotnet-docs
+2026-12-30T14:48:06.2100375Z     0.637 Report issues and find source on GitHub: https://github.com/dotnet/core
+2026-12-30T14:48:06.2101565Z     0.637 Use 'dotnet --help' to see available commands or visit: https://aka.ms/dotnet-cli
+2026-12-30T14:48:06.2102255Z     0.637 --------------------------------------------------------------------------------------
+2026-12-30T14:48:06.2102822Z     1.565   Determining projects to restore...
+2026-12-30T14:48:06.2104814Z     1.590 dotnet-sdk-10.0.301/share/dotnet/sdk/10.0.301/Sdks/Microsoft.NET.Sdk/targets/Microsoft.NET.TargetFrameworkInference.targets(184,5): error NETSDK1045: The current .NET SDK does not support targeting .NET 11.0.  Either target .NET 10.0 or lower, or use a version of the .NET SDK that supports .NET 11.0. Download the .NET SDK from https://aka.ms/dotnet/download [/app/Chaos.Web.csproj]
+2026-12-30T14:48:06.2106225Z 
+2026-12-30T14:48:06.2106410Z Full build log: velixir build-log v45
+2026-12-30T14:48:06.2196876Z ##[error]Process completed with exit code 1.
+2026-12-30T14:48:06.2340979Z Post job cleanup.
+2026-12-30T14:48:06.3186046Z [command]/usr/bin/git version
+2026-12-30T14:48:06.3223846Z git version 2.56.1
+2026-12-30T14:48:06.3255506Z Temporarily overriding HOME='/home/runner/work/_temp/cd3a04fc-99cf-4755-9128-985778fdc828' before making global git config changes
+2026-12-30T14:48:06.3257296Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-30T14:48:06.3261157Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/chaos-velixir-run/chaos-velixir-run
+2026-12-30T14:48:06.3294871Z Removing SSH command configuration
+2026-12-30T14:48:06.3299102Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-30T14:48:06.3332295Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-30T14:48:06.3578127Z Removing HTTP extra header
+2026-12-30T14:48:06.3581868Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-30T14:48:06.3615039Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-30T14:48:06.3880653Z Removing includeIf entries pointing to credentials config files
+2026-12-30T14:48:06.3888258Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-30T14:48:06.3912179Z includeif.gitdir:/home/runner/work/chaos-velixir-run/chaos-velixir-run/.git.path
+2026-12-30T14:48:06.3912919Z includeif.gitdir:/home/runner/work/chaos-velixir-run/chaos-velixir-run/.git/worktrees/*.path
+2026-12-30T14:48:06.3913826Z includeif.gitdir:/github/workspace/.git.path
+2026-12-30T14:48:06.3914647Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-30T14:48:06.3921354Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/chaos-velixir-run/chaos-velixir-run/.git.path
+2026-12-30T14:48:06.3943459Z /home/runner/work/_temp/git-credentials-f55ce117-20c0-46fc-95d6-f64dcdd7dea0.config
+2026-12-30T14:48:06.3965158Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/chaos-velixir-run/chaos-velixir-run/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-f55ce117\-20c0\-46fc\-95d6\-f64dcdd7dea0\.config
+2026-12-30T14:48:06.4025795Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/chaos-velixir-run/chaos-velixir-run/.git/worktrees/*.path
+2026-12-30T14:48:06.4034445Z /home/runner/work/_temp/git-credentials-f55ce117-20c0-46fc-95d6-f64dcdd7dea0.config
+2026-12-30T14:48:06.4054293Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/chaos-velixir-run/chaos-velixir-run/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-f55ce117\-20c0\-46fc\-95d6\-f64dcdd7dea0\.config
+2026-12-30T14:48:06.4092359Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-30T14:48:06.4114294Z /github/runner_temp/git-credentials-f55ce117-20c0-46fc-95d6-f64dcdd7dea0.config
+2026-12-30T14:48:06.4137714Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-f55ce117\-20c0\-46fc\-95d6\-f64dcdd7dea0\.config
+2026-12-30T14:48:06.4178171Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-30T14:48:06.4196215Z /github/runner_temp/git-credentials-f55ce117-20c0-46fc-95d6-f64dcdd7dea0.config
+2026-12-30T14:48:06.4202977Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-f55ce117\-20c0\-46fc\-95d6\-f64dcdd7dea0\.config
+2026-12-30T14:48:06.4235983Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-30T14:48:06.4452421Z Removing credentials config '/home/runner/work/_temp/git-credentials-f55ce117-20c0-46fc-95d6-f64dcdd7dea0.config'
+2026-12-30T14:48:06.4598898Z Cleaning up orphan processes
