@@ -1,11 +1,11 @@
 ===============================================================================
 PROJECT EXPORT
-Generated (UTC): 2026-12-30 13:32:53
+Generated (UTC): 2026-12-30 14:18:10
 Project Path:    /home/kushal/src/dotnet/chaos-velixir-run
-Git Commit:      fe7aba2f5ff23aec0e52a8b31e7232b94a1f9b1c
+Git Commit:      bfff096b91af64774ec4cd83e5c5193b5f15b45f
 Git Branch:      main
 Git Dirty:       yes (uncommitted changes are included below)
-.NET SDK:        10.0.116
+.NET SDK:        11.0.101
 Files Exported:  213
 ===============================================================================
 
@@ -337,8 +337,8 @@ updates:
 FILE:     .github/workflows/ci.yml
 SIZE:     0.62 KB (637 bytes)
 LINES:    36
-SHA256:   952e40b1876480e8a26ed18d54035ccb72bb61b6849cfa3cbd2561d1daf68399
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+SHA256:   c1aadcc4f24843947c5e70f539ee35cf23a61623d4c0fc5994e6f189ca7e7375
+MODIFIED: 2026-12-30 13:44:50 (UTC)
 ================================================================================
 
 name: CI
@@ -362,7 +362,7 @@ jobs:
 
       - uses: actions/setup-dotnet@v6
         with:
-          dotnet-version: 10.0.x
+          dotnet-version: 11.0.x
 
       - uses: actions/setup-node@v7
         with:
@@ -478,10 +478,10 @@ MODIFIED: 2026-10-16 10:24:45 (UTC)
 
 ================================================================================
 FILE:     Directory.Packages.props
-SIZE:     0.46 KB (470 bytes)
+SIZE:     0.46 KB (469 bytes)
 LINES:    14
-SHA256:   38a45ae8cb5b906ab6076150770a5662b7e16133fafe592d4d0cdd152c951c7e
-MODIFIED: 2026-12-30 13:29:44 (UTC)
+SHA256:   e0d7f2dd59d49245bf1beb8cd3f4d3932d293131ef3e94120262658ee1138d73
+MODIFIED: 2026-12-30 13:43:08 (UTC)
 ================================================================================
 
 <Project>
@@ -491,7 +491,7 @@ MODIFIED: 2026-12-30 13:29:44 (UTC)
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageVersion Include="Microsoft.AspNetCore.Mvc.Testing" Version="10.0.16" />
+    <PackageVersion Include="Microsoft.AspNetCore.Mvc.Testing" Version="11.0.1" />
     <PackageVersion Include="Microsoft.Playwright" Version="1.66.1" />
     <PackageVersion Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.12.0" />
     <PackageVersion Include="xunit.v3" Version="4.0.4" />
@@ -504,13 +504,13 @@ MODIFIED: 2026-12-30 13:29:44 (UTC)
 FILE:     README.md
 SIZE:     4.25 KB (4348 bytes)
 LINES:    48
-SHA256:   f4b2da21a174f295bcaa6b1c2f33e47d16a0a046475aa072e119ef0300c45fd8
-MODIFIED: 2026-11-02 14:24:33 (UTC)
+SHA256:   e29cda5981a7447687e6260e6e689d70a45ade0bcfc000e5e6f74437337d4c47
+MODIFIED: 2026-12-30 13:45:39 (UTC)
 ================================================================================
 
 # chaos-velixir-run
 
-A message board, a one-at-a-time postcard, a shared drawing canvas, a shared slot machine and a shared latency test that everyone sees live and nobody keeps, plus a random article to read. Blazor Server on .NET 10, on the [velixir](https://velixir.net) free plan (0.25 vCPU, 256 MB). Live at https://chaos.velixir.run/.
+A message board, a one-at-a-time postcard, a shared drawing canvas, a shared slot machine and a shared latency test that everyone sees live and nobody keeps, plus a random article to read. Blazor Server on .NET 11, on the [velixir](https://velixir.net) free plan (0.25 vCPU, 256 MB). Live at https://chaos.velixir.run/.
 
 - Board: the server keeps the newest 50 messages; each browser keeps up to 10,000 in IndexedDB and offers its newest 50 back after a server restart. Dotted border means the server no longer has it. Your own posts show `Your message` (this browser only). Optional: after the poster opts in and grants geolocation, each post carries a collapsed `Details` list with the browser's location, time zone and device details. No lookups, no third parties, no IP stored.
 - Postcard: the server keeps one postcard, the newest: up to 5,000 characters and up to 4 PNG, JPEG or GIF images (2 MB each, 4 MB total). The server strips image metadata except JPEG rotation; browsers scale big photos down first. Each browser keeps up to 10,000 postcards and 256 MB of their images in IndexedDB, and offers its newest back after a server restart. Location details and `Your message` as on the board.
@@ -523,7 +523,7 @@ A message board, a one-at-a-time postcard, a shared drawing canvas, a shared slo
 
 ## Requirements
 
-- .NET SDK 10.0.100 or later in the 10.0 band
+- .NET SDK 11.0.100 or later in the 11.0 band
 - Node.js 22 or later (JavaScript tests)
 - Podman 4 or later (end-to-end tests)
 
@@ -907,8 +907,8 @@ Status: accepted
 FILE:     docs/adr/0015-dependencies.md
 SIZE:     0.70 KB (717 bytes)
 LINES:    9
-SHA256:   162c55ad0b00bb6c2504bf002b175dff86f3b8949d6b453efa35217c7d794b27
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+SHA256:   58c75617d041c91b51ba238d2d10b5e8875e5454cee2badc0af3415fefd94573
+MODIFIED: 2026-12-30 13:44:41 (UTC)
 ================================================================================
 
 # 0015 Dependencies and versions
@@ -918,8 +918,8 @@ Status: accepted
 - Runtime: none beyond the ASP.NET Core shared framework.
 - Tests: `xunit.v3`, `Microsoft.AspNetCore.Mvc.Testing`, `Microsoft.Testing.Extensions.CodeCoverage`, `Microsoft.Playwright`, `vitest`, `@vitest/coverage-v8`.
 - NuGet versions are central in `Directory.Packages.props`; npm versions are exact with a lockfile.
-- `global.json` pins `10.0.100` with `latestFeature`, so any 10.0 SDK works and the newest installed one is used. CI installs the latest `10.0.x`.
-- Dependabot opens weekly grouped updates for NuGet, npm and GitHub Actions. The SDK is left out because bumping `global.json` would stop older 10.0 SDKs, such as distribution packages, from building.
+- `global.json` pins `11.0.100` with `latestFeature`, so any 11.0 SDK works and the newest installed one is used. CI installs the latest `11.0.x`.
+- Dependabot opens weekly grouped updates for NuGet, npm and GitHub Actions. The SDK is left out because bumping `global.json` would stop older 11.0 SDKs, such as distribution packages, from building.
 
 
 ================================================================================
@@ -1162,13 +1162,13 @@ MODIFIED: 2026-11-02 14:24:33 (UTC)
 FILE:     global.json
 SIZE:     0.17 KB (171 bytes)
 LINES:    10
-SHA256:   15fc2962d00bbb3febae9ddb01301f0723ebb743e1cfcd57af3d1fdd3fb640bb
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+SHA256:   018844570df0737567b63349ed450c9e6def0d9af83434a616892501ba75eec2
+MODIFIED: 2026-12-30 14:17:37 (UTC)
 ================================================================================
 
 {
   "sdk": {
-    "version": "10.0.100",
+    "version": "11.0.101",
     "rollForward": "latestFeature",
     "allowPrerelease": false
   },
@@ -1203,10 +1203,10 @@ dotnet list package --outdated
 
 ================================================================================
 FILE:     scripts/e2e-container.sh
-SIZE:     2.20 KB (2248 bytes)
-LINES:    81
-SHA256:   7532ec8556dca56e51346c0f7ee06db4d895b5b1ba9e63b1ba23cf6734906f08
-MODIFIED: 2026-10-31 22:55:06 (UTC)
+SIZE:     2.30 KB (2357 bytes)
+LINES:    83
+SHA256:   ebd93d1a8849d7b54dad29b596f63b39983bc8556811eccdbab631412d78e454
+MODIFIED: 2026-12-30 14:11:05 (UTC)
 ================================================================================
 
 #!/usr/bin/env bash
@@ -1227,6 +1227,8 @@ tar -C /src \
     --exclude='*/bin' --exclude='*/obj' --exclude='*/node_modules' \
     -cf - . | tar -C "$work" -xf -
 cd "$work"
+
+curl -fsSL https://dot.net/v1/dotnet-install.sh | bash -s -- --channel 11.0 --install-dir /usr/share/dotnet
 
 dotnet publish src/Chaos.Web --configuration Release --output "$app"
 
@@ -1742,14 +1744,14 @@ fi
 FILE:     src/Chaos.Web/Chaos.Web.csproj
 SIZE:     0.82 KB (843 bytes)
 LINES:    22
-SHA256:   3e6389cf238fae5bfc8738469c12eaa3253c06778b84ad354b92d5b247a4d0a7
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+SHA256:   2f6ec22930edc42f0c07a40296aeaa190e5d1ab81be685fbaa4d976673d632f2
+MODIFIED: 2026-12-30 13:45:07 (UTC)
 ================================================================================
 
 <Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <BlazorDisableThrowNavigationException>true</BlazorDisableThrowNavigationException>
@@ -2143,10 +2145,10 @@ if (typeof window !== 'undefined' && window.Blazor) {
 
 ================================================================================
 FILE:     src/Chaos.Web/Components/Islands/BoardIsland.razor
-SIZE:     6.16 KB (6311 bytes)
-LINES:    209
-SHA256:   6cd886188ebbfb01aa9590099aad246dcbe2575162c26faea1d28ff952bcfa5a
-MODIFIED: 2026-10-31 22:39:36 (UTC)
+SIZE:     6.28 KB (6435 bytes)
+LINES:    213
+SHA256:   b30e3af87582c01d93bbd1bec03e0a87c5663655d3f5340c8e367314f85a5dc6
+MODIFIED: 2026-12-30 14:04:38 (UTC)
 ================================================================================
 
 @implements IAsyncDisposable
@@ -2195,8 +2197,10 @@ MODIFIED: 2026-10-31 22:39:36 (UTC)
         }
 
         _self = DotNetObjectReference.Create(this);
+#pragma warning disable BL0016
         _module = await JS.InvokeAsync<IJSObjectReference>("import", ModulePath.Of(Assets["Components/Islands/BoardIsland.razor.js"]));
         _client = await _module.InvokeAsync<IJSObjectReference>("attach", _self);
+#pragma warning restore BL0016
         _attached.TrySetResult();
         _ready = true;
         StateHasChanged();
@@ -2333,9 +2337,11 @@ MODIFIED: 2026-10-31 22:39:36 (UTC)
     private async Task SendAsync(IReadOnlyList<BoardUpdate> batch, CancellationToken cancellationToken)
     {
         await _attached.Task.WaitAsync(cancellationToken);
+#pragma warning disable BL0016
         await InvokeAsync(() => _client is null
             ? Task.FromException(new InvalidOperationException("The board module is not attached."))
             : _client.InvokeVoidAsync("apply", cancellationToken, batch).AsTask());
+#pragma warning restore BL0016
     }
 
     private async Task StopAsync()
@@ -3401,10 +3407,10 @@ export function attach(dotnet) {
 
 ================================================================================
 FILE:     src/Chaos.Web/Components/Islands/CanvasIsland.razor
-SIZE:     5.60 KB (5735 bytes)
-LINES:    188
-SHA256:   710803dd20339afb64f8c5216c4f17e26628b99ff3b2abcd142e76aa67ca102b
-MODIFIED: 2026-11-02 14:25:37 (UTC)
+SIZE:     5.72 KB (5858 bytes)
+LINES:    191
+SHA256:   cf8bdbf346b6d432334fc87d17d3b1872d8fe4b88d9a668094a105fc472ab44a
+MODIFIED: 2026-12-30 14:04:15 (UTC)
 ================================================================================
 
 @implements IAsyncDisposable
@@ -3449,8 +3455,10 @@ MODIFIED: 2026-11-02 14:25:37 (UTC)
         }
 
         _self = DotNetObjectReference.Create(this);
+#pragma warning disable BL0016
         _module = await JS.InvokeAsync<IJSObjectReference>("import", ModulePath.Of(Assets["Components/Islands/CanvasIsland.razor.js"]));
         _client = await _module.InvokeAsync<IJSObjectReference>("attach", _canvas, _self);
+#pragma warning restore BL0016
         _attached.TrySetResult();
         _ready = true;
         StateHasChanged();
@@ -3564,8 +3572,9 @@ MODIFIED: 2026-11-02 14:25:37 (UTC)
             {
                 SetStatus(null);
             }
-
+#pragma warning disable BL0016
             return _client.InvokeVoidAsync("apply", cancellationToken, batch).AsTask();
+#pragma warning restore BL0016
         });
     }
 
@@ -4343,10 +4352,10 @@ export function attach(canvas, dotnet) {
 
 ================================================================================
 FILE:     src/Chaos.Web/Components/Islands/LatencyIsland.razor
-SIZE:     5.18 KB (5306 bytes)
-LINES:    153
-SHA256:   2af393b66f77e9f78eb06a402fd8197640db67e8d992e347c7bdcb4ffa1022f8
-MODIFIED: 2026-10-29 19:41:59 (UTC)
+SIZE:     5.30 KB (5430 bytes)
+LINES:    157
+SHA256:   8d5cd177a6fa7755eb41331f3375e48141ac8312ff7318323f0050b6d319df56
+MODIFIED: 2026-12-30 14:04:27 (UTC)
 ================================================================================
 
 @implements IAsyncDisposable
@@ -4409,8 +4418,10 @@ MODIFIED: 2026-10-29 19:41:59 (UTC)
         }
 
         _self = DotNetObjectReference.Create(this);
+#pragma warning disable BL0016
         _module = await JS.InvokeAsync<IJSObjectReference>("import", ModulePath.Of(Assets["Components/Islands/LatencyIsland.razor.js"]));
         _client = await _module.InvokeAsync<IJSObjectReference>("attach", _panel, _self);
+#pragma warning restore BL0016
         _attached.TrySetResult();
     }
 
@@ -4477,9 +4488,11 @@ MODIFIED: 2026-10-29 19:41:59 (UTC)
     private async Task SendAsync(IReadOnlyList<LatencyUpdate> batch, CancellationToken cancellationToken)
     {
         await _attached.Task.WaitAsync(cancellationToken);
+#pragma warning disable BL0016
         await InvokeAsync(() => _client is null
             ? Task.FromException(new InvalidOperationException("The latency module is not attached."))
             : _client.InvokeVoidAsync("apply", cancellationToken, batch).AsTask());
+#pragma warning restore BL0016
     }
 
     private async Task StopAsync()
@@ -5478,10 +5491,10 @@ export function attach(panel, dotnet) {
 
 ================================================================================
 FILE:     src/Chaos.Web/Components/Islands/PostcardIsland.razor
-SIZE:     7.42 KB (7594 bytes)
-LINES:    204
-SHA256:   1a628dd5883834488f343712d6e5d9d5304090da4270822d31faacd91a892a52
-MODIFIED: 2026-10-31 22:43:26 (UTC)
+SIZE:     7.54 KB (7718 bytes)
+LINES:    208
+SHA256:   f25cfd3328a13ee5c9cac0b5445a6c660fdd2a8c7cb02079e734a2132a1b99c5
+MODIFIED: 2026-12-30 14:03:17 (UTC)
 ================================================================================
 
 @implements IAsyncDisposable
@@ -5532,8 +5545,10 @@ MODIFIED: 2026-10-31 22:43:26 (UTC)
         }
 
         _self = DotNetObjectReference.Create(this);
+#pragma warning disable BL0016
         _module = await JS.InvokeAsync<IJSObjectReference>("import", ModulePath.Of(Assets["Components/Islands/PostcardIsland.razor.js"]));
         _client = await _module.InvokeAsync<IJSObjectReference>("attach", _self);
+#pragma warning restore BL0016
         _attached.TrySetResult();
     }
 
@@ -5663,9 +5678,11 @@ MODIFIED: 2026-10-31 22:43:26 (UTC)
     private async Task SendAsync(IReadOnlyList<PostcardUpdate> batch, CancellationToken cancellationToken)
     {
         await _attached.Task.WaitAsync(cancellationToken);
+#pragma warning disable BL0016
         await InvokeAsync(() => _client is null
             ? Task.FromException(new InvalidOperationException("The postcard module is not attached."))
             : _client.InvokeVoidAsync("apply", cancellationToken, batch).AsTask());
+#pragma warning restore BL0016
     }
 
     private async Task StopAsync()
@@ -6783,10 +6800,10 @@ export function attach(dotnet) {
 
 ================================================================================
 FILE:     src/Chaos.Web/Components/Islands/SlotIsland.razor
-SIZE:     5.19 KB (5314 bytes)
-LINES:    159
-SHA256:   d5f3bd6c29d79c38447118d4a6c5907321b69e60b5328a266469a81e4379082e
-MODIFIED: 2026-10-16 10:30:20 (UTC)
+SIZE:     5.31 KB (5438 bytes)
+LINES:    163
+SHA256:   83aba10766cb78dd6efadcdf20f6b5f6da1a2db44f3693120502123fe8aab179
+MODIFIED: 2026-12-30 14:02:41 (UTC)
 ================================================================================
 
 @implements IAsyncDisposable
@@ -6856,8 +6873,10 @@ MODIFIED: 2026-10-16 10:30:20 (UTC)
         }
 
         _self = DotNetObjectReference.Create(this);
+#pragma warning disable BL0016
         _module = await JS.InvokeAsync<IJSObjectReference>("import", ModulePath.Of(Assets["Components/Islands/SlotIsland.razor.js"]));
         _client = await _module.InvokeAsync<IJSObjectReference>("attach", _machine, _self);
+#pragma warning restore BL0016
         _attached.TrySetResult();
     }
 
@@ -6923,9 +6942,11 @@ MODIFIED: 2026-10-16 10:30:20 (UTC)
     private async Task SendAsync(IReadOnlyList<SlotUpdate> batch, CancellationToken cancellationToken)
     {
         await _attached.Task.WaitAsync(cancellationToken);
+#pragma warning disable BL0016
         await InvokeAsync(() => _client is null
             ? Task.FromException(new InvalidOperationException("The slot module is not attached."))
             : _client.InvokeVoidAsync("apply", cancellationToken, batch).AsTask());
+#pragma warning restore BL0016
     }
 
     private async Task StopAsync()
@@ -21066,8 +21087,8 @@ public sealed class Uuid7Tests
 FILE:     tests/Directory.Build.props
 SIZE:     0.32 KB (332 bytes)
 LINES:    12
-SHA256:   157ef84daa9296831d30ffe748a26494e70f529dd2d96b409d570c8a3c9b7ddd
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+SHA256:   e10b352a167312cd0845d75a9eeee9bd6f14e5d9c832ce94c5e75406021d9f75
+MODIFIED: 2026-12-30 13:45:12 (UTC)
 ================================================================================
 
 <Project>
@@ -21075,7 +21096,7 @@ MODIFIED: 2026-10-16 10:24:45 (UTC)
   <Import Project="$([MSBuild]::GetPathOfFileAbove('Directory.Build.props', '$(MSBuildThisFileDirectory)../'))" />
 
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <OutputType>Exe</OutputType>
     <IsPackable>false</IsPackable>
     <AnalysisMode>Default</AnalysisMode>
@@ -22637,10 +22658,10 @@ describe('StatusLine', () => {
 
 ================================================================================
 FILE:     tests/js/vitest.config.mjs
-SIZE:     0.60 KB (619 bytes)
-LINES:    23
-SHA256:   f34e65d2358fc28291d35d746e1bf9298839189f93e3bdaa73d1784f6e881701
-MODIFIED: 2026-10-16 10:24:45 (UTC)
+SIZE:     0.70 KB (716 bytes)
+LINES:    24
+SHA256:   0e74f188411135724ce18002773bb72176846a67f44825984a6bdc6d981cab57
+MODIFIED: 2026-12-30 14:09:33 (UTC)
 ================================================================================
 
 import { fileURLToPath } from 'node:url';
@@ -22661,6 +22682,7 @@ export default defineConfig({
             provider: 'v8',
             allowExternal: true,
             include: [`${repository}src/Chaos.Web/**/*.js`],
+            exclude: [`${repository}src/Chaos.Web/obj/**`, `${repository}src/Chaos.Web/bin/**`],
             reporter: ['text', 'cobertura'],
             reportsDirectory: `${repository}artifacts/coverage/js`,
         },
@@ -22669,9 +22691,9 @@ export default defineConfig({
 
 
 ===============================================================================
-EXPORT COMPLETED (UTC): 2026-12-30 13:32:55
+EXPORT COMPLETED (UTC): 2026-12-30 14:18:12
 Total Files Exported:   213
-Total Source Size:      0.68 MB (709023 bytes)
+Total Source Size:      0.68 MB (709847 bytes)
 Output File:            /home/kushal/src/dotnet/chaos-velixir-run/docs/llm/dump.txt
 ===============================================================================
-DUMP SHA256 (of all lines above this one): c3019bdbe32ef75f9f9d5ceec8bdbd9d37a40b534bf180b2954c3f818d413c3b
+DUMP SHA256 (of all lines above this one): a9b6e5bb634d5e3d0f2c4893ab76e702d20ed2ac6ab78f823f3dc00bd2a72b90

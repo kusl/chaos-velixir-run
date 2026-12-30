@@ -1,0 +1,5 @@
+00
+10
+
+I tried to manually upgrade to dotnet 11 but everything is broken. 
+Can you please take a look and fix everything properly? 
