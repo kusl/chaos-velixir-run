@@ -1,6 +1,6 @@
 # chaos-velixir-run
 
-A message board, a one-at-a-time postcard, a shared drawing canvas, a shared slot machine and a shared latency test that everyone sees live and nobody keeps, plus a random article to read. Blazor Server on .NET 10, on the [velixir](https://velixir.net) free plan (0.25 vCPU, 256 MB). Live at https://chaos.velixir.run/.
+A message board, a one-at-a-time postcard, a shared drawing canvas, a shared slot machine and a shared latency test that everyone sees live and nobody keeps, plus a random article to read. Blazor Server on .NET 11, on the [velixir](https://velixir.net) free plan (0.25 vCPU, 256 MB). Live at https://chaos.velixir.run/.
 
 - Board: the server keeps the newest 50 messages; each browser keeps up to 10,000 in IndexedDB and offers its newest 50 back after a server restart. Dotted border means the server no longer has it. Your own posts show `Your message` (this browser only). Optional: after the poster opts in and grants geolocation, each post carries a collapsed `Details` list with the browser's location, time zone and device details. No lookups, no third parties, no IP stored.
 - Postcard: the server keeps one postcard, the newest: up to 5,000 characters and up to 4 PNG, JPEG or GIF images (2 MB each, 4 MB total). The server strips image metadata except JPEG rotation; browsers scale big photos down first. Each browser keeps up to 10,000 postcards and 256 MB of their images in IndexedDB, and offers its newest back after a server restart. Location details and `Your message` as on the board.
@@ -13,7 +13,7 @@ A message board, a one-at-a-time postcard, a shared drawing canvas, a shared slo
 
 ## Requirements
 
-- .NET SDK 10.0.100 or later in the 10.0 band
+- .NET SDK 11.0.100 or later in the 11.0 band
 - Node.js 22 or later (JavaScript tests)
 - Podman 4 or later (end-to-end tests)
 
